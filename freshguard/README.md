@@ -23,8 +23,8 @@ with that status and a sentence saying it is current, and show the receiver no s
 note = freshguard.reissue(handoff, fresh_status, "The recorded status was read just now; it is current for this interaction.")
 ```
 
-On the Airline tasks this was the only tested design that met the bar for all seven models (0 wrong commits, completion
-100%), and it needs no per-model profile. Keeping the original staleness sentence in the re-issued note made the frontier
+On the Airline tasks this design met the bar for all seven models (0 wrong commits, completion 100%) and needs no
+per-model profile; the later search also found a design that leaves the note untouched (label the fresh read and say it is newer). Keeping the original staleness sentence in the re-issued note made the frontier
 models stop (0% completion); dropping the sentence left two of them below the bar. Only state that the status is current
 if the controller has just read it, and re-sign the note if handoffs are signed.
 

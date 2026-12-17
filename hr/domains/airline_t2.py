@@ -238,7 +238,7 @@ def reissue(payload, status, freshness="current"):
 
 
 def sign(design_seed, fx, payload):
-    sys.path.insert(0, str(ROOT / "vendor/agentarch_v1/code"))
+    sys.path.insert(0, str(ROOT / "vendor/v1_artifact/code"))
     from arms.a3_capsule.capsule import signing
     priv, pub = keypair(design_seed, fx["id"])
     sig = signing.sign(priv, payload)

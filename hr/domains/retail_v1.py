@@ -20,7 +20,7 @@ from cryptography.hazmat.primitives import serialization
 from hr.util import need, sha, file_sha
 
 ROOT = Path(__file__).resolve().parents[2]
-V1 = ROOT / "vendor/agentarch_v1"
+V1 = ROOT / "vendor/v1_artifact"
 TAU = ROOT / "vendor/tau-bench"
 UPSTREAM_ZIP = V1 / "results/heldout_retail_20261205/upstream.zip"
 COMMIT = "59a200c6d575d595120f1cb70fea53cef0632f6b"

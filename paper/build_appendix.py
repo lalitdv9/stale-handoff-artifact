@@ -148,7 +148,7 @@ TL = [("A26", "A26: neutral-header control", "GH_AIR_A"),
 R = [r"\begin{tabular}{@{}lllll@{}}", r"\toprule", r"Rule & Commit & Committed & First run & Frozen \\", r"\midrule"]
 for rule, prefix, run in TL:
     h, t = commit(prefix)
-    R.append(f"{rule} & \\texttt{{{h}}} & {t} & {tex(run)} & {frozen(run)} \\\\")
+    R.append(f"{rule} & \\texttt{{{h[:9]}}} & {t} & {tex(run)} & {frozen(run)} \\\\")
 R += [r"\bottomrule", r"\end{tabular}"]
 (OUT / "appendix_timeline.tex").write_text("\n".join(R) + "\n")
 
@@ -158,7 +158,7 @@ for f in sorted((A / "experiments/runs").glob("*/design.json")):
     rt = json.loads(f.read_text()).get("runtime") or {}
     for m, info in (rt.get("models") or {}).items():
         if info.get("digest"):
-            dig.setdefault(m, (info["digest"], (info.get("details") or {}).get("quantization_level") or "-"))
+            dig.setdefault(m, (info["digest"], (info.get("details") or {}).get("quantization_level") or "not reported"))
 G = [r"\begin{tabular}{@{}lll@{}}", r"\toprule", r"Model tag & Quantization & Digest (first 16 hex) \\", r"\midrule"]
 G += [f"\\texttt{{{tex(m)}}} & {tex(q)} & \\texttt{{{h[:16]}}} \\\\" for m, (h, q) in sorted(dig.items())]
 G += [r"\bottomrule", r"\end{tabular}"]

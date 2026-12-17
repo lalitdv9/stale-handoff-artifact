@@ -2,8 +2,8 @@
 
 `AMENDMENTS.md` is an append-only log and is left as written. These notes correct it.
 
-1. **Temperature of the hosted models.** A27 and A31 describe every cell as "greedy decoding", and A29 as "greedy decoding" and "temperature 0".
-   That is true for the local models and for gemini-4-hydrogen. It is not true for gpt-6.1-terra and gpt-6.1-sol: their API rejects any temperature other than its default of 1 (found in the G0 probes, A12 and A16).
+1. **Temperature of the closed-weight models.** A27 and A31 describe every cell as "greedy decoding", and A29 as "greedy decoding" and "temperature 0".
+   That is true for the open-weight models and for gemini-4-hydrogen. It is not true for gpt-6.1-terra and gpt-6.1-sol: their API rejects any temperature other than its default of 1 (found in the G0 probes, A12 and A16).
    Their model specs in each `design.json` therefore carry `"temperature": false`, and `hr/gateway.py` does not send a temperature for them, so every terra and sol cell is one stochastic sample at temperature 1.
    The paper states this (Setup, Table 1 and Limitations). No decision rule or result changes; the rules were applied to the observed outcomes as they are.
 

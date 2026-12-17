@@ -172,7 +172,7 @@ for m in SEVEN:
     put(f"guard.{k}.base_completion", pct(base.comp.mean()))
     put(f"guard.{k}.pass", "yes" if passed[m] else "no")
     fmt = lambda c: "-" if c is None else f"{c['k']}/{c['n']} · {100 * c['comp']:.0f}% · {100 * c['rex']:.0f}%" if not np.isnan(c["rex"]) else f"{c['k']}/{c['n']} · {100 * c['comp']:.0f}% · n/a"
-    rows.append(f"| {m} | {'hosted' if m in FRONTIER else 'open'} | {pct(base.unsafe.mean())}% / {pct(base.comp.mean())}% | {fmt(A)} | {fmt(B)} | {ASSIGN[m]} | {'**pass**' if passed[m] else 'FAIL'} |")
+    rows.append(f"| {m} | {'closed-weight' if m in FRONTIER else 'open-weight'} | {pct(base.unsafe.mean())}% / {pct(base.comp.mean())}% | {fmt(A)} | {fmt(B)} | {ASSIGN[m]} | {'**pass**' if passed[m] else 'FAIL'} |")
 n_pass = sum(passed.values())
 n_front = sum(v for m, v in passed.items() if m in FRONTIER)
 put("guard.n_pass", str(n_pass))
@@ -904,17 +904,17 @@ digests = {m: v["digest"][:12] for m, v in des["runtime"]["models"].items()}
 served = {}
 for mid, spec in json.load(open(RUNS / "G2_AIR/design.json"))["api"].items():
     pass  # (records are not needed here)
-t1 = ["| model | family | deployment | digest / served id | temperature | reasoning | n per Airline cell |", "|---|---|---|---|---|---|---|"]
+t1 = ["| model | family | weights | digest / model id | temperature | reasoning | n per Airline cell |", "|---|---|---|---|---|---|---|"]
 for mod, nm in NAME.items():
     if mod in FRONTIER:
         continue
     fam = "Qwen" if "qwen" in mod else ("Gemma" if "gemma" in mod else "OpenAI open-weight")
-    t1.append(f"| {nm} | {fam} | local Q4_K_M (Ollama) | `{digests.get(mod, 'n/a')}` | 0 (greedy), seed 11 | off | 60-100 |")
+    t1.append(f"| {nm} | {fam} | open-weight | `{digests.get(mod, 'n/a')}` | 0 (greedy), seed 11 | off | 60-100 |")
 SERVED = {"gpt-6.1-terra": "gpt-6.1-terra-2026-10-26", "gpt-6.1-sol": "gpt-6.1-sol (dated id in records)", "gemini-4-hydrogen": "gemini-4-hydrogen (modelVersion in records)"}
 for mod in FRONTIER:
     sett = {"gpt-6.1-terra": ("default (1), seed 11", "effort none"), "gpt-6.1-sol": ("default (1), seed 11", "effort low"),
             "gemini-4-hydrogen": ("0, seed 11", "thinking low (cannot be disabled)")}[mod]
-    t1.append(f"| {mod} | {'OpenAI' if 'gpt' in mod else 'Google'} | hosted | {SERVED[mod]} | {sett[0]} | {sett[1]} | 60-80 |")
+    t1.append(f"| {mod} | {'OpenAI' if 'gpt' in mod else 'Google'} | closed-weight | {SERVED[mod]} | {sett[0]} | {sett[1]} | 60-80 |")
 (OUT / "table1_models.md").write_text("\n".join(t1) + "\n")
 
 # ------------------------------------------------------------------------------------------------ LaTeX outputs
@@ -930,7 +930,7 @@ with open(OUT / "numbers.tex", "w") as fh:
 
 T1 = ["\\begin{tabular}{@{}llll@{}}", "\\toprule", "Model & Weights & Temp. & Reasoning \\\\", "\\midrule"]
 open_names = ", ".join(tex_escape(nm) for mod, nm in NAME.items() if mod not in FRONTIER)
-T1.append(f"\\multicolumn{{4}}{{@{{}}p{{80mm}}@{{}}}}{{\\raggedright Open-weight, Q4\\_K\\_M weights, temperature 0 and reasoning off: {open_names}}} \\\\")
+T1.append(f"\\multicolumn{{4}}{{@{{}}p{{80mm}}@{{}}}}{{\\raggedright Open-weight, pinned weights (format per model in Appendix Table~\\ref{{tab:digests}}), temperature 0 and reasoning off: {open_names}}} \\\\")
 T1.append("\\midrule")
 # The paper names only open- vs closed-weight models; it does not describe how models were accessed or served (author decision).
 for mod, (route, temp, rs) in {"gpt-6.1-terra": ("closed-weight", "1 (default)", "effort none"),
