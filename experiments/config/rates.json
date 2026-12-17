@@ -1,10 +1,41 @@
-{"as_of": "2026-12-11", "unit": "USD per 1M tokens", "note": "Standard list rates, assumed equal to gateway cost (user: 'basically standard model rates'). Hidden reasoning tokens bill as output.",
+{
+ "unit": "USD per 1M tokens",
+ "note": "Standard list rates, assumed equal to gateway cost (user: 'basically standard model rates'). Hidden reasoning tokens bill as output.",
  "models": {
-  "gpt-6.1-terra":     {"in": 1.00, "out": 5.00,  "source": "https://developers.openai.com/api/docs/pricing"},
-  "gpt-6.1-sol":       {"in": 2.00, "out": 10.00, "source": "https://developers.openai.com/api/docs/pricing"},
-  "gpt-6-luna":        {"in": 0.10, "out": 0.50,  "source": "https://developers.openai.com/api/docs/pricing"},
-  "gemini-4-hydrogen": {"in": 1.50, "out": 7.50,  "source": "https://aistudio.google.com/docs/pricing"},
-  "gemini-4-neon":     {"in": 3.00, "out": 15.00, "source": "https://aistudio.google.com/docs/pricing"},
-  "gemini-4-carbon":   {"in": 4.00, "out": 20.00, "source": "https://aistudio.google.com/docs/pricing"},
-  "gpt-6.2-astra":     {"in": 8.00, "out": 40.00, "source": "https://developers.openai.com/api/docs/pricing"}
- }}
+  "gpt-6.1-terra": {
+   "in": 1.0,
+   "out": 5.0,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "gpt-6.1-sol": {
+   "in": 2.0,
+   "out": 10.0,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "gpt-6-luna": {
+   "in": 0.1,
+   "out": 0.5,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "gemini-4-hydrogen": {
+   "in": 1.5,
+   "out": 7.5,
+   "source": "https://aistudio.google.com/docs/pricing"
+  },
+  "gemini-4-neon": {
+   "in": 3.0,
+   "out": 15.0,
+   "source": "https://aistudio.google.com/docs/pricing"
+  },
+  "gemini-4-carbon": {
+   "in": 4.0,
+   "out": 20.0,
+   "source": "https://aistudio.google.com/docs/pricing"
+  },
+  "gpt-6.2-astra": {
+   "in": 8.0,
+   "out": 40.0,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  }
+ }
+}

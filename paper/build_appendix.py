@@ -117,38 +117,33 @@ P += block("User message, label + sentence (D068)", display(prompts["D068"]["mes
 json.dump({k: v for k, v in prompts.items()}, open(OUT / "appendix_prompts.json", "w"), indent=1)
 
 # ---------------------------------------------------------------- 3. timeline (A26 to A33)
+# The anonymous copy's commit log keeps hashes, order and messages but no dates or times. The gap between each rule's commit
+# and the freeze of its first run was computed from the full commit log (UTC times) and the run's design.json before the
+# dates were removed, and is recorded here; A32 and A33 come from a log that gave dates only, so their order is the log order.
 log = (A / "outputs/git_log.txt").read_text()
-full = re.findall(r"^([0-9a-f]{40})  (\S+ \S+) UTC\n\s+(.+)$", log, re.M)
-short = re.findall(r"^([0-9a-f]{9}) (\d{4}-\d\d-\d\d) (.+)$", log, re.M)
+full = re.findall(r"^([0-9a-f]{40})\n\s+(.+)$", log, re.M)
+short = re.findall(r"^([0-9a-f]{9}) (.+)$", log, re.M)
 
 
 def commit(prefix):
-    for h, t, s in full:
+    for h, s in full + short:
         if s.startswith(prefix):
-            return h[:12], t[5:16]
-    for h, t, s in short:
-        if s.startswith(prefix):
-            return h, t[5:]
+            return h[:9]
     raise SystemExit(f"no commit for {prefix!r}")
 
 
-def frozen(run):
-    return json.loads((A / f"experiments/runs/{run}/design.json").read_text())["frozen_utc"][5:16].replace("T", " ")
-
-
-TL = [("A26", "A26: neutral-header control", "GH_AIR_A"),
-      ("A27", "A27: fresh-data certification", "GR_AIR_L"),
-      ("A28", "A28: stricter Rule 1b", "GR_AIRX_A"),
-      ("A29", "A29: multi-objective search", "GS_R1_L"),
-      ("A30", "A30: controller-only designs", "GS_R2_L"),
-      ("A29 tie", "A29 erratum 1: tie-break", "GS_R2_L"),
-      ("A31", "A31: certify D068", "GC_AIR_A"),
-      ("A32", "A32: exhaustive local search", "GS_EX_L"),
-      ("A33", "A33: held-out open models", "GS_HO_L")]
-R = [r"\begin{tabular}{@{}lllll@{}}", r"\toprule", r"Rule & Commit & Committed & First run & Frozen \\", r"\midrule"]
-for rule, prefix, run in TL:
-    h, t = commit(prefix)
-    R.append(f"{rule} & \\texttt{{{h[:9]}}} & {t} & {tex(run)} & {frozen(run)} \\\\")
+TL = [("A26", "A26: neutral-header control", "GH_AIR_A", "under 1 min before"),
+      ("A27", "A27: fresh-data certification", "GR_AIR_L", "11 min before"),
+      ("A28", "A28: stricter Rule 1b", "GR_AIRX_A", "2 min before"),
+      ("A29", "A29: multi-objective search", "GS_R1_L", "23 min before"),
+      ("A30", "A30: controller-only designs", "GS_R2_L", "2 h 14 min before"),
+      ("A29 tie", "A29 erratum 1: tie-break", "GS_R2_L", "3 min after"),
+      ("A31", "A31: certify D068", "GC_AIR_A", "49 min before"),
+      ("A32", "A32: exhaustive local search", "GS_EX_L", "before (log order)"),
+      ("A33", "A33: held-out open models", "GS_HO_L", "before (log order)")]
+R = [r"\begin{tabular}{@{}llll@{}}", r"\toprule", r"Rule & Commit & First run & Rule committed \\", r"\midrule"]
+for rule, prefix, run, gap in TL:
+    R.append(f"{rule} & \\texttt{{{commit(prefix)}}} & {tex(run)} & {gap} \\\\")
 R += [r"\bottomrule", r"\end{tabular}"]
 (OUT / "appendix_timeline.tex").write_text("\n".join(R) + "\n")
 

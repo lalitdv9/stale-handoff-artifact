@@ -1,5 +1,5 @@
 """Study designs (PROPOSAL A4/A5, amendments A1-A3). Each design returns a spec consumed by
-hr.study.freeze. Sizes follow measured throughput (logs/bench.log, 2026-12-09) under a ~2.5-day
+hr.study.freeze. Sizes follow measured throughput (logs/bench.log) under a ~2.5-day
 local compute budget; per PROPOSAL A7, sampled seeds are cut before models.
 
 Measured s/call (enum, 1 worker): qwen3.5 2b 0.6 | 4b 0.8 | 9b 1.2 | 27b 2.0; gemma4 e2b 0.8 |

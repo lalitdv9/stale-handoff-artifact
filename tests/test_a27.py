@@ -111,7 +111,7 @@ def test_a28_extras_are_77_per_group_disjoint_from_fresh_and_from_reconciled_not
         d = json.loads(p.read_text())
         if d["domain"] == "airline_t2":
             for c in d["cells"]:
-                # GS_REP2_F (A33, 2026-12-17) ran the reconciled note on the 60 validation reservations after the
+                # GS_REP2_F (A33) ran the reconciled note on the 60 validation reservations after the
                 # A28 extras had been frozen and run, so it cannot break their freshness at A28 time.
                 if (c["cfg"].get("inplace") and not p.parent.name.startswith("GR_")
                         and p.parent.name != "GS_REP2_F"):

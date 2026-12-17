@@ -1,5 +1,5 @@
 {
- "description": "A28: per model group, the 77 extra Airline reservations that fill the 73 fresh ones (A27) up to 150. Pool = eligible population minus the 73 fresh minus every reservation any run folder on 2026-12-15 ran with a reconciled-note cell (cfg.inplace set: GI_AIR, GV_AIR, GM_AIR; A22 to A25) for the models of the group. Taken in ascending sha256('A28:' + reservation id) order. The groups differ because the earlier reconciled-note runs used different reservations per group.",
+ "description": "A28: per model group, the 77 extra Airline reservations that fill the 73 fresh ones (A27) up to 150. Pool = eligible population minus the 73 fresh minus every reservation any run folder ran with a reconciled-note cell (cfg.inplace set: GI_AIR, GV_AIR, GM_AIR; A22 to A25) for the models of the group. Taken in ascending sha256('A28:' + reservation id) order. The groups differ because the earlier reconciled-note runs used different reservations per group.",
  "groups": {
   "A": {
    "extra": [

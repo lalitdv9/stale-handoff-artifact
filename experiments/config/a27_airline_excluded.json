@@ -1,5 +1,5 @@
 {
- "description": "A27: every airline_t2 reservation used by any run folder in experiments/runs/ on 2026-12-15 (32 runs, including GH_AIR_A and GH_AIR_B of A26). The A27 fresh set is the eligible population minus this list.",
+ "description": "A27: every airline_t2 reservation used by any run folder in experiments/runs/ (32 runs, including GH_AIR_A and GH_AIR_B of A26). The A27 fresh set is the eligible population minus this list.",
  "excluded": [
   "0171JI",
   "09F9WJ",

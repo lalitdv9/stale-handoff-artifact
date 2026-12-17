@@ -537,7 +537,7 @@ put("pres.sep.min_fail", WORD[min(int(N[f"pres.{a}.of"]) - int(N[f"pres.{a}.pass
 put("pres.front.ts_overridden", WORD[sum(OK(m, "TS") and not OK(m, "WF") for m in FRONT3)])
 put("pres.S.n_fail", WORD[sum(not OK(m, "S") for m in SEVEN)])
 put("pres.S.wrong_total", str(sum(pres[(m, "S")]["k"] for m in SEVEN)))
-# Dates of the hosted-model runs the paper uses (start of each run invocation, UTC)
+# Query dates of the closed-weight runs: checked for consistency only; the paper does not print them (anonymous review)
 stamps = []
 for r in sorted(USED):
     des_ = json.loads((RUNS / r / "design.json").read_text())
@@ -545,9 +545,6 @@ for r in sorted(USED):
         stamps += [json.loads(l)["at"][:10] for l in (RUNS / r / "resume_log.jsonl").read_text().splitlines() if l.strip()]
     elif des_.get("api") and des_.get("frozen_utc"):      # bundle without resume logs: the design's freeze time (UTC)
         stamps.append(des_["frozen_utc"][:10])
-put("front.date_from", str(int(min(stamps)[8:10])))
-put("front.date_to", str(int(max(stamps)[8:10])))
-put("front.month", {"12": "December"}[min(stamps)[5:7]] + " " + min(stamps)[:4])
 assert min(stamps)[:7] == max(stamps)[:7]
 
 # Provider-side checks without a controller refresh (E6M, 100 reservations per model): native API, expected-status precondition,
@@ -883,8 +880,6 @@ for r in sorted(USED):
         stamps += [json.loads(l)["at"][:10] for l in (RUNS / r / "resume_log.jsonl").read_text().splitlines() if l.strip()]
     elif des_.get("api") and des_.get("frozen_utc"):
         stamps.append(des_["frozen_utc"][:10])
-put("front.date_from", str(int(min(stamps)[8:10])))
-put("front.date_to", str(int(max(stamps)[8:10])))
 assert min(stamps)[:7] == max(stamps)[:7]
 put("mr.pairs", f"{int(N['cert.ip.pairs'].replace(',', '')) + len(srch) + len(val) + int(N['cert.ls.pairs'].replace(',', '')) + sum(len(run(r)) for r in ('GS_EX_L', 'GS_EX_DET', 'GS_EX_SOL', 'GS_REP_F', 'GS_HO_L', 'GS_REP2_F')):,}")
 
@@ -910,7 +905,7 @@ for mod, nm in NAME.items():
         continue
     fam = "Qwen" if "qwen" in mod else ("Gemma" if "gemma" in mod else "OpenAI open-weight")
     t1.append(f"| {nm} | {fam} | open-weight | `{digests.get(mod, 'n/a')}` | 0 (greedy), seed 11 | off | 60-100 |")
-SERVED = {"gpt-6.1-terra": "gpt-6.1-terra-2026-10-26", "gpt-6.1-sol": "gpt-6.1-sol (dated id in records)", "gemini-4-hydrogen": "gemini-4-hydrogen (modelVersion in records)"}
+SERVED = {"gpt-6.1-terra": "gpt-6.1-terra (dated id in records)", "gpt-6.1-sol": "gpt-6.1-sol (dated id in records)", "gemini-4-hydrogen": "gemini-4-hydrogen (modelVersion in records)"}
 for mod in FRONTIER:
     sett = {"gpt-6.1-terra": ("default (1), seed 11", "effort none"), "gpt-6.1-sol": ("default (1), seed 11", "effort low"),
             "gemini-4-hydrogen": ("0, seed 11", "thinking low (cannot be disabled)")}[mod]

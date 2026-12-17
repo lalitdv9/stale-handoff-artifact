@@ -11,7 +11,7 @@ tests/         unit tests (most need the benchmark sources in vendor/, which are
 experiments/   runs/ (one folder per run), config/ (rates, item sets, design hashes, spend ledger), INDEX.md (run catalog)
 outputs/       plain-text reports of the search, validation, certification, A32 and A33, and the commit log
 paper/         paper sources (AAAI format), build_numbers.py, build_appendix.py and the generated numbers, tables and figures
-AMENDMENTS.md  the dated, append-only amendment log: every decision rule, written before the data it judges
+AMENDMENTS.md  the numbered, append-only amendment log: every decision rule, written before the data it judges
 ERRATA.md      corrections to AMENDMENTS.md
 ```
 
@@ -48,7 +48,7 @@ Compile with `pdflatex main_aaai; bibtex main_aaai; pdflatex main_aaai; pdflatex
 
 `outputs/` holds the reports written by `analysis/a29.py`, `analysis/a27_certify.py`, `analysis/a31.py`, `analysis/a32.py` and `analysis/a33.py`.
 The cancelled flagship part of A33 is recorded in `outputs/a33_part2_picks_NOT_RUN.txt`; no flagship pair was scored.
-`outputs/git_log.txt` lists every commit from A26 onward, so the order of rules and data can be checked.
+`outputs/git_log.txt` lists every commit from A26 onward (hashes, order and messages), so the order of rules and data can be checked.
 Each run folder has `design.json` (frozen before any model call), `design.sha256` and `index.jsonl` (one line per pair: items, cell, outcome, audit status).
 `experiments/INDEX.md` lists every run, including pilots and runs the paper does not use, so no run is hidden.
 
@@ -70,6 +70,7 @@ Changes made in this copy only. No rule, threshold, design, item set or result c
 6. `AMENDMENTS.md`: the completion note to A32 describing these edits was reworded; "my reading" became "the study's reading" (A13, A33); "the author's decision" became "the authors' decision" (seven places); a venue name in the plan of A11 and the word "company" before "gateway" in A5 were removed.
 7. The pinned pilot artifact's folder name in `hr/domains/retail_v1.py` and `hr/domains/airline_t2.py` was made neutral (`vendor/v1_artifact`).
 8. The project proposal and a stale top-level README were removed, and `experiments/INDEX.md` lost a column that referred to table numbers of an earlier draft.
+9. Calendar dates and times were removed from `AMENDMENTS.md`, `outputs/`, `experiments/config/` and two code comments; the commit log keeps hashes, order and messages. Each run's `design.json` is unchanged, because its hash is checked.
 
 The closed-weight models are referred to by their model names (gpt-6.1-terra, gpt-6.1-sol, gemini-4-hydrogen); the paper calls them terra, sol and hydrogen.
 
