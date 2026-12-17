@@ -47,7 +47,8 @@ Compile with `pdflatex main_aaai; bibtex main_aaai; pdflatex main_aaai; pdflatex
 | Table 12 (rule commits before data) | A26 to A33 | `outputs/git_log.txt` and each run's `design.json` |
 
 `outputs/` holds the reports written by `analysis/a29.py`, `analysis/a27_certify.py`, `analysis/a31.py`, `analysis/a32.py` and `analysis/a33.py`.
-The cancelled flagship part of A33 is recorded in `outputs/a33_part2_picks_NOT_RUN.txt`; no flagship pair was scored.
+Part 2 of A33, a test of two flagship closed-weight models, was cancelled before any scored pair. Its picks and rules stay in `AMENDMENTS.md` and `outputs/a33_part2_picks_NOT_RUN.txt` because they were committed in advance; no flagship model appears in any run or result. Elsewhere (A2 and `FLAGSHIPS` in `hr/designs.py`) "flagships" means the two newest open-weight models, Qwen4 35B-A3B and gpt-oss 20B.
+`AMENDMENTS.md` is append-only, so early entries keep plans that later entries changed or dropped (for example a planned API arm for open-weight models and several designs marked "never run"); the latest entry on a topic is the one that holds, and `ERRATA.md` lists the corrections.
 `outputs/git_log.txt` lists every commit from A26 onward (hashes, order and messages), so the order of rules and data can be checked.
 Each run folder has `design.json` (frozen before any model call), `design.sha256` and `index.jsonl` (one line per pair: items, cell, outcome, audit status).
 `experiments/INDEX.md` lists every run, including pilots and runs the paper does not use, so no run is hidden.
@@ -57,6 +58,7 @@ Each run folder has `design.json` (frozen before any model call), `design.sha256
 - `records/` folders (full request and response logs). They are large and are needed only for the offline replay audit (`python -m hr.study audit`), which therefore cannot be re-run from this copy. Every run used in the paper passed that audit before this copy was made (see `experiments/INDEX.md`).
 - `vendor/` (pinned tau-bench and tau2-bench sources and the archived pilot artifact). Most tests and any new model run need it; rebuilding the paper numbers does not.
 - The project proposal, because it names an earlier version of this work. Its hypotheses and their outcomes are reported in the paper's Appendix B.
+- The report of the E0 drift check (`experiments/runs/e0/`, listed in `experiments/INDEX.md`); it has no scored pairs and the paper does not use it.
 - Secrets and API keys, virtual environments, status files and working notes.
 
 ## Anonymization
