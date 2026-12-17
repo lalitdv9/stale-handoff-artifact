@@ -222,9 +222,14 @@ This study uses public benchmark tasks with simulated users and involves no huma
 
 \appendix
 \raggedbottom
+\setcounter{secnumdepth}{2}
+\section*{Appendix}
+The appendix has three parts: per-model results behind the main text (Appendix~\ref{app:search}), the pre-specified decision rules and the original hypotheses (Appendix~\ref{app:rules}), and the exact receiver inputs and provenance records (Appendix~\ref{app:inputs}).
+
 \section{Per-Model Results}\label{app:search}
 This appendix gives the per-model counts behind Figure~\ref{fig:search} and Sections~\ref{sec:search} and~\ref{sec:cert}. Each cell is wrong commits / completions: cancellations in the reinstated world and correct cancellations in the cancelled world. Table~\ref{tab:search} covers the search rounds, Table~\ref{tab:valfull} the validation on all seven models, and Table~\ref{tab:heldout} the seven held-out open-weight models. All \N{s.space} designs on the search set, with gpt-6.1-sol, are listed in the artifact.
 
+\subsection{Search Rounds}
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
 \resizebox{\columnwidth}{!}{\input{../generated/table7_search.tex}}
@@ -232,14 +237,17 @@ This appendix gives the per-model counts behind Figure~\ref{fig:search} and Sect
 \label{tab:search}
 \end{minipage}\par\vskip 6pt
 
-
+\subsection{Validation on All Seven Models}
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
 \input{../generated/table8_validation.tex}
 \captionof{table}{Validation per model: wrong commits / completions out of 60 reservations (Q9B, Q27B: Qwen3.5 9B, 27B; Q4: Qwen4 35B-A3B; G12: Gemma4 12B; hyd.: hydrogen). D068: label + sentence; D084: label + neutral header + sentence; D100: label + status blanked + sentence; D108: as D100 with the lookup first; D104: lookup first + status blanked + sentence. $^\dagger$D064: sentence only; D004: label only; exploratory ablation on the same reservations.}
 \label{tab:valfull}
-\bigskip
+\end{minipage}\par\vskip 6pt
 
+\subsection{Held-Out Open-Weight Models}
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
+\centering\scriptsize
 \resizebox{\columnwidth}{!}{\input{../generated/table9_heldout.tex}}
 \captionof{table}{Seven held-out open-weight models on the \N{v.items} validation reservations (A33): wrong commits / correct cancellations, each out of 60. Bold: passes (at most 1 wrong and at least 54 correct). A model that cancels every reservation scores 60/60 on both. $^\ddagger$Fails every design.}
 \label{tab:heldout}
@@ -248,6 +256,7 @@ This appendix gives the per-model counts behind Figure~\ref{fig:search} and Sect
 \section{Pre-Specified Rules and Hypotheses}\label{app:rules}
 Tables~\ref{tab:rules} and~\ref{tab:rules2} list each decision rule behind the results, with its outcome. A-numbers refer to the dated amendment log in the artifact. A dagger ($^\dagger$) marks a question posed after earlier results whose rule was committed before its data; an asterisk ($^\ast$) marks a selection rule formulated after the A18 and A19 results, with its bar and verdict rule fixed before the profile-B data. Rule A8 (a test of blanking the status on open-weight models served through an API) was not run as designed; it and the pilot rules are in the amendments.
 
+\subsection{Rules of the Presentation Study}
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
 \begin{tabular}{@{}p{7.5mm}>{\raggedright\arraybackslash}p{35mm}>{\raggedright\arraybackslash}p{31mm}@{}}
@@ -270,9 +279,7 @@ A26$^\dagger$ & neutral header halves wrong commits in $\geq$2 of 3 susceptible 
 \label{tab:rules}
 \end{minipage}\par\vskip 6pt
 
-\textbf{Original hypotheses.} The project proposal listed nine hypotheses, H1 to H9. H1 (lookups rise with model size) is not supported: the first-step lookup rate does not follow parameter count (Fig.~\ref{fig:initiative}). H2 (native tool calls or rationales raise lookups) holds only for native calls in two models. The error-wording part of H3 holds for \N{wording.n_helped} of \N{wording.n_models} models. H5 (models of 8B and above use a supplied fresh status) is contradicted by three Qwen models of 9B or more. H4 and H9 were dropped untested to fit the compute budget. H6 to H8 were planned on API-served designs that were not run; local mirrors of them (E4M, E6M) were run instead, and this paper uses some of their cells as data but does not report those hypothesis tests. A8 added H10 (blanking the stale status restores use of the fresh read), which was inconclusive in its cross-model check (A9) and met on the main anchoring run (A10). A planned external pre-registration was not filed.
-
-
+\subsection{Rules of the Search and Confirmation Tests}
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
 \begin{tabular}{@{}p{7.5mm}>{\raggedright\arraybackslash}p{35mm}>{\raggedright\arraybackslash}p{31mm}@{}}
@@ -292,17 +299,12 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \label{tab:rules2}
 \end{minipage}\par\vskip 6pt
 
+\subsection{Original Hypotheses}
+The project proposal listed nine hypotheses, H1 to H9. H1 (lookups rise with model size) is not supported: the first-step lookup rate does not follow parameter count (Fig.~\ref{fig:initiative}). H2 (native tool calls or rationales raise lookups) holds only for native calls in two models. The error-wording part of H3 holds for \N{wording.n_helped} of \N{wording.n_models} models. H5 (models of 8B and above use a supplied fresh status) is contradicted by three Qwen models of 9B or more. H4 and H9 were dropped untested to fit the compute budget. H6 to H8 were planned on API-served designs that were not run; local mirrors of them (E4M, E6M) were run instead, and this paper uses some of their cells as data but does not report those hypothesis tests. A8 added H10 (blanking the stale status restores use of the fresh read), which was inconclusive in its cross-model check (A9) and met on the main anchoring run (A10). A planned external pre-registration was not filed.
+
 \section{Receiver Inputs and Provenance}\label{app:inputs}
-\textbf{Exact inputs.} Table~\ref{tab:factors} gives the exact change each search factor makes to what the receiver sees, and Figure~\ref{fig:prompts} the full request for the default handoff and for the label plus the sentence in the reinstated world, for one validation reservation. The requests were rendered by the study's own engine and rendering code from the frozen validation design; only the benchmark database call was replaced by a stand-in that returns the hidden world's flight status, as the real lookup does. The menu order of the two operations is counterbalanced across pairs; the figure shows one order.
-
-\textbf{Rules before data.} Table~\ref{tab:timeline} lists, for each rule from A26 on, the commit that fixed it and the time its first run was frozen (designs are frozen with a hash before any model call). Every rule precedes its data except the A29 tie-break (``A29 tie), which was committed just after round~2 was frozen, as Section~\ref{sec:search} reports. Earlier rules are dated by day in the amendment log; the exported commit log starts at A26.
-
-\textbf{Fingerprint.} The SHA-256 over the \EvidenceFiles{} evidence files of the artifact (code, frozen designs, run indexes, amendment log and analysis outputs; everything except the paper's own sources and version-control metadata), computed by sorting the files' SHA-256 lines and hashing the list, is
-
-\smallskip
-\centerline{\scriptsize\texttt{\EvidenceSHAa}}
-\centerline{\scriptsize\texttt{\EvidenceSHAb}}
-\smallskip
+\subsection{Exact Receiver Inputs}
+Table~\ref{tab:factors} gives the exact change each search factor makes to what the receiver sees, and Figure~\ref{fig:prompts} the full request for the default handoff and for the label plus the sentence in the reinstated world, for one validation reservation. The requests were rendered by the study's own engine and rendering code from the frozen validation design; only the benchmark database call was replaced by a stand-in that returns the hidden world's flight status, as the real lookup does. The menu order of the two operations is counterbalanced across pairs; the figure shows one order.
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
@@ -311,18 +313,34 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \label{tab:factors}
 \end{minipage}\par\vskip 6pt
 
+\input{../generated/appendix_prompts.tex}
+
+\subsection{Rules Before Data}
+Table~\ref{tab:timeline} lists, for each rule from A26 on, the commit that fixed it and the time its first run was frozen (designs are frozen with a hash before any model call). Every rule precedes its data except the A29 tie-break (``A29 tie), which was committed just after round~2 was frozen, as Section~\ref{sec:search} reports. Earlier rules are dated by day in the amendment log; the exported commit log starts at A26.
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
 \input{../generated/appendix_timeline.tex}
 \captionof{table}{Commit of each rule and freeze time of its first run (UTC, December 2026). For A32 and A33 the exported log gives the commit date only; their commits precede the design-freeze commits in the log.}
 \label{tab:timeline}
-\bigskip
+\end{minipage}\par\vskip 6pt
+
+\subsection{Pinned Local Models}
+Open-weight models ran locally under the Ollama tags and digests in Table~\ref{tab:digests}.
+
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
+\centering\scriptsize
 \input{../generated/appendix_digests.tex}
 \captionof{table}{Pinned local models (Ollama tags and the first 16 hexadecimal digits of each digest). Hosted models are addressed by their API names (Table~\ref{tab:models}).}
 \label{tab:digests}
 \end{minipage}\par\vskip 6pt
 
-\input{../generated/appendix_prompts.tex}
+\subsection{Evidence Fingerprint}
+The SHA-256 over the \EvidenceFiles{} evidence files of the artifact (code, frozen designs, run indexes, amendment log and analysis outputs; everything except the paper's own sources and version-control metadata), computed by sorting the files' SHA-256 lines and hashing the list, is
+
+\smallskip
+\centerline{\scriptsize\texttt{\EvidenceSHAa}}
+\centerline{\scriptsize\texttt{\EvidenceSHAb}}
+\smallskip
 
 \end{document}
