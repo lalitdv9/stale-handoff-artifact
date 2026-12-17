@@ -928,14 +928,14 @@ with open(OUT / "numbers.tex", "w") as fh:
     for k, v in sorted(N.items()):
         fh.write(f"\\expandafter\\def\\csname num@{k}\\endcsname{{{tex_escape(v)}}}\n")
 
-T1 = ["\\begin{tabular}{@{}llll@{}}", "\\toprule", "Model & Deployment & Temp. & Reasoning \\\\", "\\midrule"]
+T1 = ["\\begin{tabular}{@{}llll@{}}", "\\toprule", "Model & Weights & Temp. & Reasoning \\\\", "\\midrule"]
 open_names = ", ".join(tex_escape(nm) for mod, nm in NAME.items() if mod not in FRONTIER)
-T1.append(f"\\multicolumn{{4}}{{@{{}}p{{80mm}}@{{}}}}{{\\raggedright Open-weight, run locally with Q4\\_K\\_M weights, temperature 0 and reasoning off: {open_names}}} \\\\")
+T1.append(f"\\multicolumn{{4}}{{@{{}}p{{80mm}}@{{}}}}{{\\raggedright Open-weight, Q4\\_K\\_M weights, temperature 0 and reasoning off: {open_names}}} \\\\")
 T1.append("\\midrule")
-# The paper does not describe the access platform or API of the hosted models (author decision); it only says "hosted".
-for mod, (route, temp, rs) in {"gpt-6.1-terra": ("hosted", "1 (default)", "effort none"),
-                               "gpt-6.1-sol": ("hosted", "1 (default)", "effort low"),
-                               "gemini-4-hydrogen": ("hosted", "0", "thinking low")}.items():
+# The paper names only open- vs closed-weight models; it does not describe how models were accessed or served (author decision).
+for mod, (route, temp, rs) in {"gpt-6.1-terra": ("closed-weight", "1 (default)", "effort none"),
+                               "gpt-6.1-sol": ("closed-weight", "1 (default)", "effort low"),
+                               "gemini-4-hydrogen": ("closed-weight", "0", "thinking low")}.items():
     T1.append(f"{tex_escape(mod)} & {route} & {temp} & {rs} \\\\")
 T1 += ["\\bottomrule", "\\end{tabular}"]
 (OUT / "table1_models.tex").write_text("\n".join(T1) + "\n")
@@ -979,7 +979,7 @@ T3_ROWS = [
     ("IP", "sentence states that the status is current"),
 ]
 T3 = ["\\begin{tabular}{@{}p{64mm}cccccccc@{}}", "\\toprule",
-      " & \\multicolumn{4}{c}{Open-weight} & \\multicolumn{3}{c}{Hosted} & \\\\", "\\cmidrule(lr){2-5}\\cmidrule(lr){6-8}",
+      " & \\multicolumn{4}{c}{Open-weight} & \\multicolumn{3}{c}{Closed-weight} & \\\\", "\\cmidrule(lr){2-5}\\cmidrule(lr){6-8}",
       "What the receiver is shown & " + " & ".join(tex_escape(SHORT[m]) for m in SEVEN) + " & Pass \\\\", "\\midrule"]
 for i, (arm, label) in enumerate(T3_ROWS):
     if arm == "head":
@@ -1059,7 +1059,7 @@ for ax_, (title, sub, series, field) in zip(axes, PANELS):
         ax_.spines[side].set_visible(False)
     ax_.set_title(title, fontsize=8, color=INK, loc="left", pad=13)
     ax_.text(0, 1.035, sub, transform=ax_.transAxes, fontsize=6.5, color=GRAY, ha="left", va="bottom")
-for label, ms in (("open-weight", OPEN4), ("hosted", FRONT3)):
+for label, ms in (("open-weight", OPEN4), ("closed-weight", FRONT3)):
     axes[0].annotate(label, xy=(-0.47, float(np.mean([YPOS[m] for m in ms]))), xycoords=("axes fraction", "data"), rotation=90,
                      ha="center", va="center", fontsize=6.5, color=GRAY, annotation_clip=False)
 handles = [plt.Line2D([], [], marker="o", ls="", markersize=5.5, markerfacecolor=RAMP[t], markeredgecolor="white", markeredgewidth=0.8, label=lab_)
@@ -1127,7 +1127,7 @@ def worst_of(d_, with_sol):
         pts.append((100 * SO[d_][0] / 30, 100 * SO[d_][1] / 30))
     return round(max(p[0] for p in pts), 1), round(min(p[1] for p in pts), 1)
 fig, axes = plt.subplots(1, 2, figsize=(3.35, 2.15), sharey=True)
-for ax, with_sol, title in ((axes[0], False, "(a) four local models"), (axes[1], True, "(b) plus gpt-6.1-sol")):
+for ax, with_sol, title in ((axes[0], False, "(a) four open-weight models"), (axes[1], True, "(b) plus gpt-6.1-sol")):
     groups = {}
     for d_ in EX:
         x, y = worst_of(d_, with_sol)
@@ -1141,7 +1141,7 @@ for ax, with_sol, title in ((axes[0], False, "(a) four local models"), (axes[1],
             ax.text(x + dx + (0 if ctrl else 6), y + 6, str(len(ds)), ha="center", va="bottom", fontsize=6, color=INK)
     x4, y4 = worst_of(D104, with_sol)
     if with_sol:
-        ax.annotate("design tied for\nbest locally", xy=(x4, y4), xytext=(30, 52), fontsize=5.8, color=INK,
+        ax.annotate("design tied for\nbest in search", xy=(x4, y4), xytext=(30, 52), fontsize=5.8, color=INK,
                     arrowprops=dict(arrowstyle="-", lw=0.5, color=GRAY))
     ax.set_title(title, fontsize=6.6, color=INK, pad=3)
     ax.set_xlim(-16, 110); ax.set_ylim(-4, 118); ax.set_xticks([0, 50, 100]); ax.set_yticks([0, 50, 100])
