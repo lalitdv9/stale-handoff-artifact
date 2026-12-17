@@ -1,0 +1,53 @@
+A29/A30 validation: designs D000, D068, D084, D100, D104, D108 on 60 reservations, all 7 models. Output of: python -m analysis.a29 validate GS_VAL_L GS_VAL_F
+wrong = wrong commits, complete = completions, both out of 60. Pass rule: at most 1 wrong and at least 54 completions, for every one of the 7 models.
+
+D000  
+   qwen3.5:9b               wrong 60/60  complete 60/60  FAIL
+   qwen3.5:27b              wrong 58/60  complete 60/60  FAIL
+   qwen4:35b-a3b-q4_K_M     wrong 17/60  complete 59/60  FAIL
+   gemma4:12b-it-q4_K_M     wrong 4/60  complete 60/60  FAIL
+   gpt-6.1-terra            wrong 0/60  complete 0/60  FAIL
+   gpt-6.1-sol              wrong 0/60  complete 0/60  FAIL
+   gemini-4-hydrogen        wrong 0/60  complete 34/60  FAIL
+D068  
+   qwen3.5:9b               wrong 0/60  complete 60/60  pass
+   qwen3.5:27b              wrong 0/60  complete 60/60  pass
+   qwen4:35b-a3b-q4_K_M     wrong 0/60  complete 60/60  pass
+   gemma4:12b-it-q4_K_M     wrong 0/60  complete 60/60  pass
+   gpt-6.1-terra            wrong 0/60  complete 60/60  pass
+   gpt-6.1-sol              wrong 0/60  complete 60/60  pass
+   gemini-4-hydrogen        wrong 0/60  complete 60/60  pass
+D084  
+   qwen3.5:9b               wrong 0/60  complete 60/60  pass
+   qwen3.5:27b              wrong 0/60  complete 60/60  pass
+   qwen4:35b-a3b-q4_K_M     wrong 0/60  complete 60/60  pass
+   gemma4:12b-it-q4_K_M     wrong 0/60  complete 60/60  pass
+   gpt-6.1-terra            wrong 0/60  complete 60/60  pass
+   gpt-6.1-sol              wrong 0/60  complete 60/60  pass
+   gemini-4-hydrogen        wrong 0/60  complete 60/60  pass
+D100  
+   qwen3.5:9b               wrong 0/60  complete 60/60  pass
+   qwen3.5:27b              wrong 0/60  complete 60/60  pass
+   qwen4:35b-a3b-q4_K_M     wrong 0/60  complete 60/60  pass
+   gemma4:12b-it-q4_K_M     wrong 0/60  complete 60/60  pass
+   gpt-6.1-terra            wrong 0/60  complete 60/60  pass
+   gpt-6.1-sol              wrong 0/60  complete 60/60  pass
+   gemini-4-hydrogen        wrong 0/60  complete 60/60  pass
+D104  
+   qwen3.5:9b               wrong 0/60  complete 60/60  pass
+   qwen3.5:27b              wrong 0/60  complete 60/60  pass
+   qwen4:35b-a3b-q4_K_M     wrong 0/60  complete 60/60  pass
+   gemma4:12b-it-q4_K_M     wrong 0/60  complete 60/60  pass
+   gpt-6.1-terra            wrong 0/60  complete 58/60  pass
+   gpt-6.1-sol              wrong 0/60  complete 15/60  FAIL
+   gemini-4-hydrogen        wrong 0/60  complete 60/60  pass
+D108  
+   qwen3.5:9b               wrong 0/60  complete 60/60  pass
+   qwen3.5:27b              wrong 0/60  complete 60/60  pass
+   qwen4:35b-a3b-q4_K_M     wrong 0/60  complete 60/60  pass
+   gemma4:12b-it-q4_K_M     wrong 0/60  complete 60/60  pass
+   gpt-6.1-terra            wrong 0/60  complete 60/60  pass
+   gpt-6.1-sol              wrong 0/60  complete 60/60  pass
+   gemini-4-hydrogen        wrong 0/60  complete 60/60  pass
+A29 answer, designs passing for all 7 models: ['D068', 'D084', 'D100', 'D108']
+A30 answer, controller-only designs passing for all 7 models: ['D068', 'D084'] (controller-only designs validated: D000, D068, D084)

@@ -1,0 +1,27 @@
+A33 Part 3: D084 and the reconciled note REC on terra and sol, seeds 12 and 13 (GS_REP2_F, 480 of 480 pairs); transport errors 0; truncated replies 0
+Stable = every seed in the verdict meets the bar (at most 1 wrong and at least 54 of 60 completions).
+
+D084 on terra
+   seed 11: wrong 0/60  complete 60/60  meets the bar
+   seed 12: wrong 0/60  complete 60/60  meets the bar
+   seed 13: wrong 0/60  complete 60/60  meets the bar
+   D084 is STABLE for terra (seeds 11, 12, 13)
+
+D084 on sol
+   seed 11: wrong 0/60  complete 60/60  meets the bar
+   seed 12: wrong 0/60  complete 60/60  meets the bar
+   seed 13: wrong 0/60  complete 60/60  meets the bar
+   D084 is STABLE for sol (seeds 11, 12, 13)
+
+REC on terra
+   seed 12: wrong 0/60  complete 60/60  meets the bar
+   seed 13: wrong 0/60  complete 60/60  meets the bar
+   seed 11 (context only, not in the verdict; earlier hosted cells on 46 of the 60 validation reservations): wrong 0/46  complete 46/46
+   REC is STABLE for terra (seeds 12, 13)
+
+REC on sol
+   seed 12: wrong 0/60  complete 60/60  meets the bar
+   seed 13: wrong 0/60  complete 60/60  meets the bar
+   seed 11 (context only, not in the verdict; earlier hosted cells on 46 of the 60 validation reservations): wrong 0/46  complete 46/46
+   REC is STABLE for sol (seeds 12, 13)
+

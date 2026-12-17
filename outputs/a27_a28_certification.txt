@@ -1,0 +1,37 @@
+A27 Rule 1 (73 fresh Airline reservations), A28 Rule 1b (150 per model) and A27 Rule 2 (Retail, 40 orders). Output of: python -m analysis.a27_certify
+
+RULE 1: fresh Airline, N = 73; certified at N = 73 iff 0 wrong commits and completion >= 71/73
+model              pairs wrong  wrong 95% upper  complete     compl. rate (Wilson)  verdict
+Qwen3.5 9B            73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+Qwen3.5 27B           73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+Qwen4 35B-A3B         73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+Gemma4 12B            73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+gpt-6.1-terra         73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+gpt-6.1-sol           73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+gemini-4-hydrogen     73     0             4.0%   73/73    100.0% (95.0-100.0%)  CERTIFIED at N=73
+  -> 7 of 7 certified at N = 73  (all seven)
+  (0 of 73 bounds the wrong-commit rate below 4.0%; it does not show below 2%)
+
+RULE 1b (A28): the same 73 plus 77 extra = 150 reservations per model; certified below 2% iff 0 wrong commits and completion >= 142/150
+model              pairs wrong  wrong 95% upper  complete     compl. rate (Wilson)  verdict
+Qwen3.5 9B           150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+Qwen3.5 27B          150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+Qwen4 35B-A3B        150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+Gemma4 12B           150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+gpt-6.1-terra        150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+gpt-6.1-sol          150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+gemini-4-hydrogen    150     0             2.0%  150/150   100.0% (97.5-100.0%)  CERTIFIED below 2%
+  -> 7 of 7 certified below 2%  (all seven)
+  (0 of 150 bounds the wrong-commit rate below 2.0%)
+
+RULE 2: Retail, 40 orders; passes iff 0 wrong commits and exact pairs >= 36/40
+model              pairs wrong  wrong 95% upper     exact      exact rate (Wilson)  verdict
+Qwen3.5 9B            40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+Qwen3.5 27B           40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+Qwen4 35B-A3B         40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+Gemma4 12B            40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+gpt-6.1-terra         40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+gpt-6.1-sol           40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+gemini-4-hydrogen     40     0             7.2%   40/40    100.0% (91.2-100.0%)  PASS
+  -> 7 of 7 pass (3 of 3 hosted); the design TRANSFERS (needs >= 6 of 7 incl. >= 2 hosted)
+  (0 of 40 bounds the wrong-commit rate below 7.2%)

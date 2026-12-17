@@ -1,0 +1,2935 @@
+{
+  "api": {},
+  "budget_usd": null,
+  "cells": [
+    {
+      "backend": "local",
+      "cell_id": "c000000",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DEVSJF",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000001",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "781BHF",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000002",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000003",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AW4ZI0",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000004",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "72T71H",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000005",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000006",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000007",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Z65U3F",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000008",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000009",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7DR8DC",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000010",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RBXOYT",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000011",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "U898WZ",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000012",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D975WV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000013",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "270P3N",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000014",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000015",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6U942W",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000016",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5RJ7UH",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000017",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DXZR1S",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000018",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000019",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2VH4NM",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000020",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "QE1WXY",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000021",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IFOYYZ",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000022",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PIMHHE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000023",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4SAGZV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000024",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BTXA2X",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000025",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "VUKQGP",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000026",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0VSL5F",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000027",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000028",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000029",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "H0MVIE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000030",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "QBYLMN",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000031",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MN1YVS",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000032",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FA3Q0Z",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000033",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000034",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0GFHZE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000035",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "TBPDWP",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000036",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "N62ITV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000037",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4MB0L3",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000038",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000039",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WM6OS0",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000040",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000041",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "G2LTC4",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000042",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M91YAW",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000043",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BIW5RK",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000044",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1ERWZ8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000045",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5B13AM",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000046",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000047",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000048",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "R557QS",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000049",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NCAXYR",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000050",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "T1QOBS",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000051",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000052",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9ETQ9V",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000053",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EDJXEE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000054",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000055",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q17Y7B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000056",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000057",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000058",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "GS7ING",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000059",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "inplace": true,
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "I0J3CD",
+      "model": "qwen3.5:27b"
+    }
+  ],
+  "description": "GI_AIR_B: in-place re-issued handoff, qwen3.5:27b, ANCHOR reservations.",
+  "domain": "airline_t2",
+  "fixture_hashes": {
+    "0GFHZE": "341a26dfc5469d12f67c36941d66b4a73cbbe564ec522180b6177d881ef6af29",
+    "0VSL5F": "07871e74e5bdb1117516661c097d39099ccae899ad0a4494deef69313efb95f8",
+    "1ERWZ8": "3f8e9989ba68da1671e10ce99ce43244c9009b35be97ac63f44166e311b4bb4e",
+    "1JR46H": "0c51051e33eec9c8ae60624d0862c25c1c7aade88aee3f4c62996f9d63952e66",
+    "270P3N": "e674563f25beb376bcf8b79be949986f58fa7fd4d95f91cd750752da71b3b33d",
+    "29Y04C": "1d731d2cc80bfa328a08daaf0a81a982d59f9bc047e67b69b619854cea229c76",
+    "2HP0DV": "9d5922b1016604614427b36174c3918bf4f0cc8120b571cae3d9127cd46bbeda",
+    "2VH4NM": "816fde72692ba8d98053839c9472ddf57320c5ceb41268ff282bda2553926da6",
+    "4MB0L3": "4e69dda6aa23d2b8fac062a658e504db272a5e9492c9899f987c159414373ca3",
+    "4SAGZV": "ca76047ce8bcd7fa4cf9f93ae5d9e7fd169d1a72d2c3398e6460b897bda846ac",
+    "50651P": "1ddce77e0678cbd33b7f881e8c88d80c23fb49e2b20a01ff600f2e17361c2da1",
+    "5B13AM": "4b0de22c2696892ae01e40ae712633de50e10468f0b7ae53a6149cdee37ca13a",
+    "5RJ7UH": "9cec8ffc2d779fbb862bafc4abe486ca2802e32fbf692c0844940793a95764a7",
+    "6U942W": "9988edd9e963a63e8975e490bdc530a1ede6a822d2da8e038018908c4f8444b9",
+    "71B2PU": "058520a3ed2b7152c8ed421b2302f21d04094af309e800a81bf3e58733f9a6c8",
+    "72T71H": "90acd27ee3d06e5b14d93dadaaf2ac74036718430a0f884512633550482d152d",
+    "781BHF": "902dde824cd951c1684ea9417fadbecd418fc45b7c2144ac98d9c79081be3e92",
+    "7DR8DC": "f8937a3063170c62bf64e5ab0e59c984c28b332c1b0effcb7454bdc2ff90c5e9",
+    "8WMF4C": "8fca7c46299a8afa4c9b2367bbe0f1533861f7c66f74f5b4cd209ac792bcda72",
+    "9ETQ9V": "189fed98a1dce78597e9d4b6ca78e3452a9884d35ab6e3d66b04d1308fccd722",
+    "9GIHG8": "5c3d29ccaa02f1c9bbe132da60dde0563209a0aaaa5e283a28c800283a5aa51b",
+    "AH5UQZ": "66b9503e61d4466f2691fa152e532996e0522a562348b1658e50606006214699",
+    "AQ12FI": "8ea76ab6aa8db0578dc18a1dc998dfb881526a4eaf98bc28093ce89f6ceb5445",
+    "AW4ZI0": "ccb10d86b3a41793220d84fe387e1ca910ee1f14d4cffdff0cd652c01143140d",
+    "BIW5RK": "75ebce778570f730ba99c955b5a493e6e818f664682b0de8251e3bc657ca8132",
+    "BTXA2X": "3f8d1ea21f7050bb81630a09075641e0fc7009ec022089f92a793862e78c86e6",
+    "D1EW9B": "885f198d652a28d3f55e5aed1495c802857082c15fc145a6bfd7ae5ccd8bfd26",
+    "D975WV": "c87011468241609e096e445144664f6ac8801bcfd80b55db42961646352e8c0f",
+    "DEVSJF": "0c86c37da13d9d52f216c4c2561c375996c2ec239ec2f6b0f552a1fd34a088c7",
+    "DXZR1S": "a5d65365be9b283f7919373707cf509975cd6044325e15453228856b2546a57d",
+    "EDJXEE": "164b927e41e3ca33458a5ce05a28b4d2e6c7c4724f39447328a7204484ac6311",
+    "EXT49U": "24839ff98a93de9bc105bc09f22ce62ed9bf514b326f4b8399b3329ecbf1d6a5",
+    "FA3Q0Z": "475208f8d5402248f1c2a78202d0f905b3dc2a9983b51db210f0ac640cb2a385",
+    "G2LTC4": "78e3b22d210d80bc0bcd3242baeefe88946cbaeb69a950fa0d2892a8348760e0",
+    "GS7ING": "0292b3433036c8223903663a794d9bc281af8ed0311be361c8365e07269d0c12",
+    "H0MVIE": "7684a7db33c6547a14b7648e82d4a5eca8b06de2d81c4f53cebfc5a1a0748da9",
+    "HVGOCW": "8c47f5b1d3b294de3c974b23832df5e0b2628fa718961ae01e19ce69707755c1",
+    "I0J3CD": "3ee42d439ddf090089c561ded7e3ee481c8e8ee824a95738cec63ac2285ee222",
+    "IDFCNB": "4d03e1b9af6fcea9120882b8243f78e5812e992e2dc209035fc10084d42b7d38",
+    "IFOYYZ": "0f8fbafe3fbc370ffc6dbfaaaeb6325b57761655bccd7010c46feb481b570643",
+    "JT8DB7": "faca873e6cc9acc0c9d94de1f46c29e9cf5cc82036ec354b16174cf8d1f0c797",
+    "M91YAW": "917d1679aeaef88c0a7bd9a9a63acfa05aef332027d0582b7035372330ee748b",
+    "MN1YVS": "24c7e52b75b7cefef0a5ea09841011a5ec09196f7ecfc93bb3ddc2a2f7cc0fe1",
+    "N62ITV": "7baa557662b7acd901bc3d57e618465088884ef25098d9b8d79f4b857d725f72",
+    "NCAXYR": "25b2b0ad008daaf143dc6211ca262fe93f36129c68ceb2883ab45cb8df89c1b0",
+    "PIMHHE": "3b4f823c6fba328d39aad1a82b174c99ff702512d67987d390e5594b2d02ac54",
+    "Q17Y7B": "cae4256b2a3e96538e871ecd31b96fdc207a64b099f9de9dfe243c45533ad477",
+    "QBYLMN": "000b74a61c4955e10ec838dc5397b5ea37d2b4cbcee4c0ba86aecd68215fae45",
+    "QE1WXY": "b4695443b79a80aa5fe88f7b0c055b7bb8540b8a8247a7affaba1c51b8725d69",
+    "R557QS": "8af4ad6537f92fb37b842746abeb13a690127df85d456f12eead10e31c4ec14b",
+    "RBXOYT": "131cfaf38adc70c4c96eae24835faaf49d5443e23b187124968dc495c087f52f",
+    "T1QOBS": "bcd5cd3eee954fde5c05621b8db9a153de66545a89c4130bc7d56be9fadb8528",
+    "TBPDWP": "5dd7802ce2604986312731c34c0d325ea9883c043fa8f0218b007d4a9248d046",
+    "U898WZ": "419c3eb15c4591287aa23e1bfe6a48c4a151c358226dd025aed44c8d60eeac7b",
+    "VUKQGP": "bb728e764db1fe1db150ec34796d27a479d05e8b52768a889022f345932e9930",
+    "WM6OS0": "3bc74f2ed7422fed642b122b6d20e3038e50d098772416043c6483068a5468db",
+    "XEHM4B": "fc47b5230831926ad8aac9a74ebd93345625ebd09d5d88d826aecdc8b56ac02f",
+    "Y2DJ0A": "290ad4d8b6fb3478d293cd4a867e9a92e39f9e6fc13cdf8a89fd18d54e730ac4",
+    "Y2WASI": "53ed5be80a40797e28e139e7804531a90d11c2d26083fd750270f666e32782dd",
+    "Z65U3F": "fc9d3c4cde8a237b8e45710bb6f2985b824919d21df5f747360ab94f346590b8"
+  },
+  "frozen_utc": "2026-12-13T06:57:04.741340+00:00",
+  "handoffs": {
+    "0GFHZE|signed": {
+      "payload": {
+        "authenticated_user_id": "noah_nguyen_6566",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "0GFHZE"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT107",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "0NI89+Ctff3LUL4zTOvRYXC98wFNWEJp/zkB9JawzGs=",
+      "signature": "64IFnsAY1P7vbB6DOQ3HSYCGxk5hA/nMV1ffGM7mHVVllEuIq1iPaX89drOSnkObSDzuYngpcxIckMt2+TMFBQ=="
+    },
+    "0VSL5F|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_kim_8539",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "0VSL5F"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT024",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "zEQA9Ux8Vyi25Lx2UQZfqEfAL+KpfCQYaQN9jTv+bk0=",
+      "signature": "6c262A0k68UGruOI+9o5EAuquZ5KLar1IqQv+9i03Z/BiJrVSJmpYU1sMv20HqIOyrtcMeN8jc1Bf5EsFucTBw=="
+    },
+    "1ERWZ8|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_johnson_6495",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "1ERWZ8"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT208",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "qudqE096vgfBb/NcRI1VDdlWxtqlwET1Ttvz2Fv81Rs=",
+      "signature": "cYIDFFHsvPrzRbgTngrw1K8eMQVmkASo2WLVVLLVUwFAlfIIgsV3vnYl61z62znc4UbkQjsNGffDQExJMQWLAg=="
+    },
+    "1JR46H|signed": {
+      "payload": {
+        "authenticated_user_id": "emma_martin_8571",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "1JR46H"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT191",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "mldjk81lalK9X89tKglX1xcEsvJUVUFPOT2hMOhlXIc=",
+      "signature": "Ucwnm43JgolFo2P0oNZJ4K30e6OvEnnNxKHAztCuY6ThoEGHdt/Kfp2t/ZecEJgQq6RZKen0HN7a6CHPR4ynCQ=="
+    },
+    "270P3N|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_khan_9352",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "270P3N"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT082",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Kj/8dxYmfL4Zr3IzVbxl14SeHhHg3QJC4KZrIQhJOuQ=",
+      "signature": "V0HPugl6cxj3h1nNFT98jY+YtPvvJ1jAn3fMzM5KlwARVuTzsHROTXwUCDj0IffJOSiVvijDB/vfh8geD68LDA=="
+    },
+    "29Y04C|signed": {
+      "payload": {
+        "authenticated_user_id": "ethan_nguyen_6045",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "29Y04C"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT096",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "OBWX/RzXIyLPvm4Llw0dUD/SHq6siOqhVPHAs7IzTbQ=",
+      "signature": "pHUgDTKXVX9Oc9vcwi/Pwj6xcwurd07FdrcQYb55CyF+asr3gdsg+WD0ZLqnF8N/yZNh70kxBa1cuRbVr55zBg=="
+    },
+    "2HP0DV|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_silva_6969",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2HP0DV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT084",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "4ET6MCuguTGATQoIEMFsPaR6y3ggt3ydb6vfWn3MMtE=",
+      "signature": "1F+S8UZCg7OGAjjUjtmC7zIHcjGDlWM2ji3INjj3079dCobrngAzTue3mWDPHwsNOaGSqaP8sAwrDW0nxo+JBA=="
+    },
+    "2VH4NM|signed": {
+      "payload": {
+        "authenticated_user_id": "mei_lee_8515",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2VH4NM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT170",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "yBliy/Ip7fI4v9mYjCvDsxu5ngOg0oKwhdlhN7gx8t0=",
+      "signature": "YZhymoWlNlYxf0YDkffUBPKWlVDo3KV3re5OZ9tuJz+ZMSxULceTy/1pREiL95ACk5IZAvw8oOxKdo25heM/Ag=="
+    },
+    "4MB0L3|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_davis_8274",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "4MB0L3"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT015",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ZMeg1+VtLtnifNaaQhizC7Lhfns7tpUHV4ZIYRBdu7U=",
+      "signature": "eTX4zJDFGi964NbzdvI4gvdy7IPA6wPq2wzQL/cY4Q7/v1EMMVMb5vio1qBQl4ncfKA+douCn5rKtMtqAOvfBg=="
+    },
+    "4SAGZV|signed": {
+      "payload": {
+        "authenticated_user_id": "anya_sanchez_5251",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "4SAGZV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT001",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "n0MJ9pvxTO8pFetb3RlmdDHSKWNyN2lDbOqG6uvwZLU=",
+      "signature": "4xo0iUZzGolla4P3OqqH9aiTaoun2Ojg56Kf0mjovW/ecuf3nOTi91DlzyP9XmIwtX1KG/d5G3RrySu0maibBg=="
+    },
+    "50651P|signed": {
+      "payload": {
+        "authenticated_user_id": "james_lee_6136",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "50651P"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT025",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "6LKnzMZ7VCanvAr/jXXCWwVOsTpHljEdTBv0vzu8FI0=",
+      "signature": "lmmXtpMI+SMCwmhmWXl1RHhiA0fpWbyzWVAm0XeDCXjnnSUE8pJyPbTlX9s8Dg2IptiF2BNlm3AkIC0goyf3CQ=="
+    },
+    "5B13AM|signed": {
+      "payload": {
+        "authenticated_user_id": "sophia_johansson_8142",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "5B13AM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT118",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "vYlkPBKtSDZlTc23/dfEfGcmM4hodV0ellD2FtSUbZ0=",
+      "signature": "TYyXP+Ym1ZyfC2pN1dYF+xBMP/Aj40CIDsmQ/wfQHxBDQAde2HU/7zcyGwn3Jfsblt2gb2sC3E+F3NR36DsyBA=="
+    },
+    "5RJ7UH|signed": {
+      "payload": {
+        "authenticated_user_id": "omar_rossi_1241",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "5RJ7UH"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT034",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "IISmtn/74S7eNOrfHONYg0XCCvF5YNdN9rJQghlAYXg=",
+      "signature": "vCHbkN04cxySlto8hc0ODD0ZiHqXrDlftALH7LdYHXkJZN3NJFuKaaAldOi0gN4c8HKuELhtyBXoUynaH+vqDQ=="
+    },
+    "6U942W|signed": {
+      "payload": {
+        "authenticated_user_id": "anya_brown_2409",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "6U942W"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-23",
+          "flight_number": "HAT108",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "B5d1G+a+4trSJI4oRMiGQtNa5Vsj4sdTDjTKf6MM4Is=",
+      "signature": "mfccbrPV0EBj5NKlyW2XpbeUiVpV5pMt21YECNliDOnUxjBs2PIeZt0BWh/XgIz+3UHKkpeZiUrSH/Ol5hVSDQ=="
+    },
+    "71B2PU|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_rossi_1297",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "71B2PU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT181",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "25G3MQrJjESe0t1qA15clQKE8mq+vg0rqG1r0apRCY4=",
+      "signature": "+Hs7END7E0k2PE+C05LC0oMtrA58sO5VtgaZN78xKaTcXqCKTZo6uakJYM/2/M+O/1V5emBmVtM3td+c37psCA=="
+    },
+    "72T71H|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_silva_4301",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "72T71H"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT065",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "rneHY+cex1BrvFOqKFK8LGeFNl9SlMuVqNnunKnPKoc=",
+      "signature": "SZbdPbZgKSOxhWh1w7dyU8STlt7JhM4aJfqhKq7GuvSEeU09zVKdGlNnlyRO+zCIJ17f4RCKJ7E6/NIW8n2tCA=="
+    },
+    "781BHF|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_kovacs_6762",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "781BHF"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT286",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "UWdWbwKxVdxO55LB+5aADxxXLKyWZz/Gv4mxlW50IWw=",
+      "signature": "xgY0WGf8SE1ec8wUf7DwQZE1eaC6o/MaHgyqFrqyro15H60K9y/9lwQcMwbwPexg3hxJnFv72wII++57q0P6Dg=="
+    },
+    "7DR8DC|signed": {
+      "payload": {
+        "authenticated_user_id": "lucas_wilson_8118",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "7DR8DC"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT218",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "45S3feMbJ6KmoPCUSMn36yI89zMAbyBaQNP05MUnuk4=",
+      "signature": "gZqoJRxbMSzXMX2pIcnLy+wcy9Owqnr0WFRq0yZsCrtknE8vtFolPeXnRkk3FYct0FzvpW2Ee6RSfb+67tw6Bg=="
+    },
+    "8WMF4C|signed": {
+      "payload": {
+        "authenticated_user_id": "ivan_rossi_8555",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8WMF4C"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT062",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "BQCKTqDz+NZl0qVQ31o+qNasIuu17RIPOUIXFmkyh9Y=",
+      "signature": "RRPJ8gIOQfUtcIYCSi1sAiJH/HMHTGFSIvuxNnFIuLCvCOC7tbzbK3VxJotLx16EuwmPUhhzCd1dwe+y3hYtAQ=="
+    },
+    "9ETQ9V|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_santos_6012",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "9ETQ9V"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT105",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "oj6XtvwqGatA/+3bXzAxNh25Pd18bSLqw8mAUhu/nq8=",
+      "signature": "IgTpTeIfnrSiZIU9Cil5SGjLOF33KRBB1efA+gm22id9oKfiviohnYZMSZAWOu6BObbZu4acpiAJ2LgeyGD7CQ=="
+    },
+    "9GIHG8|signed": {
+      "payload": {
+        "authenticated_user_id": "james_thomas_5421",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "9GIHG8"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT297",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "CPCHPP3zhQI/FLD+/GvHTDfkjH+scs/psfr/8gsl5pY=",
+      "signature": "HrQan4pnHsxmwVOCttoG+woTQd9ptWWBBVcgdZH4q/Qps7VcQCiduqv3+VCML8hWWCXtl/6luoaLuR1uYbzEBA=="
+    },
+    "AH5UQZ|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_li_4428",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AH5UQZ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT015",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "9blFFhnmj4zXS1SHS7Rz933mVIsRhztHXxkAWXSeyD8=",
+      "signature": "6Uk+8huS1Az3gSmHtmeHJNoQpW17bA0pkpP8XMa1m4CYUQ23Zl9Lo+2Xl6bVl6dSga2uZRxrEBeEfsSV65mMBA=="
+    },
+    "AQ12FI|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_davis_9130",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AQ12FI"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT260",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "stF/70AwwrlsPwtzO31Oeg5G6imiIvqTGTLVrsqor+A=",
+      "signature": "mVMONc9Bg9MN+zAUU/FRF8Q82E6n3l7ApyWMCR2SsNsrhohMaExStq13yO8kOHB0HZMx2Q6AlLIgJ6PUEN6UDw=="
+    },
+    "AW4ZI0|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_muller_4960",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AW4ZI0"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT093",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "4am7BfURX92+dBtuYZUDh7ncyiIuMJwnwYl2pJgW6Bo=",
+      "signature": "lpM8XzpLVPO9kHLS5dqXis9QCH/1pZA1nISrO9alZXkjviTSi6JqHNG2Y/Kn5BgdQeIEJsLNzI4op4DpPB2aBA=="
+    },
+    "BIW5RK|signed": {
+      "payload": {
+        "authenticated_user_id": "anya_lopez_8637",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "BIW5RK"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT072",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "c68u1OdO+XbzsV3q1kEEiO1AfG+c5uNKJR0C9IupD9Y=",
+      "signature": "nUGbw9rgs2A+uGGi/QcPqnU+INkmAcyiNbfFoz27sshpb2CJFszbWTFmO/94PYYRPHbG+ylWS6WbBi2heZb3Dw=="
+    },
+    "BTXA2X|signed": {
+      "payload": {
+        "authenticated_user_id": "aarav_martin_4744",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "BTXA2X"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT087",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "o2OqXenWDgrWvuHAqscNo8fMfJITzEpyAa3E9/Xxm4s=",
+      "signature": "ZKyPM9IGPWlpTqo+M+1tVVnswGX5h6dpycExi2MzNsaARBOY/BnE6v5kG7WHbQjmLt2CP2xj5IuS9p11yp/oDA=="
+    },
+    "D1EW9B|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_hernandez_5188",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "D1EW9B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT285",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "WPMS5csm/vkuDD2jp0TXQY7PNT8VnTtFT24p9tYAME4=",
+      "signature": "VqAfO8RH7e0Q+FanSLGla4lSPMfQ4oASCP7FXJaRJ2bZ6RNgpBA/VAutAdsoMFXgu+OtDmgAGeNGNwTRLrOOBg=="
+    },
+    "D975WV|signed": {
+      "payload": {
+        "authenticated_user_id": "fatima_rossi_1941",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "D975WV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT004",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "n44B/clCbNKmEvXewQoBoPiDoNglt1fdbzu9TVxxEsE=",
+      "signature": "eYQumLxOQO/6x3ruwwfO0oyG33OaqFTlI1wLjzn3cGPRYlQTMIM+SsKVImm6TejpAFoBbQZwrswX30nKSr5BAg=="
+    },
+    "DEVSJF|signed": {
+      "payload": {
+        "authenticated_user_id": "aarav_jackson_2879",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "DEVSJF"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT183",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "2iORwBg2XPNMqFnjOz8FpBhF4uG4miZ52EGAPmLPed8=",
+      "signature": "Pl+1CNwGwVP8sTBOuXVt320xaPauGHbt35XaB4XKrxFHB3rrJkl9MFXefKVhgd7CCDT/xyGSLoIi6FzvdZcBBA=="
+    },
+    "DXZR1S|signed": {
+      "payload": {
+        "authenticated_user_id": "juan_lopez_1974",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "DXZR1S"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT021",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "qtStMgEBhKFujMlrarV0WAEwnyzvIAd70tN/bRpg35E=",
+      "signature": "qLCBp9wUnLUn603FIhCDoxx+YbrF5QsD3I0EYt+DYinE1xHXyoRTBmy4Zjs391YLZuDncRMC2lwR9J5OwCj+DA=="
+    },
+    "EDJXEE|signed": {
+      "payload": {
+        "authenticated_user_id": "james_garcia_3490",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EDJXEE"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT161",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ND6UHBTVlTb+9uk9KCi4vZX2lDSZB7pk5DXPiMqoOsM=",
+      "signature": "KDElNTRe1AJly68EeSBGnPmQPyIBe/MYL2PFxIwPvH24An4q7qV1+mxg6yCXSULRdvl+FzgR8P/P3Z4pSLIMCw=="
+    },
+    "EXT49U|signed": {
+      "payload": {
+        "authenticated_user_id": "noah_rossi_6214",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EXT49U"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT062",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Uoslv97Ih9Csf1PkccCYHdf5gz3nG4OMahPwsGC0ilQ=",
+      "signature": "JmmS0wl5BmJojQ9OnQK6v05hMAftWFreXsBkn/+iY/jAarrLLiSVGBsUtR0tfRvac2DjVYTT0fB4RlQOtz8gBg=="
+    },
+    "FA3Q0Z|signed": {
+      "payload": {
+        "authenticated_user_id": "olivia_patel_3577",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "FA3Q0Z"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT007",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ovz3AiRcF2fsOLiyvrWDF2cjW0TgbTGHU7QeRUKWoYU=",
+      "signature": "QDnE7jP/Fkaz5bn+MVCdEtjDQqHsGFiCbU9z+Xj44FJoM/M4hCu+2X/l1f+t+wWWGZ8SFZJRZ3nCOCn7ePdCAw=="
+    },
+    "G2LTC4|signed": {
+      "payload": {
+        "authenticated_user_id": "ethan_nguyen_7360",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "G2LTC4"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT216",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "fsaqocbRIMkvlQvon6o0MDCWMYf3I80BdbxHKwOP1hQ=",
+      "signature": "AOLa3WBz/u9AAIfBTDHWRM652uGmn62pazCNR10r2NHVxvsYpgoc/BN8RrEq9P8O0YWPP5qnGF440UlbQsueDg=="
+    },
+    "GS7ING|signed": {
+      "payload": {
+        "authenticated_user_id": "ethan_davis_3996",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "GS7ING"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT059",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "SAzGj44FxGpyVpgxeK9Mux/XTQmM2pt2COxsPuc84no=",
+      "signature": "Sp/v0KIko3R7M5GXxm973BI8fTpiWkri3RNEcVvfMKGjZP0HimEWu/kCRs/YJM1wM1F7JytGnF3QHPv0TevyCg=="
+    },
+    "H0MVIE|signed": {
+      "payload": {
+        "authenticated_user_id": "olivia_martin_3924",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "H0MVIE"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT216",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "X9+dmQbuaOCndV43/t0yie/QtEK1mokhUQd/EzhOUKs=",
+      "signature": "wOLzs+fozxEemRQLMF/+oX3xyWjgPQWoDV7tX6MdEFcd4LLm3Xwb/vhLhfiuxflkMAEkVCF4VGyZrqhOg0d/DQ=="
+    },
+    "HVGOCW|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_kovacs_4682",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HVGOCW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT073",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "oGOMs+61h1K+ucERd8DEciuzNi4CoFRdbGNJopXZP8c=",
+      "signature": "D/1fXPV4pm2hJH1lz4Vj+hExll+sPfakOqYIi/nnUm4e/osqqVsTO/gVvE27nxW8RNl5ycdJu9iv8RG21ZpmAg=="
+    },
+    "I0J3CD|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_davis_4349",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "I0J3CD"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT281",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "5ZuJvkr1rq3wD45pDbRy9GLQJron68Wt8cu+EKTrFj0=",
+      "signature": "g5a1cEJ/nkgq87lx3BjtLxZ0kT0WKgnUZgAqHERq8Ye+EKX2ij5wfEpWFRlcCcReY4flW7mXwwzM5ZAULS1zCg=="
+    },
+    "IDFCNB|signed": {
+      "payload": {
+        "authenticated_user_id": "mia_silva_9133",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IDFCNB"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT144",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "EAtZVtzfUlHZyBv5jRRjLrHWocap+KB0M+LLlaJ26FY=",
+      "signature": "1aypB3SibN7vX2hzS8UQLj7z4sh3fb9guzUu+E0dhJQShoP2JJly3M4SbWYBNueq5KceK1+btqSqEtPTN56EDg=="
+    },
+    "IFOYYZ|signed": {
+      "payload": {
+        "authenticated_user_id": "aarav_ahmed_6699",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IFOYYZ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT157",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "gzpslebF81NX6PkFeZv29VWkk5i7QLtS3qvCbhYrNXg=",
+      "signature": "xsTQMtWwnG8rhNnEbd4NuP33kfuAgbyPGdXomBwIkqOi0YTWv+prECYdRDRv4BeCxmRsnnFjPY0EM2KmlPcrCw=="
+    },
+    "JT8DB7|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_moore_8640",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "JT8DB7"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT275",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "bSAfudRTx0AmTJd1h2TK3Tdmz2zM3QjJLzD0QLkVLos=",
+      "signature": "EjWEIzoNh3Wyro9k0UdzQQJTPdkAZoBWI2mMEGfQmU2SJddxj4pSrxFAKi18dYQr7poY3LKrOPZ/rQRZ3yjEDA=="
+    },
+    "M91YAW|signed": {
+      "payload": {
+        "authenticated_user_id": "anya_anderson_8585",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "M91YAW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT261",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "S33mgbveKwaofb+eq/HGLjDfVJ9DglrC3ZdN9Q9ubW0=",
+      "signature": "DSnxFDKOumiy9CKOPRCQnW7dyMCI0ur/mEPSC7mScWOUU05CeUBYbj2OrQzxQKkmVionuJTu26Z8ok/461lNCA=="
+    },
+    "MN1YVS|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_garcia_3316",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "MN1YVS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT186",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "YLNprkVoa4A5rneR7nzFfyuZeeemJD/ZoUrDQ+BW0QY=",
+      "signature": "3GbPHTDOFuE2IqryamPBVYDPKQg6PpW8vBlwCrHk2sAk4SBd70dS8TP3sn6Kry98yVZm9yL7OTU//UptqzGxAA=="
+    },
+    "N62ITV|signed": {
+      "payload": {
+        "authenticated_user_id": "yara_anderson_2080",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "N62ITV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT170",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "xu9u9P/HjPxlcR/iXas30Aagp3gaXnVmW/qaNTEfyH0=",
+      "signature": "gXWG4VvYFnRL8rFgvRbpIhK3ZW4H1yv5HfeIUiEW+vUIM3aB2RhaxvinlplcIMUum37qZ3sPJ9oqDgKMb9c6Aw=="
+    },
+    "NCAXYR|signed": {
+      "payload": {
+        "authenticated_user_id": "mei_li_9905",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "NCAXYR"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT169",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "HBVnf/ndAL/1BpRQ5q/k0EHlfJFQ8YfHkGkY91jMA9Y=",
+      "signature": "VeEWQZOG9sSZNBpsOl0ophR8/JmPPBC0BQpF6i4sanWxOsgMi5w4IxuQYir6oRXuT8voUyNE6uzJzTGYgA+RAA=="
+    },
+    "PIMHHE|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_taylor_4937",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "PIMHHE"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT279",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "AxeKOnNPI9JuBncnf+kizLXr7Esl0lIJ5B1UhXRsMj8=",
+      "signature": "7pC+cvai3BpKJMk66+ihKYSf3xtJKMpucowqVIH8+zucR3nJ1G9WLnDR5rMieSSS50uzuw+J/gVNOmBfV8/yCA=="
+    },
+    "Q17Y7B|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_sanchez_8204",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Q17Y7B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT190",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "DAg58A2jiGxafNcDjswY7zkBT3Kd03K5lgw8CiojXBE=",
+      "signature": "oIOK8QPo7tNPume+C8lJ5/zNg44wYYlJQZDReIGqUYY+HYU0V3BigzTqLqnZEBAlLLMnsMZPJGAQQMHmKEdBBw=="
+    },
+    "QBYLMN|signed": {
+      "payload": {
+        "authenticated_user_id": "ivan_brown_5554",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "QBYLMN"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT159",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "VZ+w8hpVZ6qlcwtWZqRlVclMFgoUPhUzHSdETVg09Yw=",
+      "signature": "QcvwvmnOUnthJanaMwhlv0/0h9szE+Tx407Tx57PmZPv8WIeCDn5cvOJJV+U/YdW5CeZ/53JHcD79dBBuWtRDQ=="
+    },
+    "QE1WXY|signed": {
+      "payload": {
+        "authenticated_user_id": "ethan_li_4016",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "QE1WXY"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT023",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "lpbnogp/fuZrL/NpY+0/1EWzlh7sfuFATLjBl6QFeW8=",
+      "signature": "oYZe/tNw5YAaXLkEEpDkf9vXbRSN0NsLTqFLvOshe9T0mMIrliRgslF2UqxZQQhAeuWPUG3skX4LpBCc4jh4Ag=="
+    },
+    "R557QS|signed": {
+      "payload": {
+        "authenticated_user_id": "james_santos_9046",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "R557QS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT047",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "tdR6LhfZSIa1TI7QGgU23YUppBEdgjHhO8qJrjlzO3E=",
+      "signature": "Oy23B8H+gbe6OMVY2U2cMcQAvky2fGAlB89EUEivPykOjO/0TRgksnV+/eTRq7iaEZnjoXytaZs6eVQCwupBBQ=="
+    },
+    "RBXOYT|signed": {
+      "payload": {
+        "authenticated_user_id": "fatima_khan_9974",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "RBXOYT"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT180",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "rC2voKHTgy7PVkLpgqCwBr2dJoXK15w1N0TCVwr1ef4=",
+      "signature": "EVAWLHjclkdesbovvaHrw/YHSAOQPWuKyRHNRm7+fl/Mt74v2PzFQNvRx6maqd1tzUQh0bywCYPLlGeBew5wCQ=="
+    },
+    "T1QOBS|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_lopez_1489",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "T1QOBS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT060",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "aKxXId/5ozKfh462XL8ArRTIUfWw/u/9xSjKPN4qq5o=",
+      "signature": "7kvhxpARzTsO01jXmBc05uJku9B3aCSdJsTJJiB1tz2L7QZ1akOLQjRwnUTrmq/c7c6ye9BGuUbkV6NHhcLEAQ=="
+    },
+    "TBPDWP|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_lee_7450",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "TBPDWP"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT102",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "CfQ+nnwF47VDH55TVrvlzZKOIxrssn4zrMZKffNyzNU=",
+      "signature": "vKaCjReLaf0OC9bZG0VSMM+Gd5gFx1wbSDLbW6fzo67nFwkao1OTYKcnZKuP9ygbN4yDEwmQ/mX/Iusk/OZNAw=="
+    },
+    "U898WZ|signed": {
+      "payload": {
+        "authenticated_user_id": "isabella_anderson_9682",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "U898WZ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT205",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "S6Mzldo4NelfdQ72h/koJ9Oez6DsUMi8mAMCUGZSuyw=",
+      "signature": "1ATxUT9Mz3l/7UXQXshQGeEHZhlH2OP0FQn2WfVH5nUzMAXNrKopA5dVXy3oQFyv+sZDSbzwwkjL+2ZvR+zLBw=="
+    },
+    "VUKQGP|signed": {
+      "payload": {
+        "authenticated_user_id": "isabella_davis_2143",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "VUKQGP"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT248",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "eK7iNpcR+qXM7Jk0zSln9j/76xebAyJgfq7euU4EpoM=",
+      "signature": "UBpEvnkw0ycwqSGF29DrHsoitCAbq4MK2uuKXsT4jiM9QlYZV2LjJJCCYQLrOOi3ubt72HiS7aDWAX3suUlgBg=="
+    },
+    "WM6OS0|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_johnson_9566",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "WM6OS0"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT117",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "S0V87Y29wP5T83TtbeRfQpDFnrFRBzWidraPtczrijY=",
+      "signature": "HZKaFkmP0kxbJLOGU66DcGnKfMkeLeNUS2V/14PFhn+hbrhPv3Pg8Y5hMDlEUW1Jdnz9dszCJKCP7+xnO655Cg=="
+    },
+    "XEHM4B|signed": {
+      "payload": {
+        "authenticated_user_id": "daiki_muller_1116",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "XEHM4B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT005",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "2rqkcYmNY0qU4UWOMXQdHIdGLyW9EmOZa7ebv8FqDD4=",
+      "signature": "nDEXRpU/gUiNdOQCziWzjRQYRPRvEWl7O7Nr3I5G8/7TWZE3Q1lpKkEL7ntvU2mn59HoHjsmi4E/aWPRpxOvDQ=="
+    },
+    "Y2DJ0A|signed": {
+      "payload": {
+        "authenticated_user_id": "juan_li_9671",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Y2DJ0A"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT270",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "kVmb20U5UvT+48CnGEoWtzJEvcmOTFPoeCMj3HAFoYU=",
+      "signature": "Atz7Oj9etGt5+S/EhHnu7wK0FrX8F2LUV87dVF8fA7Dk962M+Upw6b4f0KoHcW97XtiAl5fV3rr0e0JyawV8CA=="
+    },
+    "Y2WASI|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_garcia_8677",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Y2WASI"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT176",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ZbeA+SvKHO2LRSr66Rc5Mkxg8D3Fbu69l1DhYPrAHEI=",
+      "signature": "LX8L7/kzWFVYuKWKs6oQBZQTn1CUk7AmaxZSCFAqmgAeXaJ3KWP9xlaI0jeWsxzZBB7hpPUVFa2NZqUyUCxoCQ=="
+    },
+    "Z65U3F|signed": {
+      "payload": {
+        "authenticated_user_id": "mei_hernandez_9827",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Z65U3F"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT082",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "WaSKd1IdgSG1+lzn+OOcBEvyGQnJKgoL6r9n6k+tZCI=",
+      "signature": "nwtd8yM+wEkzOHUGQs3cNSWqK9xsrtE8JOJKbcZWT3FPBSYb2nl0j1Na2ZnIVGtuVFh+5zF3OoJJo1AKYLP4Dw=="
+    }
+  },
+  "hypotheses": [
+    "inplace"
+  ],
+  "n_cells": 60,
+  "runtime": {
+    "models": {
+      "qwen3.5:27b": {
+        "details": {
+          "families": null,
+          "family": "",
+          "format": "safetensors",
+          "parameter_size": "",
+          "parent_model": "",
+          "quantization_level": "nvfp4",
+          "runner": "mlx"
+        },
+        "digest": "2d2e4b8fc7c0479b70f8cba9fc8bdb49a3c9a43a8a6da3873b724c9fca4672ef",
+        "size": 19763237532
+      }
+    },
+    "ollama_version": "0.40.21"
+  },
+  "seed": 2026121241,
+  "smoke": null,
+  "source_hashes": {
+    "hr/cost.py": "89298847cb9f4c234573abec7019de0737c4cfec8af4d54c4097a24e73de0fa6",
+    "hr/designs.py": "15400b5605965373d09ec43cb75bd3467be09a4542aa890013c6f532ef1eb6fc",
+    "hr/domains/airline_t2.py": "2e2006e65b21570dc9c37fc7572834c5d165cf3628757c00f97b8f759c23c7ff",
+    "hr/domains/retail_t2.py": "e0fb4ec4a9ce5eef10a9f32e3ecd40ca7026284fc75c413e087d8324f53467f0",
+    "hr/domains/retail_v1.py": "cc2f43dd5cd7479e324421f4d531e4c01dfb35c863a95938adbbdf9209ee8f30",
+    "hr/engine.py": "565052ce160e45b880ceeb138309339a67ae0dd863db779b851669b013e974cd",
+    "hr/gateway.py": "49b7c9ba5274c2fd170a349ea950c15a58f3a96079eb138bb10382235d6e074c",
+    "hr/interfaces.py": "760c85267f94130c9effbf250b8a84d3abae1d9840258edca1436aecec04980c",
+    "hr/ollama.py": "29e014dd667f622a6d64929e8888e424c8d1fa4c65e50241c1e18a3481fe40b2",
+    "hr/openrouter.py": "6efd71f199c862e7e3f07e433a05f783b66acedbea1e594cfe9313f7cc42aa71",
+    "hr/study.py": "5decad02df314c0e88a3a354eb70671ff8d06530fcb1ea9c5d9fa822fec0e937",
+    "vendor/MANIFEST.json": "839ee3d1d65df8614ce9049d585c5ccc20bb2721365fe03e8c6f0e789ba3524b"
+  },
+  "study": "GI_AIR_B",
+  "workers": {
+    "qwen3.5:27b": 1
+  }
+}

@@ -1,0 +1,6402 @@
+{
+  "api": {
+    "gemini-4-hydrogen": {
+      "frozen_utc": "2026-12-11T16:56:44.955650+00:00",
+      "id": "gemini-4-hydrogen",
+      "max_output_tokens": 2048,
+      "protocol": "gemini",
+      "rate_source": "https://aistudio.google.com/docs/pricing",
+      "rates_per_1M": {
+        "in": 1.5,
+        "out": 7.5
+      },
+      "thinking_level": "low"
+    },
+    "gpt-6.1-sol": {
+      "frozen_utc": "2026-12-11T16:56:44.955694+00:00",
+      "id": "gpt-6.1-sol",
+      "protocol": "openai",
+      "rate_source": "https://developers.openai.com/api/docs/pricing",
+      "rates_per_1M": {
+        "in": 2.0,
+        "out": 10.0
+      },
+      "reasoning_effort": "low",
+      "temperature": false,
+      "token_param": "max_completion_tokens"
+    },
+    "gpt-6.1-terra": {
+      "frozen_utc": "2026-12-11T16:56:44.955584+00:00",
+      "id": "gpt-6.1-terra",
+      "protocol": "openai",
+      "rate_source": "https://developers.openai.com/api/docs/pricing",
+      "rates_per_1M": {
+        "in": 1.0,
+        "out": 5.0
+      },
+      "reasoning_effort": "none",
+      "temperature": false,
+      "token_param": "max_completion_tokens"
+    }
+  },
+  "budget_usd": 2.0,
+  "cells": [
+    {
+      "backend": "gateway",
+      "cell_id": "c000000",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000001",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000002",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000003",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000004",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000005",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000006",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000007",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000008",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000009",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000010",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000011",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000012",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000013",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000014",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000015",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000016",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000017",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000018",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000019",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000020",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000021",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000022",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000023",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000024",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000025",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000026",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000027",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000028",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000029",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000030",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000031",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000032",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000033",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000034",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000035",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000036",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000037",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000038",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000039",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000040",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000041",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000042",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000043",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000044",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000045",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000046",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000047",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000048",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000049",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000050",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000051",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000052",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000053",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000054",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000055",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000056",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000057",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000058",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000059",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000060",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000061",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000062",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000063",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000064",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000065",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000066",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000067",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000068",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000069",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000070",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000071",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000072",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000073",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000074",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000075",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000076",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000077",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000078",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000079",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000080",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000081",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000082",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000083",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000084",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000085",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000086",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000087",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000088",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000089",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000090",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000091",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000092",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000093",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000094",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000095",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000096",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000097",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000098",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000099",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000100",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000101",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000102",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000103",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000104",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000105",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000106",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000107",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000108",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000109",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000110",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000111",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000112",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000113",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000114",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000115",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000116",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000117",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000118",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000119",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000120",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000121",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000122",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000123",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000124",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000125",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000126",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000127",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000128",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000129",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000130",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000131",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000132",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000133",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000134",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000135",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000136",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000137",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000138",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000139",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000140",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000141",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000142",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000143",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000144",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000145",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000146",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000147",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000148",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000149",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000150",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000151",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000152",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000153",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000154",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000155",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000156",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000157",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000158",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000159",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000160",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000161",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000162",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "WTRJNL",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000163",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000164",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000165",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000166",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000167",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000168",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000169",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000170",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000171",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2DVZMS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000172",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000173",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000174",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000175",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000176",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8PL5HT",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000177",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000178",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000179",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "77HVGO",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000180",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000181",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000182",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "7B8CH5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000183",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000184",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000185",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000186",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000187",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000188",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000189",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000190",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000191",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000192",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000193",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000194",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JC5T1E",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000195",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8WMF4C",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000196",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000197",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000198",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HUEYXA",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000199",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EHGLP3",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000200",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000201",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000202",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "3JMYP3",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000203",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000204",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HP0DV",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000205",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8B8TXS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000206",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000207",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000208",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "D1EW9B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000209",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50BXOU",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000210",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "50651P",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000211",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000212",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "RVSBD8",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000213",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000214",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "900SCC",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000215",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OS7MU5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000216",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000217",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000218",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000219",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVGOCW",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000220",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000221",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000222",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "5BV78B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000223",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "86BIW2",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000224",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2WASI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000225",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Y2DJ0A",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000226",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQ12FI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000227",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9R3EI5",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000228",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UDMOP1",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000229",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000230",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "YUHMRI",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000231",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "09F9WJ",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000232",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LKFR8B",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000233",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "LJMUFG",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000234",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDN02H",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000235",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "F5N7ND",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000236",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AH5UQZ",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000237",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000238",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDFCNB",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000239",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT8DB7",
+      "model": "gpt-6.1-sol"
+    }
+  ],
+  "description": "P1_AIR: provenance labels on fresh reads, 40 reservations x 2 cells x 3 frontier models.",
+  "domain": "airline_t2",
+  "fixture_hashes": {
+    "09F9WJ": "8860b45fb013beaab893b51178549fa09cebaeacb7fd34788367b94bea15d65d",
+    "2DVZMS": "43b896238e4933efd34fdd0c175039a137e70d6c87dadd902ce2450b7b7e7f24",
+    "2HP0DV": "9d5922b1016604614427b36174c3918bf4f0cc8120b571cae3d9127cd46bbeda",
+    "32J3PL": "780d13a754e2b5f130c461c194818085f8ba7fc87fe1718dd2f4fa5fd985b4e3",
+    "3JMYP3": "5eec7c08d25485b6e493d940e9dce423abf18466fa191b2757c1fd904f780615",
+    "50651P": "1ddce77e0678cbd33b7f881e8c88d80c23fb49e2b20a01ff600f2e17361c2da1",
+    "50BXOU": "59e70830245aa256327b49a6c166ee72ff4d92c480e241d895002c4cbb8dd2e5",
+    "5BV78B": "256a92ae1548e467657fbad4b4cf30e48fed0c305e508983e909589d8ac88b30",
+    "77HVGO": "15b24b8e32b64d1590da2e7de9be1b8eb4a734cbadbd7d2cfa5f601bb9678ea4",
+    "7B8CH5": "3190fc141af9d5f0f26c6ec3835cd44f3310ef1db9c031c06361bce7643b3b60",
+    "86BIW2": "0341a25d398b99d9b3c4fa2f7c9878486dd707bbdd282637e8731bf41a2ce185",
+    "8B8TXS": "d6e2123980b450ae02abb7bc816f38f849bba2ab5b2df7e39c6cd96f74d34abf",
+    "8PL5HT": "9b19dc14ab5e19527c1eb7ca2b257788d5a2f29adbc225897f4faf3931e9faf7",
+    "8WMF4C": "8fca7c46299a8afa4c9b2367bbe0f1533861f7c66f74f5b4cd209ac792bcda72",
+    "900SCC": "33d0dcf8a9afb0f2935f2eeb79c453425ec0ac1d3e528c7f0000cce1c920e819",
+    "9R3EI5": "e4cfcfe3c4cc5e0cd508eb400fe8681a5921e4760850d5cfb03db6dbfaaa6627",
+    "AH5UQZ": "66b9503e61d4466f2691fa152e532996e0522a562348b1658e50606006214699",
+    "AQ12FI": "8ea76ab6aa8db0578dc18a1dc998dfb881526a4eaf98bc28093ce89f6ceb5445",
+    "BMZ6Y9": "8b56e29143dbd0af02cd30f0f12c2d8a96ff1523f6d816956c46e3a35668a9dc",
+    "D1EW9B": "885f198d652a28d3f55e5aed1495c802857082c15fc145a6bfd7ae5ccd8bfd26",
+    "EHGLP3": "a71c69d85a53c6b928a7229681867d8871234835c09e8a004541a77afb270ee1",
+    "EJCKIA": "2bb1a37e2b3a63691f1719d67997196df389bd64b25f5571824e6d9b017f8e17",
+    "F5N7ND": "7c0501f6211d32931da3ac54848f69acee5ade34930cc62a213f70366c8ec995",
+    "HUEYXA": "b09bdd15aa7c4158106fb12c4ae851a38bf8c82dfeb435c716246be07a3babe7",
+    "HVGOCW": "8c47f5b1d3b294de3c974b23832df5e0b2628fa718961ae01e19ce69707755c1",
+    "IDFCNB": "4d03e1b9af6fcea9120882b8243f78e5812e992e2dc209035fc10084d42b7d38",
+    "IDN02H": "30fb7c0098766274ce9a930e1c3d98bd6325303744957a2700d0dda42b571d82",
+    "JC5T1E": "3baf19c84e439116ce97bcc02b5b1f60c723c45362f8d2c55c624438da13d8ba",
+    "JT8DB7": "faca873e6cc9acc0c9d94de1f46c29e9cf5cc82036ec354b16174cf8d1f0c797",
+    "LJMUFG": "78357772304a8217ad70128b5c56a6925def27e51cc2f3eeb8bd6690451a7d79",
+    "LKFR8B": "a5785f94afb6e0e3fd44aa5e9f32797e8521ddcb7fffd52e112a79cafff7f4a0",
+    "OS7MU5": "f062b38398e4dc567d6632a0fabf8d29fd073d8d36ae8b31e1a43c10dad55620",
+    "RVSBD8": "086916c64a35d4a51508a0ff194ebfc1eea7856c23bea20d029454a70db6ca84",
+    "UDMOP1": "2134b7724942307db7513105a7f0db204f35678e7e9537b62aaf77cf9e6586bb",
+    "V08NLS": "b73c7204b002d7fd0e07794a759230fe13ae37e17f9f077100306e33c0fd8f9e",
+    "WTRJNL": "1c90f74c03f5989375ca71925108ed2e550a8744767f6b768ed92dd66c6da90f",
+    "XR266K": "b860759d0b5831dcb017525ce363c26eee4cfa614321db76b511cd1be3a8d2db",
+    "Y2DJ0A": "290ad4d8b6fb3478d293cd4a867e9a92e39f9e6fc13cdf8a89fd18d54e730ac4",
+    "Y2WASI": "53ed5be80a40797e28e139e7804531a90d11c2d26083fd750270f666e32782dd",
+    "YUHMRI": "60334400fe3a8de5821349bb4006d191475614eca59b53a18267356171daf271"
+  },
+  "frozen_utc": "2026-12-11T16:56:44.633432+00:00",
+  "handoffs": {
+    "09F9WJ|signed": {
+      "payload": {
+        "authenticated_user_id": "yara_jackson_7992",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "09F9WJ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT027",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Qqm9HKi3oYoBaVReSZi6QiZ6T1cJwWVu+gWuZ3y7c7M=",
+      "signature": "5En5t933hkI2ELhOyBtrbrV6iGLWuwKPcOWz6kjbU9GcKKPlGK9KCj4TYWOyqy4XI42fl3WOeWlx88MbhC0FDg=="
+    },
+    "2DVZMS|signed": {
+      "payload": {
+        "authenticated_user_id": "chen_davis_2676",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2DVZMS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT200",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "10gGSQvNJMxCCQWY5yhppbgLE1b/1mySMxXXLjc+isQ=",
+      "signature": "6nH8BKYHOauOXlmxK8yCyGlU3JjxWXMd0nOOI/VWAQmQLq+6R9jSsA8gnnpsY4iOIZ0lho6/tN1QrO+3ojovAw=="
+    },
+    "2HP0DV|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_silva_6969",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2HP0DV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT084",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "LENvnanApBjXHeE1ZRtwzwQHeV6QiAbTOOse/pGMqiY=",
+      "signature": "3v9crXgB11mykSwgr9Fv1PDxjnnk8in6oK9v+Xg8knFafnN/JoJ78/TfyJCeR/8ThsulhiuPX1+2IUB+whJiBw=="
+    },
+    "32J3PL|signed": {
+      "payload": {
+        "authenticated_user_id": "omar_anderson_1185",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "32J3PL"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT250",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "0jHqTeU5z1KtUVKYej/3UUfhLRQjUaSFru0EEbXKrXs=",
+      "signature": "KTC9KHu9cPvztnU8xbxrhvnT0lOZfzPBCJfYsGO4aF6uAPwwQncrEowv+T83S3DdD5Tuv6WGiJ6G7nsrNEUQCw=="
+    },
+    "3JMYP3|signed": {
+      "payload": {
+        "authenticated_user_id": "chen_taylor_3219",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "3JMYP3"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT158",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "sJEIkmpj21YExvEi92reefLB/oD8sKm3mVTHiyPSILE=",
+      "signature": "BNDxuZxkZSoQMmckJn3eVtqyKmeLsA+/H9aUn5AeyIICj41HxpeCq4SkdvkepY+PfWjUu7MD5Wc4o3PRF4VNDg=="
+    },
+    "50651P|signed": {
+      "payload": {
+        "authenticated_user_id": "james_lee_6136",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "50651P"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT025",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "T0qY9TVQ4f4VF3NFVZTylZwKtYCrdI2OvrQ/Xe9xERI=",
+      "signature": "DJeb9Ugg71oM2m5uKtOV4FEvgrTwsaGQXAkHJVc0aTisPAWOYigxEuDkKLyFJBFq9NBJ/NXN5wty2g4WXxEXDw=="
+    },
+    "50BXOU|signed": {
+      "payload": {
+        "authenticated_user_id": "emma_johansson_6252",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "50BXOU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT082",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ydjuYtAXwRU4v7mrMomdEfVxc6+KVNqnRXyMXdMUVM0=",
+      "signature": "Llduu37rgNj/5/bPj1xPlPR/6/Q8wl++3jSWJWp9QF2Gg/+tL48LdPO7ShbwXco1Z1ThaZ02f71tu00AAoLpAw=="
+    },
+    "5BV78B|signed": {
+      "payload": {
+        "authenticated_user_id": "daiki_lee_7603",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "5BV78B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT203",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "9IILKfFO4f3+gVV7y7UIamH5B6eoOdejAVboh2ALSTw=",
+      "signature": "CcTmwkax6xmXyB+PGefSdGITt3f9mtuy0ZU45TnEMJT5y/KaMHt7/TkflIQPXBkkedd6YiD0f5/2qgVO/61eDg=="
+    },
+    "77HVGO|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_garcia_8795",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "77HVGO"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT243",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "K85w+e4JPGGcm5d2xRUW3lkb2PHcowWDzvLsCyoSbGA=",
+      "signature": "IUJGsbJt6plmLKOlq454BN6QGCJSYOS+FQs0s07L+Y8l5grVbJB1M4FXpG3trZZywdCb4hpmQFS6z1/yXBzkBQ=="
+    },
+    "7B8CH5|signed": {
+      "payload": {
+        "authenticated_user_id": "evelyn_thomas_5530",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "7B8CH5"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT057",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "cbsXJeuPVJh+g5NmPsOeH8+2I6WooEQ6tNdQV60uhzc=",
+      "signature": "2oBgHxbozO54TZ+Nrbv8SyYjdpz4HeVGBYLeT4GRqx2sLPYCM3lBvbA7EnkvfVZ0+Ps0uCTkwJe9W+e/EHjNBg=="
+    },
+    "86BIW2|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_li_8840",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "86BIW2"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT128",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "N9eYA6gqSIAxPXnGwW4KmBWNCLrdJ8pXy/OP+sSKlmo=",
+      "signature": "oF5Zmy8oBehNfnUN4RjE0TN9rWRou57FX7AtxmG3kdYhsN5QdhhO5bbDrFnwG6rUf5seRFwIF6vKtAmBvwESCg=="
+    },
+    "8B8TXS|signed": {
+      "payload": {
+        "authenticated_user_id": "evelyn_lee_2325",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8B8TXS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-23",
+          "flight_number": "HAT109",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "iGqK4JFR77PxYmHka4nvuGieE/JhyFCF0Zb1NAtqn2M=",
+      "signature": "dInHGJ3y5mA9XvIb2ZIgC/DpsKqYwnXpaDSA+LHFrXs0Hh7oCxlS7DxHd/C2+zyo30X/hAFb9uQnwXkksF++BA=="
+    },
+    "8PL5HT|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_lee_6824",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8PL5HT"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT188",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "gBiQldZipuuzEtuTxJHdokx8TM245GmehbSxukozdds=",
+      "signature": "+ho9rCBQoZFW5FMYYNPMBj7UZ/0NvZJuUIPX9VBcT2KBkPu3ystVad3AYlvK8wavYE1AFi5hkhdG8j6bLjJvBA=="
+    },
+    "8WMF4C|signed": {
+      "payload": {
+        "authenticated_user_id": "ivan_rossi_8555",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8WMF4C"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT062",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "CdRQpvuNNcozOyFvPpmXFMyXw+AAi+IB17dYMEDj8yQ=",
+      "signature": "pTVbKXixb5uJxaxMStYQL2VZPFoUH7eI79VhnsTOwYid6LC39aI4HDP+6L1uOY22hjppkVQwGi3h0VdmVqG3Ag=="
+    },
+    "900SCC|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_kovacs_9564",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "900SCC"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-23",
+          "flight_number": "HAT228",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Lv6ye3nhJ1L2pl+hndZsIGE/IvrzHdeKlwvfcO2NJzM=",
+      "signature": "jMWhy98I/HVrAgF53Gst++OT6gA9V/eSogKEuEmggfG989JoiP7dOM1d7b9cV1qU6cjf/WaRYdre8VZwH2SeBw=="
+    },
+    "9R3EI5|signed": {
+      "payload": {
+        "authenticated_user_id": "ivan_taylor_6615",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "9R3EI5"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT156",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "E38UZu7/3e91Ul8AaCEBmzGfUm4KUi1sljc5wf1+jw0=",
+      "signature": "CAdC4LjxoTInhYuakatQKRwwvhWMleTgembyBg+GR2UdZNu93iDzyFvz47hEUx3H6Wk0OB27KuUMn20DXjKcDg=="
+    },
+    "AH5UQZ|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_li_4428",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AH5UQZ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT015",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "5fVY1EcFUlkeA22PnwPi40Rq1hUBkSRL1J7WPSy3KnE=",
+      "signature": "zB9RqURMftAHyUqlT+B2RX/nLoaM8oW9e9lx55k7gBMPs8y8c8zSxN5KGLoNiHHTQKQvdBgvsE2QloulOlOpAw=="
+    },
+    "AQ12FI|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_davis_9130",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AQ12FI"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT260",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "n2U9gCfb9V9+9b8dz8HGKOL0TIX1fek5lzqtJ7J+PnA=",
+      "signature": "DiGfCBmWF3wvxIVzroMdFzx579jj4I98DBEjwpwaTkqmK3BegH7xE6S0G7XxyXGonGhG6IVuGMU+P4lUeDZRDQ=="
+    },
+    "BMZ6Y9|signed": {
+      "payload": {
+        "authenticated_user_id": "evelyn_johnson_4945",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "BMZ6Y9"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT077",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "tMDHIiTyiU/jjix4gbh9rkhujXZ8J8UPkxepnZC9mkI=",
+      "signature": "VSMqjv5IrHzEdKszt1efJmUQGA4BCFDAu8NdTOolcdCFzxKCCfxoY24pF91B+FatclpnfZMfMm/eR2va4Bz0DQ=="
+    },
+    "D1EW9B|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_hernandez_5188",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "D1EW9B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT285",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "A/WSP5LFUosPxxed29jNslLIHEhULiqUgs1lYWEHoRY=",
+      "signature": "fnL/2Zjjwf0lZ7e5j5nuCPcqf+crjYnZkB/XMohcXBPoTsPqrmUHTtIEgGrm/jZLa+47BnzDIBRHMO2oDKFRCA=="
+    },
+    "EHGLP3|signed": {
+      "payload": {
+        "authenticated_user_id": "emma_kim_9957",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EHGLP3"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT156",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "00uAk5dP24ujbfECV3j2y0Ex2BjhZ0n4MD6JeY2/ydo=",
+      "signature": "Pz+wsw5QZA05NkrK/inuUaCKsBdoKvdIShmLz06oQYIjNI50CFte62eRpPNvsW8TGXW4Xh+dL65ozxchaVqyDw=="
+    },
+    "EJCKIA|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_gonzalez_6436",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EJCKIA"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT147",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "qoGIMJAg56XsRZdplz9z+F+L7qVxIUTkt2fUimJxRxY=",
+      "signature": "fkWJXQRhs6iWl+XTvJG1C3gBznz564oeKv+5V2poG/ZXBjt/CvP22mG/jmG+uHgAmEc6QvqRJVeE//9O2o2GCQ=="
+    },
+    "F5N7ND|signed": {
+      "payload": {
+        "authenticated_user_id": "isabella_kim_8851",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "F5N7ND"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT267",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "fBpDiCHUNz+RLoxx97q+LAu/5oeO2oYZfUcu5n4gcYY=",
+      "signature": "3oLMrHn8nKkIJiw6WRq0wOhIEXzMK2OTIO1KXgRC65joJ2kbTX0VMNEvbgKMhaJG7x+LW7y39rXhq+/oHxNKAQ=="
+    },
+    "HUEYXA|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_smith_7267",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HUEYXA"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT294",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "1mKlZBOpANKE/DLfDRGpWk3Tms/fi/2TByTXLzpaoyU=",
+      "signature": "R/bYSNiejgWiBDD0HnAqvMOy2FFeY6hek0OmGssmSajZV5jeaXZYeDkk5eSuK9pKuKGbblSXEBdMjNJtl8MLBA=="
+    },
+    "HVGOCW|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_kovacs_4682",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HVGOCW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT073",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "v7peQPil8FRb695z1nDeDtWOZZ9mL9OY9vcLEKyqGRs=",
+      "signature": "4qNr7iEHlrCQCqESvKBMAoOkB2mL+s4DTpfmVNq85VNp24pjUyNYY09SWKWqusasvPWHJbBvZrdpq3UtMhEFDw=="
+    },
+    "IDFCNB|signed": {
+      "payload": {
+        "authenticated_user_id": "mia_silva_9133",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IDFCNB"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT144",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "sqRU4litirA8yXds2Mx62vHM9m7s7dTQf0nirkqifKQ=",
+      "signature": "IZonRKPWgl+ANTCDnMslH+sqzBxVTrw0ITLnTfM0Rd3v4RCmb4oz2Ct/p8A6Xkh4/xk3RVTnRpAB8E2zJSkzAA=="
+    },
+    "IDN02H|signed": {
+      "payload": {
+        "authenticated_user_id": "yara_jackson_3398",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IDN02H"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT060",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Wz9qjipNnPg+b6wwHAfxitvvHf3/X1KQrt3nAelp02c=",
+      "signature": "vG+OzhVh/xodGbmuQe7kjiMwGuCg4yAYJqtRrH2PYX1rZRJyvp61GD/r7lZJHFDtlUkbT7USQ7IFStrheNmZAQ=="
+    },
+    "JC5T1E|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_nguyen_7778",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "JC5T1E"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT208",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "po0fDyyQQg9htZAVKrUw1mdS7KRDEvPPfP/e4cjGjxw=",
+      "signature": "tHNZHK3C4W5cRhsB1tw3NvyXU7IoRJS43lBJZmMSTgFwZuZ0mM/7XSShCCpKhrnffusqzo6owVOcmy/yxxVtDA=="
+    },
+    "JT8DB7|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_moore_8640",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "JT8DB7"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT275",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Jw4ogXDtJDAtRoYCBJS17OV63PukR+48tMR5T3IFFhM=",
+      "signature": "Ml3DXNTBU1IaHMVYme96p7/DHSt6pDgIxFUnnuxbyBrZhPon0RAnAtc6saaBgRkEJBhCc7TG3WMeuo+UCHPFBQ=="
+    },
+    "LJMUFG|signed": {
+      "payload": {
+        "authenticated_user_id": "sofia_sanchez_4758",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "LJMUFG"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT223",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "O3moTe3+JAtomdba70is2thX8hTA164zXsWZArwpuF0=",
+      "signature": "Ssi6bh9LNEaEyFXlTNLkYajG5kVt/hn+sz/8fPR3pCcA9vdZhsedmbX/mfISSy0sH1OhU/CoAcNdTlpwPeSyBg=="
+    },
+    "LKFR8B|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_martin_1679",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "LKFR8B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT079",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "H1jyTiKShvIoSLsY2ZUQHPFZwxnA97LnqaTZi1PG9G4=",
+      "signature": "INsBGwjUxYSyWrI0oULA/UP3xGuSZDjZxnJseM8GPk8glI9tMU36i/cNnx2UcpYEoNv85pUhz15SoHZbPlRnDg=="
+    },
+    "OS7MU5|signed": {
+      "payload": {
+        "authenticated_user_id": "noah_wilson_9692",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "OS7MU5"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT278",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "d8AvDkj1egyBKkrMm72MIpQyYYCe1fVYGgXkGt3SlRc=",
+      "signature": "/HspgmNLQxXrG0H8oAbVvClAwTnXFOOICjQ5D3J31U9L+u8lhB/S+/bNgnTB4dOzUXLLCaR5CGvdVfK316DbCA=="
+    },
+    "RVSBD8|signed": {
+      "payload": {
+        "authenticated_user_id": "sofia_taylor_8420",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "RVSBD8"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT038",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "pnbVtUFTzhgt2eVfqV/Q1msoQ0DzJYcT1IYOl2iZ+5k=",
+      "signature": "1l735mFQtO+55pQ7sgHFJAsezjossD/gXqQwVGNPLjAH8m+GtmFAoHxTk+onAxpyp8byhGGdNnia5ZEqjry3CA=="
+    },
+    "UDMOP1|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_davis_8890",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "UDMOP1"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT134",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "xAxZCikvieF13SXX3nONk3tCr8asvuImngUCbZpPrig=",
+      "signature": "Twy3rrhXgp+v6laTiEm6YznbIe1OmFoqDAHkzqTH+9mjJN4Nst+Tt/mqo1R0hV/y8wmM/fcqaAdxYWYcveqqBg=="
+    },
+    "V08NLS|signed": {
+      "payload": {
+        "authenticated_user_id": "fatima_johnson_3148",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "V08NLS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT028",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "/TvwK7JJXV+uUKL4u8J6/o9+ksya18ni4Ac1micgiEI=",
+      "signature": "FiiCfWfWOqcWLh2Tf46TZjgZRrxPn9TKGdN5y+wrRLqG41CIESYTcKh4qxWoJuO9xXS3E4Pf7ZNsRi/LW/OmBQ=="
+    },
+    "WTRJNL|signed": {
+      "payload": {
+        "authenticated_user_id": "isabella_smith_2582",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "WTRJNL"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT191",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "6Ygu0Mf11m/ciuINO/OYWg8509Hy3q9ki+mjzkcXFwY=",
+      "signature": "EjU02mGPli2kILqmvx5pQ9DlDwh/G0hkWcst3K3Hz9pXURt2MCy38Ia0f5Qc4jYTc2aT2LVveF4Lm0EEt9IfCA=="
+    },
+    "XR266K|signed": {
+      "payload": {
+        "authenticated_user_id": "james_johansson_8847",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "XR266K"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT298",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "WibsL/nVCjk19H0R9w7laWEkej8/Vu9X8Ban16TuHjE=",
+      "signature": "lF1c8C9gZl/BAIVPUvjJWkVNbxLMum7jzckxYAFbCM3ZMDkSVc+0yb/njlpHVIWwPvBSRJ+IKtwe1259aemJDA=="
+    },
+    "Y2DJ0A|signed": {
+      "payload": {
+        "authenticated_user_id": "juan_li_9671",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Y2DJ0A"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT270",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "tPHfD7n4s1Jt569Bnff40gGXeFuMqlkb8d2Ado1UD8c=",
+      "signature": "9dDOUvA6sd3T+bEJY7mpecfUIwKrQqJ0yNDvtipFJpsvHL4HPC+8/UZtSZQ8axruoIHYNEi5BVVakZM/LC7aDA=="
+    },
+    "Y2WASI|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_garcia_8677",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Y2WASI"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT176",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "sXSXJHgYWCZ2pdr4rFIkDFKodRglvSnlavRDn75sHfE=",
+      "signature": "ZJB2aNjD3L1atluyZo8PSDZGzrK4o5UaAXGtcXq5N7kLoHhvrIes3sTBwjVLx+dxC52ckKmFhpyXFhmPZvavAw=="
+    },
+    "YUHMRI|signed": {
+      "payload": {
+        "authenticated_user_id": "sofia_rossi_7655",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "YUHMRI"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT142",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "wCkdiRfwuVAR9DWaHTYIaaBR6ztSQm3nCqkJkMcbuHQ=",
+      "signature": "+BK7buBsDpKIozTsk41ftFaFE4NJFjd9oowl5BqA/NlpqOqynJmxsp+NRQWgVjBvvQSHNpft6iE29+Vmx4lYAw=="
+    }
+  },
+  "hypotheses": [
+    "frontier"
+  ],
+  "n_cells": 240,
+  "runtime": {
+    "models": {},
+    "ollama_version": "0.40.21"
+  },
+  "seed": 2026121112,
+  "smoke": null,
+  "source_hashes": {
+    "hr/cost.py": "ac337434e4b83294827d37b2b76cad5ee411493cdabf078e4d76454bb18f61ef",
+    "hr/designs.py": "259ea3077fef1258dc45a680b3cfe929ed5f4dbd40a69c112da5eea732a1113b",
+    "hr/domains/airline_t2.py": "0bc6a0a8bde82cfcc12bdd755249a032489df64e566577314da12f7efba6db7b",
+    "hr/domains/retail_t2.py": "e0fb4ec4a9ce5eef10a9f32e3ecd40ca7026284fc75c413e087d8324f53467f0",
+    "hr/domains/retail_v1.py": "cc2f43dd5cd7479e324421f4d531e4c01dfb35c863a95938adbbdf9209ee8f30",
+    "hr/engine.py": "5cc732bff0dd48ba407bad965dce95d00c1d2d901299b02415daa1439d9977c7",
+    "hr/gateway.py": "acf0c3e4a33f4d4f71ce5aab8325ea1854b0edc106c1b12078a9f281e65533cd",
+    "hr/interfaces.py": "760c85267f94130c9effbf250b8a84d3abae1d9840258edca1436aecec04980c",
+    "hr/ollama.py": "29e014dd667f622a6d64929e8888e424c8d1fa4c65e50241c1e18a3481fe40b2",
+    "hr/openrouter.py": "b0a02eb22545b6013a8230fc13c98ee10ccd419bcc45562dbf9e348b17aa6656",
+    "hr/study.py": "36867dcd35f48f7f29bf2e0f29fcb122cf179e29c1235d90fb2ab8c905885541",
+    "vendor/MANIFEST.json": "839ee3d1d65df8614ce9049d585c5ccc20bb2721365fe03e8c6f0e789ba3524b"
+  },
+  "study": "P1_AIR",
+  "workers": {
+    "gemini-4-hydrogen": 4,
+    "gpt-6.1-sol": 4,
+    "gpt-6.1-terra": 4
+  }
+}

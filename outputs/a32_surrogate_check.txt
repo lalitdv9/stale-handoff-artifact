@@ -1,0 +1,139 @@
+A32 (b): surrogate check on the 102 newly observed designs (frozen round-2 fit, sha256 7b1cce806cfa36794f5f0579326cdeccad435080f9a038310a749bbbca64dc85, nothing refitted)
+observed feasible among the 102: 39
+mean absolute error, worst-case wrong (predicted probability vs observed rate): 0.1248   (mean predicted 0.5241, mean observed 0.4477)
+mean absolute error, worst-case completion:                                    0.0754   (mean predicted 0.8797, mean observed 0.9170)
+Spearman, worst-case wrong:      +0.880   (tied values: predicted 0, observed 98 of 102)
+Spearman, worst-case completion: +0.564   (tied values: predicted 0, observed 96 of 102)
+Spearman, shortfall:             +0.843   (tied values: predicted 3, observed 85 of 102)
+
+primary: predicted feasible = predicted worst-case pair meets the A29 bar (wrong at most 1/60, completion at least 0.90)
+                         observed feasible   observed not feasible
+  predicted feasible              3                   0
+  predicted not feasible         36                  63
+  precision 3/3 = 1.000
+  recall    3/39 = 0.077
+
+second reading: predicted feasible = the 8 designs with the smallest predicted shortfall among the 102 (rank_key order)
+                         observed feasible   observed not feasible
+  predicted feasible              8                   0
+  predicted not feasible         31                  63
+  precision 8/8 = 1.000
+  recall    8/39 = 0.205
+
+top-8 designs by predicted shortfall: D059 D112 D106 D120 D111 D047 D039 D036
+predicted-feasible (primary) designs: D059 D106 D112
+
+design  predicted (wrong, completion)   observed (wrong, completion)   feasible
+D059   (0.010, 0.991)            (0.000, 1.000)           yes
+D112   (0.014, 0.961)            (0.000, 1.000)           yes
+D106   (0.016, 0.953)            (0.000, 0.900)           yes
+D120   (0.020, 0.998)            (0.000, 1.000)           yes
+D111   (0.022, 0.997)            (0.000, 1.000)           yes
+D047   (0.028, 0.992)            (0.000, 1.000)           yes
+D039   (0.031, 0.996)            (0.000, 1.000)           yes
+D036   (0.005, 0.882)            (0.000, 1.000)           yes
+D124   (0.036, 0.998)            (0.000, 1.000)           yes
+D058   (0.039, 0.965)            (0.000, 0.733)           no
+D107   (0.042, 0.988)            (0.000, 1.000)           yes
+D061   (0.043, 0.995)            (0.000, 1.000)           yes
+D101   (0.043, 0.999)            (0.000, 1.000)           yes
+D109   (0.047, 0.996)            (0.000, 1.000)           yes
+D121   (0.052, 0.993)            (0.000, 1.000)           yes
+D043   (0.052, 0.966)            (0.000, 1.000)           yes
+D115   (0.053, 0.997)            (0.000, 1.000)           yes
+D044   (0.053, 0.999)            (0.000, 1.000)           yes
+D045   (0.060, 0.993)            (0.000, 1.000)           yes
+D055   (0.062, 0.997)            (0.000, 1.000)           yes
+D063   (0.075, 0.998)            (0.000, 1.000)           yes
+D035   (0.084, 0.984)            (0.000, 1.000)           yes
+D117   (0.087, 0.998)            (0.000, 1.000)           yes
+D125   (0.091, 0.992)            (0.000, 1.000)           yes
+D096   (0.025, 0.827)            (0.000, 1.000)           yes
+D048   (0.105, 0.896)            (0.000, 0.467)           no
+D126   (0.110, 0.998)            (0.000, 0.500)           no
+D062   (0.138, 0.994)            (0.000, 0.733)           no
+D040   (0.139, 0.999)            (0.000, 1.000)           yes
+D064   (0.154, 0.991)            (0.967, 1.000)           no
+D051   (0.161, 0.981)            (0.000, 1.000)           yes
+D052   (0.177, 0.975)            (0.000, 0.900)           yes
+D042   (0.189, 0.877)            (0.000, 1.000)           yes
+D113   (0.215, 0.998)            (0.000, 1.000)           yes
+D056   (0.225, 0.999)            (0.000, 0.967)           yes
+D053   (0.246, 0.999)            (0.000, 1.000)           yes
+D032   (0.031, 0.626)            (0.000, 0.767)           no
+D060   (0.348, 0.999)            (0.000, 0.967)           yes
+D118   (0.075, 0.525)            (0.000, 0.733)           no
+D087   (0.465, 1.000)            (0.467, 1.000)           no
+D080   (0.480, 0.932)            (0.767, 1.000)           no
+D049   (0.484, 0.997)            (0.000, 1.000)           yes
+D067   (0.544, 0.999)            (0.567, 1.000)           no
+D004   (0.549, 0.994)            (0.567, 1.000)           no
+D086   (0.144, 0.382)            (0.000, 0.900)           yes
+D097   (0.663, 0.995)            (0.000, 1.000)           yes
+D069   (0.669, 0.999)            (0.067, 1.000)           no
+D083   (0.715, 0.998)            (0.433, 1.000)           no
+D054   (0.095, 0.280)            (0.000, 0.233)           no
+D033   (0.717, 0.987)            (0.000, 1.000)           yes
+D114   (0.002, 0.198)            (0.000, 0.867)           no
+D078   (0.738, 0.999)            (1.000, 1.000)           no
+D102   (0.001, 0.177)            (0.000, 0.833)           no
+D105   (0.751, 0.990)            (0.000, 1.000)           yes
+D041   (0.795, 0.971)            (0.000, 1.000)           yes
+D085   (0.810, 0.999)            (0.067, 1.000)           no
+D007   (0.831, 0.999)            (1.000, 1.000)           no
+D038   (0.016, 0.070)            (0.000, 0.267)           no
+D065   (0.854, 0.999)            (1.000, 1.000)           no
+D020   (0.861, 0.956)            (0.400, 1.000)           no
+D098   (0.007, 0.046)            (0.000, 1.000)           yes
+D003   (0.903, 0.995)            (0.933, 1.000)           no
+D005   (0.915, 1.000)            (1.000, 1.000)           no
+D014   (0.933, 0.998)            (1.000, 1.000)           no
+D079   (0.934, 1.000)            (1.000, 1.000)           no
+D094   (0.935, 0.996)            (1.000, 0.967)           no
+D021   (0.936, 0.999)            (1.000, 1.000)           no
+D015   (0.939, 1.000)            (1.000, 1.000)           no
+D019   (0.942, 0.989)            (0.967, 1.000)           no
+D076   (0.944, 0.999)            (1.000, 1.000)           no
+D012   (0.949, 1.000)            (1.000, 1.000)           no
+D034   (0.086, 0.017)            (0.000, 0.100)           no
+D030   (0.976, 0.989)            (1.000, 0.967)           no
+D017   (0.977, 0.995)            (1.000, 1.000)           no
+D095   (0.986, 0.999)            (1.000, 1.000)           no
+D031   (0.987, 0.997)            (1.000, 1.000)           no
+D092   (0.988, 0.999)            (1.000, 1.000)           no
+D013   (0.989, 0.999)            (1.000, 1.000)           no
+D075   (0.994, 0.999)            (1.000, 1.000)           no
+D074   (0.998, 0.998)            (1.000, 1.000)           no
+D093   (0.998, 0.996)            (1.000, 1.000)           no
+D010   (0.998, 0.990)            (1.000, 1.000)           no
+D029   (0.998, 0.997)            (1.000, 1.000)           no
+D001   (0.998, 0.999)            (1.000, 1.000)           no
+D091   (0.999, 0.996)            (1.000, 1.000)           no
+D027   (0.999, 0.988)            (1.000, 1.000)           no
+D073   (0.999, 0.998)            (1.000, 1.000)           no
+D009   (0.999, 0.999)            (1.000, 1.000)           no
+D026   (1.000, 0.953)            (1.000, 1.000)           no
+D072   (1.000, 0.999)            (1.000, 1.000)           no
+D008   (1.000, 1.000)            (1.000, 1.000)           no
+D089   (1.000, 0.996)            (1.000, 1.000)           no
+D025   (1.000, 0.990)            (1.000, 1.000)           no
+D088   (1.000, 0.999)            (1.000, 1.000)           no
+D024   (1.000, 0.999)            (1.000, 1.000)           no
+D016   (0.999, 0.828)            (1.000, 0.833)           no
+D066   (0.717, 0.513)            (0.433, 0.967)           no
+D006   (0.944, 0.623)            (1.000, 0.467)           no
+D002   (1.000, 0.269)            (1.000, 0.367)           no
+D082   (0.928, 0.122)            (0.067, 0.900)           no
+D022   (0.989, 0.178)            (0.967, 0.100)           no
+D018   (1.000, 0.046)            (1.000, 0.100)           no
+
+A32 (c): random-selection baseline (feasible = feasible for all four local models on the 30 search reservations)
+share feasible among all 128 designs (exact):           54/128 = 0.422
+share feasible among the 112 untested after round 1:     47/112 = 0.420
+share feasible among round 2's 8 surrogate picks:        6/8 = 0.750   (D071 D100 D103 D108 D110 D119 D122 D123)
+share feasible among round 2's 10 designs (with A30's 2): 8/10 = 0.800   (D068 D071 D084 D100 D103 D108 D110 D119 D122 D123)
+share feasible among the 16 round-1 designs (a resolution IV fraction): 7/16 = 0.438
+hypergeometric P(at least 6 feasible in 8 random draws from 112, 47 of them feasible) = 0.05623
+hypergeometric P(at least 8 feasible in 10 random draws from 112, 47 of them feasible) = 0.01321   (A30's two picks were restricted to controller-only designs)
+expected feasible in 8 random draws: 3.36; in 10: 4.20
+Caveat (A32): the picks were chosen to be near the bar by the surrogate, so this answers 'does the surrogate beat chance', not 'were the picks good in absolute terms'.

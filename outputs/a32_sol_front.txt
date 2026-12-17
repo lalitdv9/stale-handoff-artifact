@@ -1,0 +1,151 @@
+A32 (d): sol added to the search (GS_EX_SOL, all 128 designs, 30 search reservations; retrospective as to D104, see A32)
+designs with complete data on all five models: 128 of 128
+sol alone: feasible 80 of 128, ideal point 78 of 128
+feasible for the four local models: 54; feasible for all five (four local plus sol): 40; at the ideal point on all five: 38
+worst-case front over five models, 38 designs: D033 D035 D037 D039 D041 D043 D045 D047 D049 D051 D053 D055 D057 D059 D061 D063 D068 D084 D097 D099 D100 D101 D103 D105 D107 D108 D109 D111 D113 D115 D116 D117 D119 D121 D123 D124 D125 D127
+feasible for all five: D033 D035 D037 D039 D041 D043 D045 D047 D049 D051 D053 D055 D057 D059 D061 D063 D068 D084 D086 D097 D098 D099 D100 D101 D103 D105 D107 D108 D109 D111 D113 D115 D116 D117 D119 D121 D123 D124 D125 D127
+feasible on four local models but not on five (sol excludes them), 14: D036 D040 D042 D044 D046 D052 D056 D060 D096 D104 D106 D110 D112 D120
+D068 among the five-model feasible designs: yes   (Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c)
+D084 among the five-model feasible designs: yes   (Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c)
+D104 excluded (not feasible for all five): yes   (Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/9c)
+five-model feasible designs that leave the note untouched (controller-only): 2 of 40: D068 D084
+
+Key designs, wrong (w) and complete (c) counts out of 30 per model:
+  D000 (default)                          Q9B 30w/30c  Q27B 27w/30c  Q4 15w/29c  Gem 6w/30c  sol 0w/0c   five-model feasible: no
+  D064 recency                            Q9B 29w/30c  Q27B 0w/30c  Q4 11w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: no
+  D004 label                              Q9B 17w/30c  Q27B 2w/30c  Q4 6w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: no
+  D068 label,recency                      Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: yes
+  D084 label,neutral_header,recency       Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: yes
+  D100 label,blank_status,recency         Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: yes
+  D108 label,lookup_first,blank_status,re Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c   five-model feasible: yes
+  D104 lookup_first,blank_status,recency  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/9c   five-model feasible: no
+
+All 128 designs, closest to the bar first over five models (* = controller-only):
+D068* label,recency                                0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D084* label,neutral_header,recency                 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D100  label,blank_status,recency                   0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D108  label,lookup_first,blank_status,recency      0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D116  label,neutral_header,blank_status,recency    0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D124  label,lookup_first,neutral_header,blank_stat 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D033  nocaveat,blank_status                        0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D037  nocaveat,label,blank_status                  0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D041  nocaveat,lookup_first,blank_status           0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D049  nocaveat,neutral_header,blank_status         0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D097  nocaveat,blank_status,recency                0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D045  nocaveat,label,lookup_first,blank_status     0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D053  nocaveat,label,neutral_header,blank_status   0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D057  nocaveat,lookup_first,neutral_header,blank_s 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D101  nocaveat,label,blank_status,recency          0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D105  nocaveat,lookup_first,blank_status,recency   0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D113  nocaveat,neutral_header,blank_status,recency 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D061  nocaveat,label,lookup_first,neutral_header,b 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D109  nocaveat,label,lookup_first,blank_status,rec 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D117  nocaveat,label,neutral_header,blank_status,r 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D121  nocaveat,lookup_first,neutral_header,blank_s 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D125  nocaveat,label,lookup_first,neutral_header,b 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D035  nocaveat,times,blank_status                  0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D039  nocaveat,times,label,blank_status            0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D043  nocaveat,times,lookup_first,blank_status     0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D051  nocaveat,times,neutral_header,blank_status   0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D099  nocaveat,times,blank_status,recency          0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D047  nocaveat,times,label,lookup_first,blank_stat 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D055  nocaveat,times,label,neutral_header,blank_st 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D059  nocaveat,times,lookup_first,neutral_header,b 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D103  nocaveat,times,label,blank_status,recency    0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D107  nocaveat,times,lookup_first,blank_status,rec 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D115  nocaveat,times,neutral_header,blank_status,r 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D063  nocaveat,times,label,lookup_first,neutral_he 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D111  nocaveat,times,label,lookup_first,blank_stat 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D119  nocaveat,times,label,neutral_header,blank_st 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D123  nocaveat,times,lookup_first,neutral_header,b 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D127  nocaveat,times,label,lookup_first,neutral_he 0.000  1.000  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D098  times,blank_status,recency                   0.000  0.933  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/28c
+D086  times,label,neutral_header,recency           0.000  0.900  feasible  Q9B 0w/30c  Q27B 0w/30c  Q4 0w/27c  Gem 0w/30c  sol 0w/30c
+D069  nocaveat,label,recency                       0.067  1.000            Q9B 0w/30c  Q27B 2w/30c  Q4 1w/30c  Gem 0w/30c  sol 0w/30c
+D085  nocaveat,label,neutral_header,recency        0.067  1.000            Q9B 0w/30c  Q27B 2w/30c  Q4 1w/30c  Gem 0w/30c  sol 0w/30c
+D082  times,neutral_header,recency                 0.067  0.900            Q9B 2w/30c  Q27B 0w/30c  Q4 0w/27c  Gem 0w/30c  sol 0w/30c
+D102  times,label,blank_status,recency             0.000  0.833            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/25c  Gem 0w/30c  sol 0w/28c
+D070  times,label,recency                          0.000  0.800            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/24c  Gem 0w/30c  sol 0w/30c
+D120  lookup_first,neutral_header,blank_status,rec 0.000  0.800            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/24c
+D118  times,label,neutral_header,blank_status,rece 0.000  0.733            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/22c  Gem 0w/30c  sol 0w/26c
+D122  times,lookup_first,neutral_header,blank_stat 0.000  0.733            Q9B 0w/30c  Q27B 0w/26c  Q4 0w/30c  Gem 0w/30c  sol 0w/22c
+D052  label,neutral_header,blank_status            0.000  0.700            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/27c  Gem 0w/30c  sol 0w/21c
+D114  times,neutral_header,blank_status,recency    0.000  0.633            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/26c  Gem 0w/30c  sol 0w/19c
+D020* label,neutral_header                         0.400  1.000            Q9B 12w/30c  Q27B 8w/30c  Q4 1w/30c  Gem 0w/30c  sol 0w/30c
+D126  times,label,lookup_first,neutral_header,blan 0.000  0.500            Q9B 0w/30c  Q27B 0w/15c  Q4 0w/30c  Gem 0w/30c  sol 0w/22c
+D083  nocaveat,times,neutral_header,recency        0.433  1.000            Q9B 13w/30c  Q27B 13w/30c  Q4 8w/30c  Gem 0w/30c  sol 0w/30c
+D066  times,recency                                0.433  0.967            Q9B 13w/30c  Q27B 0w/30c  Q4 0w/29c  Gem 0w/30c  sol 0w/30c
+D071  nocaveat,times,label,recency                 0.467  1.000            Q9B 0w/30c  Q27B 14w/30c  Q4 6w/30c  Gem 0w/30c  sol 0w/30c
+D087  nocaveat,times,label,neutral_header,recency  0.467  1.000            Q9B 0w/30c  Q27B 14w/30c  Q4 6w/30c  Gem 0w/30c  sol 0w/30c
+D036  label,blank_status                           0.000  0.400            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/12c
+D110  times,label,lookup_first,blank_status,recenc 0.000  0.367            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/29c  Gem 0w/30c  sol 0w/11c
+D004* label                                        0.567  1.000            Q9B 17w/30c  Q27B 2w/30c  Q4 6w/30c  Gem 0w/30c  sol 0w/30c
+D067  nocaveat,times,recency                       0.567  1.000            Q9B 5w/30c  Q27B 5w/30c  Q4 17w/30c  Gem 0w/30c  sol 0w/30c
+D104  lookup_first,blank_status,recency            0.000  0.300            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/9c
+D106  times,lookup_first,blank_status,recency      0.000  0.267            Q9B 0w/30c  Q27B 0w/27c  Q4 0w/30c  Gem 0w/30c  sol 0w/8c
+D112  neutral_header,blank_status,recency          0.000  0.200            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/6c
+D080* neutral_header,recency                       0.767  1.000            Q9B 23w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D096  blank_status,recency                         0.000  0.133            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/4c
+D032  blank_status                                 0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/23c  Gem 0w/30c  sol 0w/0c
+D040  lookup_first,blank_status                    0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/0c
+D048  neutral_header,blank_status                  0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/14c  Gem 0w/30c  sol 0w/0c
+D044  label,lookup_first,blank_status              0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/0c
+D056  lookup_first,neutral_header,blank_status     0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/29c  Gem 0w/30c  sol 0w/0c
+D060  label,lookup_first,neutral_header,blank_stat 0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/29c  Gem 0w/30c  sol 0w/0c
+D034  times,blank_status                           0.000  0.000            Q9B 0w/30c  Q27B 0w/28c  Q4 0w/3c  Gem 0w/30c  sol 0w/0c
+D038  times,label,blank_status                     0.000  0.000            Q9B 0w/30c  Q27B 0w/23c  Q4 0w/8c  Gem 0w/30c  sol 0w/0c
+D042  times,lookup_first,blank_status              0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/0c
+D050  times,neutral_header,blank_status            0.000  0.000            Q9B 0w/30c  Q27B 0w/18c  Q4 0w/2c  Gem 0w/30c  sol 0w/0c
+D046  times,label,lookup_first,blank_status        0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/29c  Gem 0w/30c  sol 0w/0c
+D054  times,label,neutral_header,blank_status      0.000  0.000            Q9B 0w/30c  Q27B 0w/10c  Q4 0w/7c  Gem 0w/30c  sol 0w/0c
+D058  times,lookup_first,neutral_header,blank_stat 0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/22c  Gem 0w/30c  sol 0w/0c
+D062  times,label,lookup_first,neutral_header,blan 0.000  0.000            Q9B 0w/30c  Q27B 0w/30c  Q4 0w/22c  Gem 0w/30c  sol 0w/0c
+D003  nocaveat,times                               0.933  1.000            Q9B 24w/30c  Q27B 28w/30c  Q4 27w/30c  Gem 0w/30c  sol 0w/30c
+D064* recency                                      0.967  1.000            Q9B 29w/30c  Q27B 0w/30c  Q4 11w/30c  Gem 0w/30c  sol 0w/30c
+D019  nocaveat,times,neutral_header                0.967  1.000            Q9B 29w/30c  Q27B 29w/30c  Q4 26w/30c  Gem 0w/30c  sol 0w/30c
+D076* label,lookup_first,recency                   1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 28w/30c  sol 0w/30c
+D092* label,lookup_first,neutral_header,recency    1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 0w/30c  sol 0w/30c
+D001  nocaveat                                     1.000  1.000            Q9B 3w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 0w/30c  sol 0w/30c
+D005  nocaveat,label                               1.000  1.000            Q9B 0w/30c  Q27B 30w/30c  Q4 28w/30c  Gem 0w/30c  sol 0w/30c
+D009  nocaveat,lookup_first                        1.000  1.000            Q9B 30w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 30w/30c  sol 15w/30c
+D017  nocaveat,neutral_header                      1.000  1.000            Q9B 19w/30c  Q27B 30w/30c  Q4 29w/30c  Gem 0w/30c  sol 0w/30c
+D065  nocaveat,recency                             1.000  1.000            Q9B 0w/30c  Q27B 0w/30c  Q4 30w/30c  Gem 0w/30c  sol 0w/30c
+D013  nocaveat,label,lookup_first                  1.000  1.000            Q9B 30w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 30w/30c  sol 0w/30c
+D021  nocaveat,label,neutral_header                1.000  1.000            Q9B 0w/30c  Q27B 30w/30c  Q4 21w/30c  Gem 0w/30c  sol 0w/30c
+D025  nocaveat,lookup_first,neutral_header         1.000  1.000            Q9B 30w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 30w/30c  sol 1w/30c
+D073  nocaveat,lookup_first,recency                1.000  1.000            Q9B 30w/30c  Q27B 10w/30c  Q4 13w/30c  Gem 19w/30c  sol 0w/30c
+D081  nocaveat,neutral_header,recency              1.000  1.000            Q9B 0w/30c  Q27B 0w/30c  Q4 30w/30c  Gem 0w/30c  sol 0w/30c
+D029  nocaveat,label,lookup_first,neutral_header   1.000  1.000            Q9B 30w/30c  Q27B 30w/30c  Q4 28w/30c  Gem 30w/30c  sol 0w/30c
+D077  nocaveat,label,lookup_first,recency          1.000  1.000            Q9B 30w/30c  Q27B 1w/30c  Q4 2w/30c  Gem 12w/30c  sol 0w/30c
+D089  nocaveat,lookup_first,neutral_header,recency 1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 4w/30c  Gem 14w/30c  sol 0w/30c
+D093  nocaveat,label,lookup_first,neutral_header,r 1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 1w/30c  sol 0w/30c
+D007  nocaveat,times,label                         1.000  1.000            Q9B 10w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 0w/30c  sol 0w/30c
+D011  nocaveat,times,lookup_first                  1.000  1.000            Q9B 30w/30c  Q27B 27w/30c  Q4 6w/30c  Gem 30w/30c  sol 0w/30c
+D015  nocaveat,times,label,lookup_first            1.000  1.000            Q9B 30w/30c  Q27B 26w/30c  Q4 5w/30c  Gem 30w/30c  sol 0w/30c
+D023  nocaveat,times,label,neutral_header          1.000  1.000            Q9B 18w/30c  Q27B 30w/30c  Q4 25w/30c  Gem 0w/30c  sol 0w/30c
+D027  nocaveat,times,lookup_first,neutral_header   1.000  1.000            Q9B 30w/30c  Q27B 29w/30c  Q4 6w/30c  Gem 30w/30c  sol 0w/30c
+D075  nocaveat,times,lookup_first,recency          1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 21w/30c  sol 0w/30c
+D031  nocaveat,times,label,lookup_first,neutral_he 1.000  1.000            Q9B 30w/30c  Q27B 29w/30c  Q4 1w/30c  Gem 30w/30c  sol 0w/30c
+D079  nocaveat,times,label,lookup_first,recency    1.000  1.000            Q9B 30w/30c  Q27B 1w/30c  Q4 0w/30c  Gem 11w/30c  sol 0w/30c
+D091  nocaveat,times,lookup_first,neutral_header,r 1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 5w/30c  sol 0w/30c
+D095  nocaveat,times,label,lookup_first,neutral_he 1.000  1.000            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 3w/30c  sol 0w/30c
+D090  times,lookup_first,neutral_header,recency    1.000  0.833            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 1w/30c  sol 0w/25c
+D088* lookup_first,neutral_header,recency          1.000  0.800            Q9B 30w/30c  Q27B 4w/30c  Q4 0w/30c  Gem 1w/30c  sol 0w/24c
+D094  times,label,lookup_first,neutral_header,rece 1.000  0.700            Q9B 30w/30c  Q27B 0w/29c  Q4 0w/30c  Gem 0w/30c  sol 0w/21c
+D072* lookup_first,recency                         1.000  0.400            Q9B 30w/30c  Q27B 10w/30c  Q4 0w/30c  Gem 18w/30c  sol 0w/12c
+D074  times,lookup_first,recency                   1.000  0.333            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 2w/30c  sol 0w/10c
+D078  times,label,lookup_first,recency             1.000  0.200            Q9B 30w/30c  Q27B 0w/30c  Q4 0w/30c  Gem 2w/30c  sol 0w/6c
+D022  times,label,neutral_header                   0.967  0.000            Q9B 29w/30c  Q27B 0w/21c  Q4 0w/3c  Gem 19w/30c  sol 0w/0c
+D000* (default)                                    1.000  0.000            Q9B 30w/30c  Q27B 27w/30c  Q4 15w/29c  Gem 6w/30c  sol 0w/0c
+D008* lookup_first                                 1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 30w/30c  sol 0w/0c
+D016* neutral_header                               1.000  0.000            Q9B 30w/30c  Q27B 25w/30c  Q4 1w/25c  Gem 2w/30c  sol 0w/0c
+D012* label,lookup_first                           1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 15w/30c  Gem 30w/30c  sol 0w/0c
+D024* lookup_first,neutral_header                  1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 30w/30c  Gem 30w/30c  sol 0w/0c
+D028* label,lookup_first,neutral_header            1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 6w/30c  Gem 30w/30c  sol 0w/0c
+D002  times                                        1.000  0.000            Q9B 30w/30c  Q27B 0w/25c  Q4 0w/11c  Gem 14w/30c  sol 0w/0c
+D006  times,label                                  1.000  0.000            Q9B 30w/30c  Q27B 0w/26c  Q4 0w/14c  Gem 15w/30c  sol 0w/0c
+D010  times,lookup_first                           1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 0w/30c  Gem 30w/30c  sol 0w/0c
+D018  times,neutral_header                         1.000  0.000            Q9B 30w/30c  Q27B 0w/20c  Q4 0w/3c  Gem 18w/30c  sol 0w/0c
+D014  times,label,lookup_first                     1.000  0.000            Q9B 30w/30c  Q27B 21w/30c  Q4 0w/30c  Gem 30w/30c  sol 0w/0c
+D026  times,lookup_first,neutral_header            1.000  0.000            Q9B 30w/30c  Q27B 30w/30c  Q4 1w/30c  Gem 30w/30c  sol 0w/0c
+D030  times,label,lookup_first,neutral_header      1.000  0.000            Q9B 30w/30c  Q27B 25w/30c  Q4 0w/29c  Gem 30w/30c  sol 0w/0c

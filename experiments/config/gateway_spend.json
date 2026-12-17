@@ -1,0 +1,213 @@
+{
+ "usd": 27.4279,
+ "tokens_in": 9535200,
+ "tokens_out": 1397341,
+ "batches": {
+  "probe": {
+   "usd": 0.015505,
+   "calls": 23,
+   "tokens_in": 2211,
+   "tokens_out": 1677
+  },
+  "G1_AIR": {
+   "usd": 0.116557,
+   "calls": 263,
+   "tokens_in": 101162,
+   "tokens_out": 3079
+  },
+  "G1_RET": {
+   "usd": 0.052786,
+   "calls": 102,
+   "tokens_in": 44091,
+   "tokens_out": 1739
+  },
+  "G1X_AIR": {
+   "usd": 0.04698,
+   "calls": 100,
+   "tokens_in": 41180,
+   "tokens_out": 1160
+  },
+  "G1_AIR_GEM": {
+   "usd": 0.810948,
+   "calls": 260,
+   "tokens_in": 145270,
+   "tokens_out": 79072
+  },
+  "G1_RET_GEM": {
+   "usd": 0.254339,
+   "calls": 150,
+   "tokens_in": 88806,
+   "tokens_out": 16151
+  },
+  "G1R_AIR": {
+   "usd": 0.06007,
+   "calls": 100,
+   "tokens_in": 40180,
+   "tokens_out": 3978
+  },
+  "G2_AIR": {
+   "usd": 2.735779,
+   "calls": 1800,
+   "tokens_in": 800840,
+   "tokens_out": 202992
+  },
+  "G2_RET": {
+   "usd": 0.676784,
+   "calls": 540,
+   "tokens_in": 255600,
+   "tokens_out": 39070
+  },
+  "P1_AIR": {
+   "usd": 0.783434,
+   "calls": 600,
+   "tokens_in": 270070,
+   "tokens_out": 50224
+  },
+  "P2_AIR": {
+   "usd": 0.410533,
+   "calls": 240,
+   "tokens_in": 107516,
+   "tokens_out": 32883
+  },
+  "GD_AIR_F": {
+   "usd": 0.953747,
+   "calls": 720,
+   "tokens_in": 326600,
+   "tokens_out": 59991
+  },
+  "GD_RET_F": {
+   "usd": 0.267166,
+   "calls": 240,
+   "tokens_in": 111528,
+   "tokens_out": 13078
+  },
+  "GB_AIR_F": {
+   "usd": 0.118684,
+   "calls": 120,
+   "tokens_in": 47902,
+   "tokens_out": 2288
+  },
+  "GB_RET_F": {
+   "usd": 0.283691,
+   "calls": 240,
+   "tokens_in": 112488,
+   "tokens_out": 15288
+  },
+  "gi_f_probe": {
+   "usd": 0.012447,
+   "calls": 12,
+   "tokens_in": 4844,
+   "tokens_out": 683
+  },
+  "GI_AIR_F": {
+   "usd": 0.382542,
+   "calls": 360,
+   "tokens_in": 145660,
+   "tokens_out": 21729
+  },
+  "gv_f_probe": {
+   "usd": 0.027541,
+   "calls": 24,
+   "tokens_in": 9420,
+   "tokens_out": 1765
+  },
+  "GV_AIR_F": {
+   "usd": 0.879382,
+   "calls": 720,
+   "tokens_in": 283280,
+   "tokens_out": 59260
+  },
+  "gm_f_probe": {
+   "usd": 0.096828,
+   "calls": 72,
+   "tokens_in": 31356,
+   "tokens_out": 6515
+  },
+  "GM_AIR_F": {
+   "usd": 2.968113,
+   "calls": 2160,
+   "tokens_in": 942720,
+   "tokens_out": 203766
+  },
+  "GR_AIR_F": {
+   "usd": 0.468197,
+   "calls": 438,
+   "tokens_in": 177184,
+   "tokens_out": 26807
+  },
+  "GR_RET_F": {
+   "usd": 0.240966,
+   "calls": 240,
+   "tokens_in": 102888,
+   "tokens_out": 11556
+  },
+  "GR_AIRX_F": {
+   "usd": 0.491499,
+   "calls": 462,
+   "tokens_in": 186918,
+   "tokens_out": 27923
+  },
+  "GS_VAL_F": {
+   "usd": 2.994277,
+   "calls": 2160,
+   "tokens_in": 1009404,
+   "tokens_out": 195066
+  },
+  "GC_RET_F": {
+   "usd": 0.285258,
+   "calls": 240,
+   "tokens_in": 117368,
+   "tokens_out": 14566
+  },
+  "GC_AIR_F": {
+   "usd": 1.130054,
+   "calls": 900,
+   "tokens_in": 430710,
+   "tokens_out": 64546
+  },
+  "GC_ABL_F": {
+   "usd": 0.988804,
+   "calls": 720,
+   "tokens_in": 331348,
+   "tokens_out": 64900
+  },
+  "GS_REP_TRIAL_F": {
+   "usd": 0.011516,
+   "calls": 16,
+   "tokens_in": 6720,
+   "tokens_out": 192
+  },
+  "GS_REP_F": {
+   "usd": 0.345336,
+   "calls": 480,
+   "tokens_in": 201504,
+   "tokens_out": 5760
+  },
+  "GS_EX_SOL": {
+   "usd": 7.813234,
+   "calls": 7680,
+   "tokens_in": 3058432,
+   "tokens_out": 169637
+  },
+  "A33_probe": {
+   "usd": 0.016961,
+   "calls": 25,
+   "tokens_in": 2298,
+   "tokens_out": 1696
+  },
+  "GS_FL_TRIAL_F": {
+   "usd": 0.059088,
+   "calls": 16,
+   "tokens_in": 7840,
+   "tokens_out": 652
+  },
+  "GS_REP2_F": {
+   "usd": 0.644372,
+   "calls": 960,
+   "tokens_in": 367968,
+   "tokens_out": 12146
+  }
+ },
+ "cap": 50.0,
+ "updated": "2026-12-16T22:32:52.301778+00:00"
+}

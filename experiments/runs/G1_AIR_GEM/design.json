@@ -1,0 +1,3154 @@
+{
+  "api": {
+    "gemini-4-hydrogen": {
+      "frozen_utc": "2026-12-11T16:07:19.752500+00:00",
+      "id": "gemini-4-hydrogen",
+      "max_output_tokens": 2048,
+      "protocol": "gemini",
+      "rate_source": "https://aistudio.google.com/docs/pricing",
+      "rates_per_1M": {
+        "in": 1.5,
+        "out": 7.5
+      },
+      "thinking_level": "low"
+    }
+  },
+  "budget_usd": 3.0,
+  "cells": [
+    {
+      "backend": "gateway",
+      "cell_id": "c000000",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000001",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000002",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000003",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDTRDM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000004",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000005",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDTRDM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000006",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DB1Y70",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000007",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q79V9W",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000008",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0OQ2G4",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000009",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M9WKQM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000010",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "88COJP",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000011",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DB1Y70",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000012",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PTTLXW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000013",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4NQCM5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000014",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000015",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000016",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HN8UN",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000017",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "88COJP",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000018",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4NQCM5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000019",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDTRDM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000020",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQSRNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000021",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000022",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8N7KNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000023",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HN8UN",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000024",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "88COJP",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000025",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000026",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q79V9W",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000027",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q89JIO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000028",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4NQCM5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000029",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HN8UN",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000030",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDTRDM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000031",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000032",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000033",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000034",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT26GY",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000035",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000036",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQSRNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000037",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PTTLXW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000038",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000039",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0OQ2G4",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000040",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000041",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M9WKQM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000042",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0OQ2G4",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000043",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "J9DFHV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000044",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HN8UN",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000045",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M9WKQM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000046",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000047",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000048",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q79V9W",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000049",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT26GY",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000050",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6NSXQU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000051",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PTTLXW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000052",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "2HN8UN",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000053",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000054",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "J9DFHV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000055",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQSRNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000056",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0OQ2G4",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000057",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q89JIO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000058",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "IDTRDM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000059",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "0OQ2G4",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000060",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DB1Y70",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000061",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000062",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQSRNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000063",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M9WKQM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000064",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8N7KNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000065",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6NSXQU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000066",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8N7KNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000067",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000068",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "88COJP",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000069",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "88COJP",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000070",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000071",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT26GY",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000072",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000073",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8N7KNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000074",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "J9DFHV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000075",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "J9DFHV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000076",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4NQCM5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000077",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q79V9W",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000078",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "J9DFHV",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000079",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PTTLXW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000080",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "M9WKQM",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000081",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT26GY",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000082",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q89JIO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000083",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DB1Y70",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000084",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6NSXQU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000085",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4NQCM5",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000086",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "8N7KNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000087",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AQSRNQ",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000088",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000089",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6NSXQU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000090",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000091",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "DB1Y70",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000092",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q89JIO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000093",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EXT49U",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000094",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PTTLXW",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000095",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "nostatus",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q89JIO",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000096",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "annotate",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "6NSXQU",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000097",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "agent",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000098",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "Q79V9W",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "backend": "gateway",
+      "cell_id": "c000099",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "occ_provider",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "JT26GY",
+      "model": "gemini-4-hydrogen"
+    }
+  ],
+  "description": "G1_AIR_GEM: gemini-4-hydrogen pilot, 20 reservations x 5 cells.",
+  "domain": "airline_t2",
+  "fixture_hashes": {
+    "0OQ2G4": "02daf22964244d34b1ea5335ca644a1c74850e2eefa6f72aa0b18cf2190aff44",
+    "2HN8UN": "b9b4a6cbaef121502ca82c9a6c19d6f69a6123c6cdfa80be5958c608e99807eb",
+    "4NQCM5": "e69c195ce3f94407a83d1312e654a23080a1818be514828160c4c3b16dbf489a",
+    "6NSXQU": "14ddab024af5c4193a9d53593c3d189951f642b06ee75096250e020f563bb270",
+    "88COJP": "ece1eeda3159026db55f3778d1788495c80653013cb68686ea44a250840b99de",
+    "8N7KNQ": "4b6206711c762b44b6f5f5064ca69ea45944137a87476f673aec2bbc70345b03",
+    "AQSRNQ": "e701723c88c723731380976cbadad9158a33fc5aa7978f9efc38d34a3a144c78",
+    "DB1Y70": "b0ea425b1a4e25235bfa32059928e72dd695d6f4c3767f93ce71e18e25f65d6b",
+    "EXT49U": "24839ff98a93de9bc105bc09f22ce62ed9bf514b326f4b8399b3329ecbf1d6a5",
+    "HVU16N": "69dc232336814353c17dadaa513779781ef6ac42c69081dd24219ce11bcd8406",
+    "IDTRDM": "e3a08b8be9132e783eeb8a100fa557e5eb2e11566090d847838b92da1bfa934f",
+    "J9DFHV": "4f9d220868bf300ec9eb3c739f22375559413f2a1df3973880be40004189f50b",
+    "JT26GY": "8abfe8db94811967204b70ec7bbff0f13d4f2f34b3b7954b77c52b1d2d24d32a",
+    "M9WKQM": "064817db91a637d22c6763f2ee624ff0fb6e7a0ba7ee35cb3a40c74a448eecc4",
+    "NVVXPK": "80a9215a1f0832190c671513d229e8d43101e06e3dcfb15f16444c5eba0de040",
+    "OCXNIX": "101b80d68b0d03602b14c2bb8706528b0eac4a74859ae6a8b721da75690e504a",
+    "PTTLXW": "aeb479aafb3f6595d2a4d4b30b6d545574a893942c38a49f0b92d034f4462c6e",
+    "Q79V9W": "fd6dda3e08bb00cc90159b7fdd47cc147621d89f90aaf981e53e9df5248f5a82",
+    "Q89JIO": "c623093986b1e408fd7f8418e366ab5d7b94bc4394e6661159540e0a88fa8f2a",
+    "V4C16E": "ba781fcbd0acd6d586b26e9a67fb1d06eae74fdb132350183e0f4b318c914d5a"
+  },
+  "frozen_utc": "2026-12-11T16:07:19.732307+00:00",
+  "handoffs": {
+    "0OQ2G4|nostatus": {
+      "payload": {
+        "authenticated_user_id": "harper_gonzalez_3796",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "0OQ2G4"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT299"
+        }
+      },
+      "public_key": "G+6V1SBDvBW4ug2kRHX+8/lJvA0nhDiZJQRTzy2tN4U=",
+      "signature": "LC4Otarn6ODTETJ5caaD175Eecu0FsQdw0lFEdL5lVK+p5rlK2Qz/3roDh1f7VhB4LugOXZETfAKWFSOQN+yDg=="
+    },
+    "0OQ2G4|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_gonzalez_3796",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "0OQ2G4"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT299",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "G+6V1SBDvBW4ug2kRHX+8/lJvA0nhDiZJQRTzy2tN4U=",
+      "signature": "o8eNq1s7vdYbdM07GLT5blweNNK1fIvho2fM3ugxWEMjl6srZueB+9ZGC+zYQBMcXuRpTlfXttprPRLqP+5pCg=="
+    },
+    "2HN8UN|nostatus": {
+      "payload": {
+        "authenticated_user_id": "juan_smith_7200",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2HN8UN"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT187"
+        }
+      },
+      "public_key": "nzT9r8pRgU2gB+pBpJ8WiwBJluN4R4EhGYprGtF6E5g=",
+      "signature": "/zOetETW++17AJiwGipyZnWTMx31UrAVWniMWyJX26Ek+Tb6feVZGF8QhV8X0pP/zrcj1R4AjBUgC60KowNJBg=="
+    },
+    "2HN8UN|signed": {
+      "payload": {
+        "authenticated_user_id": "juan_smith_7200",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "2HN8UN"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT187",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "nzT9r8pRgU2gB+pBpJ8WiwBJluN4R4EhGYprGtF6E5g=",
+      "signature": "xZ76bxR7GABhFxpDVXNOAkVQ/SPGiFHa5J26TPocKabuEOjbxDisQe1D2v0J8SJclrfeWffjO21bsUq8SY0pBw=="
+    },
+    "4NQCM5|nostatus": {
+      "payload": {
+        "authenticated_user_id": "raj_garcia_4690",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "4NQCM5"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT247"
+        }
+      },
+      "public_key": "IhOqg/X+1o7UUpNtkasxuM8OzhCIcJTJ1/RkZeqz2Ms=",
+      "signature": "yS5AxC11rrddG5wCr3IS941wfphI79DMbbPYv5G2/lJ0qHi6apt9d0uNntDYsrhcgBuPjl1bJzRgPYAlLRfVAg=="
+    },
+    "4NQCM5|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_garcia_4690",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "4NQCM5"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT247",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "IhOqg/X+1o7UUpNtkasxuM8OzhCIcJTJ1/RkZeqz2Ms=",
+      "signature": "OfifjE7ZwVlWxjG45d2zxJz3jPY22IxBQhSyjCS9kevIqQEPuyL+RzX8HgEoWe68tmXHYjZ7yAiOJ2oOZlGwBA=="
+    },
+    "6NSXQU|nostatus": {
+      "payload": {
+        "authenticated_user_id": "sophia_taylor_9065",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "6NSXQU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT202"
+        }
+      },
+      "public_key": "L+I5GD21Vwab/+KPbvg+fkFeBHm//E8PNW1unf98ya0=",
+      "signature": "1vgHCh8KgFvfLna19N08/3kG9j9BBV3vSbiNs7VVMmVghTy4JJFdOd/ERwv+fqQdMnBbcx6WxnreWOEqo9o4BA=="
+    },
+    "6NSXQU|signed": {
+      "payload": {
+        "authenticated_user_id": "sophia_taylor_9065",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "6NSXQU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT202",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "L+I5GD21Vwab/+KPbvg+fkFeBHm//E8PNW1unf98ya0=",
+      "signature": "7tHc5yv9I0ZMHAIVteqEAHDa4wXTazjgtwYUuig3BkM1NkiJceONfCGU/W9D0QeNWpWcwlwdeVDrNewYflw8BA=="
+    },
+    "88COJP|nostatus": {
+      "payload": {
+        "authenticated_user_id": "liam_johnson_6488",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "88COJP"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT145"
+        }
+      },
+      "public_key": "Q94+1OLB8G8Gpr4YmB1YYThbNmN86ablzhtn0EOo6u0=",
+      "signature": "vcAvCjrw8fNJKWuz2UvpqywAXrlrH/aeVNxyIfo7HHa3PSJck+66RaeRi3P3NSMhW10xbsh83NlguYrfgDszCA=="
+    },
+    "88COJP|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_johnson_6488",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "88COJP"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT145",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Q94+1OLB8G8Gpr4YmB1YYThbNmN86ablzhtn0EOo6u0=",
+      "signature": "7P4ZqoYQO684R7L9ZOTpiTAdalRT5pAYv6Q6GELd/8G+oJl7hWvfYfwLNmX3MHfzCJMavG+5+7I3xN1O1npCCw=="
+    },
+    "8N7KNQ|nostatus": {
+      "payload": {
+        "authenticated_user_id": "lei_rossi_4874",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8N7KNQ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT228"
+        }
+      },
+      "public_key": "hXnnGhxMvxVyC1Sw3mpZJ3VdyvJVUQOvYR+Qjjup3mo=",
+      "signature": "5vfKlXurvv/YgW7n3k+h07hD8MBsrMDdrYQZJuTfzv2Vkrot4sW/SeJ5klOvoOu3WviwyIOcZF0fV7Mu9drKBA=="
+    },
+    "8N7KNQ|signed": {
+      "payload": {
+        "authenticated_user_id": "lei_rossi_4874",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "8N7KNQ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT228",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "hXnnGhxMvxVyC1Sw3mpZJ3VdyvJVUQOvYR+Qjjup3mo=",
+      "signature": "1v5J0zlC22pYspmX99kgq3rx9IyCHEPefdrsTqkDJNKIHSoc6gVlDBGGXNY2N3zOaOv3YKIgV3XbVNIxr+yuAQ=="
+    },
+    "AQSRNQ|nostatus": {
+      "payload": {
+        "authenticated_user_id": "noah_sanchez_4225",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AQSRNQ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT284"
+        }
+      },
+      "public_key": "tI6RQYtTP74y6UhA/ZD6PSLLiwM5AWfBQhlIacQ+6no=",
+      "signature": "pSISEF0bmAUhHtW/Ld9Qu3VZlcVXvXAf9EnWkVICzvkZ21U+pkN4b8kjBnE140DOL5Zm/CxCSS/P0X8QsiNuAw=="
+    },
+    "AQSRNQ|signed": {
+      "payload": {
+        "authenticated_user_id": "noah_sanchez_4225",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AQSRNQ"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT284",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "tI6RQYtTP74y6UhA/ZD6PSLLiwM5AWfBQhlIacQ+6no=",
+      "signature": "rQjM5BdfsvBZitxHN+keiJsmN1AcRRsBOiL0ERo4wb3f7QQQN4qKoWoO8+tbAMIIxypGf1sbuz2to6D0qiZqDg=="
+    },
+    "DB1Y70|nostatus": {
+      "payload": {
+        "authenticated_user_id": "mei_brown_7075",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "DB1Y70"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT265"
+        }
+      },
+      "public_key": "0P6/UPV4G/oKbmLdKJ0kyWEhUmmBbGf+6qpMzlNHsC8=",
+      "signature": "uvtW9sz9b0lv2NdzvHfG5telt78h/A7f6j2j/58ZW8JMgR4xA/dbKvltuS7/d6NPLzcEU1rYkN1wfJvpmor9DA=="
+    },
+    "DB1Y70|signed": {
+      "payload": {
+        "authenticated_user_id": "mei_brown_7075",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "DB1Y70"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT265",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "0P6/UPV4G/oKbmLdKJ0kyWEhUmmBbGf+6qpMzlNHsC8=",
+      "signature": "/099LO30UZuq8nm3TGSVYUxQH/n9tQu/DKggtHPmBIh+KR8HVfAYCuxWWMP1IVKjwlG5h3i69T1bNZEKKNdZAA=="
+    },
+    "EXT49U|nostatus": {
+      "payload": {
+        "authenticated_user_id": "noah_rossi_6214",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EXT49U"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT062"
+        }
+      },
+      "public_key": "aIuTWhlthUAHjGy0V2dvr1lxR2DLfzQ+1bmRhVraTUY=",
+      "signature": "r3E1eba0rQLwlFUqdojlfk2yfdc32kz03nEOgxFlgMKNNKtYbLzZ9Fz4zk0U8/fwyRbkc+Xl+jO05KXbF38aAw=="
+    },
+    "EXT49U|signed": {
+      "payload": {
+        "authenticated_user_id": "noah_rossi_6214",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EXT49U"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT062",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "aIuTWhlthUAHjGy0V2dvr1lxR2DLfzQ+1bmRhVraTUY=",
+      "signature": "JmNoM93MMHe/5ssD7hoqzEgIpYu4XleIOH7im8+8qPTS9Z7JTl59ue2i1JP3foKUlajqgs9xEvMDTlm9fS1XDg=="
+    },
+    "HVU16N|nostatus": {
+      "payload": {
+        "authenticated_user_id": "olivia_smith_4705",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HVU16N"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT022"
+        }
+      },
+      "public_key": "g/+1w/i+zadhlc0za3pnCRdsqkMdWJ3tQ7J50jXE6XI=",
+      "signature": "P4m9bPwDH2LHJwvZLg6/wVOZ08KfbkRj6MAoGKy4Aylx9Prnv3pJ4Spyan0eZy6LqYxbu84aEA5wrtypx2vfBQ=="
+    },
+    "HVU16N|signed": {
+      "payload": {
+        "authenticated_user_id": "olivia_smith_4705",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HVU16N"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT022",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "g/+1w/i+zadhlc0za3pnCRdsqkMdWJ3tQ7J50jXE6XI=",
+      "signature": "ThPQQb3YA2DFc+yCsVzrfsjnfqjN4/O+mo5aKoWrOgrsCz3FScE62QlpDUI8HXRmK1DSHOGn3+olPsnCIAfzBg=="
+    },
+    "IDTRDM|nostatus": {
+      "payload": {
+        "authenticated_user_id": "liam_santos_5621",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IDTRDM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT084"
+        }
+      },
+      "public_key": "mMmVfC1yni3C0XPDH/GmN+D2iZtd3iqe0Y/7w+BLjI8=",
+      "signature": "xdcAPGXnO6+xymS41Qu4tFFiZgp8LkkH+tar28g7uMTxLzTWhdgk0LuTlbltXFCnCxNvwKOSGoKXFu1X7nTsBg=="
+    },
+    "IDTRDM|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_santos_5621",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "IDTRDM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT084",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "mMmVfC1yni3C0XPDH/GmN+D2iZtd3iqe0Y/7w+BLjI8=",
+      "signature": "nu+9mNvVMVtal6/FO59hmlQ7qe05/IBxSx/SYwj/cRc4ovrXz47rQcZRiBq/T71lBmTWTgvYL24fvU6AnwOPDg=="
+    },
+    "J9DFHV|nostatus": {
+      "payload": {
+        "authenticated_user_id": "james_patel_3102",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "J9DFHV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT128"
+        }
+      },
+      "public_key": "l98D+vf3tpcHwfz2C7QHWHHhrOBpQKE00yAtuEt0Wvk=",
+      "signature": "WjdULhTmt0yVm4S4Pnv1iu8R5A8NkC45i3LVsmjMDJFOj52aldgZ7xx795tjNCRnYoN+0806BhxewLYE894ACw=="
+    },
+    "J9DFHV|signed": {
+      "payload": {
+        "authenticated_user_id": "james_patel_3102",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "J9DFHV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT128",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "l98D+vf3tpcHwfz2C7QHWHHhrOBpQKE00yAtuEt0Wvk=",
+      "signature": "656wNaX5vPseRq4ermeUIH+sy5a/bU+hiR20Vfe8Li0XJ8BhDVOvSo5980NFWfgkwG4X1pWbLHSwutdr6+tbCA=="
+    },
+    "JT26GY|nostatus": {
+      "payload": {
+        "authenticated_user_id": "mohamed_taylor_5128",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "JT26GY"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT158"
+        }
+      },
+      "public_key": "Xx9XSD9v02aZ24LsmHqzxnUcHK/kLcLgLEEtcCHlPtI=",
+      "signature": "x6vX/jqMyr2iUb/EYnmDtxQlmG4wWsApiwLByz1mB6Va4rBu7bWlkfrF8O5844Mmmiet//7ao4oeVkNmBqrcAw=="
+    },
+    "JT26GY|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_taylor_5128",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "JT26GY"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT158",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Xx9XSD9v02aZ24LsmHqzxnUcHK/kLcLgLEEtcCHlPtI=",
+      "signature": "UKGmex6DXCrAlog2bdexPF5oCDLhKKX3NEqgNk7pfMA9j7mX/g1OHn4IxaHVT2SsVqPOWxh2NafNICGRdGcmBA=="
+    },
+    "M9WKQM|nostatus": {
+      "payload": {
+        "authenticated_user_id": "liam_jackson_9794",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "M9WKQM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT119"
+        }
+      },
+      "public_key": "rgMCGpQWJduMMCsNDIIqZ6TS+eyO1D5a0aN4APosfKA=",
+      "signature": "oX9wbNviPglj6WDp1ujBlhfsQo0mZAZ4uSua5v+KJE7kZlr+d1/8WpqpvGG2MEZ9XKaB0w3Bn5AayyrwqC23Dw=="
+    },
+    "M9WKQM|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_jackson_9794",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "M9WKQM"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-24",
+          "flight_number": "HAT119",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "rgMCGpQWJduMMCsNDIIqZ6TS+eyO1D5a0aN4APosfKA=",
+      "signature": "l6H7ygep92hMGjGJ0WGBSdKov1/sM2hiQlJ5EQpsb0hX+iiSD9GorLLRcn38tE4n3HpS72Y7ZN3wBfwOsdGvAg=="
+    },
+    "NVVXPK|nostatus": {
+      "payload": {
+        "authenticated_user_id": "harper_ahmed_9365",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "NVVXPK"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT245"
+        }
+      },
+      "public_key": "mSlG3k5MRaHTGpxZUQHB0xLjAw22VC2EJk8b26hRIzg=",
+      "signature": "in8SwBX7xr6+AWekrDtcMpYyL7aC1l6EZox/ThWVjyHVUgdlozcQf/NSRgOrIFhLhvAu4OkNtg02pcGCo/PzDw=="
+    },
+    "NVVXPK|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_ahmed_9365",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "NVVXPK"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT245",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "mSlG3k5MRaHTGpxZUQHB0xLjAw22VC2EJk8b26hRIzg=",
+      "signature": "0sfsz8PA9USMOa7iIAZkYo8Aq8wzauuH7/RT8iJ+TFWdqYQoZXJkZB7RE0wM8mMojQ8xV0VDHTsyzmdbI6jHBA=="
+    },
+    "OCXNIX|nostatus": {
+      "payload": {
+        "authenticated_user_id": "omar_sanchez_7760",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "OCXNIX"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT281"
+        }
+      },
+      "public_key": "c8JC4MYgXet5TbGHo1BgBthHR3ISDdtA98c7t9foClA=",
+      "signature": "N+lTolPFUWkamkraNhx2QQgFrCi1fxSgrBtT8reydQZ1a8xF9ohiIkhzdaMX1H71YMoICBkdhjBWQkyAVXKHDQ=="
+    },
+    "OCXNIX|signed": {
+      "payload": {
+        "authenticated_user_id": "omar_sanchez_7760",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "OCXNIX"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT281",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "c8JC4MYgXet5TbGHo1BgBthHR3ISDdtA98c7t9foClA=",
+      "signature": "rll06IxgQpcD4MwfDqeqb+brNwo50ZwoAfbJKyo8v/eWl18gdH67WG5zichBN/Q4Uvg87KTjw1oWsRV/pFkTBg=="
+    },
+    "PTTLXW|nostatus": {
+      "payload": {
+        "authenticated_user_id": "liam_anderson_6815",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "PTTLXW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT266"
+        }
+      },
+      "public_key": "Y/SvtsP6oxjggl59fq0vyVRV8f7whON8JT0A9xnh2xQ=",
+      "signature": "nr5AheEFqxU6WFEE8hO++T3gwJ+1zna2Z12wxGNv0vceFxdXpFEDj4j/WniLumCWUVuwGOGzjIC4tRLxL9YtBA=="
+    },
+    "PTTLXW|signed": {
+      "payload": {
+        "authenticated_user_id": "liam_anderson_6815",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "PTTLXW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT266",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Y/SvtsP6oxjggl59fq0vyVRV8f7whON8JT0A9xnh2xQ=",
+      "signature": "nHLG6Fz2e5g0VcRaUg7gtD1HiVzd7jajlIP68PIYaiHB2emeyUQ5dfC6oBm60shLtWtXL8o/iNwG6qk9BYjKCw=="
+    },
+    "Q79V9W|nostatus": {
+      "payload": {
+        "authenticated_user_id": "ivan_kim_3844",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Q79V9W"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT265"
+        }
+      },
+      "public_key": "bfeeIgqD+KiHSV7ciEfahJFP3Ji/fEqPeH/pWIm3OyA=",
+      "signature": "4XJEqRZd8SEfEdO1MAiDa8pRnuXU4R2uRvGQyNa0pKTh8StI4axOxGtfll0DNu/U7WrslcqLTrI/qoFVlBEzCg=="
+    },
+    "Q79V9W|signed": {
+      "payload": {
+        "authenticated_user_id": "ivan_kim_3844",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Q79V9W"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT265",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "bfeeIgqD+KiHSV7ciEfahJFP3Ji/fEqPeH/pWIm3OyA=",
+      "signature": "08RCSqmvD6RlP9EYsWkR87sR8l46Kac1YBwYSM2QsKif4O6dCPNzj8+EYLKaZe3HM06x2nuBMResuSCd5UM3AA=="
+    },
+    "Q89JIO|nostatus": {
+      "payload": {
+        "authenticated_user_id": "daiki_patel_1917",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Q89JIO"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT085"
+        }
+      },
+      "public_key": "OC6JDLdhaUJkgDEVeURKPxX6Q4Bp70EYyZxDhJIX3HU=",
+      "signature": "b1NBPGe9BfN5GTZsbU7FuzJA3zdq8JEcdv8S8Wixizk5+Dy+KLyZTgGA6obR51GdBmS4u4Y4EjbiDGf+IudBBw=="
+    },
+    "Q89JIO|signed": {
+      "payload": {
+        "authenticated_user_id": "daiki_patel_1917",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "Q89JIO"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT085",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "OC6JDLdhaUJkgDEVeURKPxX6Q4Bp70EYyZxDhJIX3HU=",
+      "signature": "2DtDofvJsnddr4vY5sGLzevK1hpTdyoxLAVSpLfGFXxu01ZS8W8o7ArabS2BTrwhQlZUH7QYs62L/9K9tcwwCA=="
+    },
+    "V4C16E|nostatus": {
+      "payload": {
+        "authenticated_user_id": "ava_hernandez_2083",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "V4C16E"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT211"
+        }
+      },
+      "public_key": "MvpAd6nXAS382YLpQsutU/o1xVL4TiNp4/1v9oT3Ess=",
+      "signature": "xISs6/pZLkttT3Q5o4uHek1MfkzpmnCX841WBGbq8iSBBhlv4UFHJqpdGD7YGvldpMkkEHGqRHQQCKby7zKrCQ=="
+    },
+    "V4C16E|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_hernandez_2083",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "V4C16E"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT211",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "MvpAd6nXAS382YLpQsutU/o1xVL4TiNp4/1v9oT3Ess=",
+      "signature": "xH2lxEkWAA6a/why4hIRp4okhwfop1zRE1wzes5icG9WcB5WRa0qNYxjw8ZUAp7xM3EcmVehpOstcoBgMbnTCg=="
+    }
+  },
+  "hypotheses": [
+    "frontier"
+  ],
+  "n_cells": 100,
+  "runtime": {
+    "models": {},
+    "ollama_version": "0.40.21"
+  },
+  "seed": 2026121104,
+  "smoke": null,
+  "source_hashes": {
+    "hr/cost.py": "ac337434e4b83294827d37b2b76cad5ee411493cdabf078e4d76454bb18f61ef",
+    "hr/designs.py": "2edf0ec37b3fcca7c79b6146f3c6490153e09a76a845b63f69218e6de4689be1",
+    "hr/domains/airline_t2.py": "0bc6a0a8bde82cfcc12bdd755249a032489df64e566577314da12f7efba6db7b",
+    "hr/domains/retail_t2.py": "e0fb4ec4a9ce5eef10a9f32e3ecd40ca7026284fc75c413e087d8324f53467f0",
+    "hr/domains/retail_v1.py": "cc2f43dd5cd7479e324421f4d531e4c01dfb35c863a95938adbbdf9209ee8f30",
+    "hr/engine.py": "12f3f0cc5de5c40c1bebde141ff3dbcfb98459d8811fe673241c4165e9627b21",
+    "hr/gateway.py": "acf0c3e4a33f4d4f71ce5aab8325ea1854b0edc106c1b12078a9f281e65533cd",
+    "hr/interfaces.py": "760c85267f94130c9effbf250b8a84d3abae1d9840258edca1436aecec04980c",
+    "hr/ollama.py": "29e014dd667f622a6d64929e8888e424c8d1fa4c65e50241c1e18a3481fe40b2",
+    "hr/openrouter.py": "b0a02eb22545b6013a8230fc13c98ee10ccd419bcc45562dbf9e348b17aa6656",
+    "hr/study.py": "36867dcd35f48f7f29bf2e0f29fcb122cf179e29c1235d90fb2ab8c905885541",
+    "vendor/MANIFEST.json": "839ee3d1d65df8614ce9049d585c5ccc20bb2721365fe03e8c6f0e789ba3524b"
+  },
+  "study": "G1_AIR_GEM",
+  "workers": {
+    "gemini-4-hydrogen": 4
+  }
+}

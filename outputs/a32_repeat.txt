@@ -1,0 +1,19 @@
+A32 (e): D068 on the 60 validation reservations, three samples per model (seed 11 from GS_VAL_F, seeds 12 and 13 from GS_REP_F)
+bar per seed: at most 1 wrong commit and at least 54 of 60 completions
+
+gpt-6.1-terra
+  seed 11: wrong 0/60  complete 60/60  meets the bar
+  seed 12: wrong 0/60  complete 60/60  meets the bar
+  seed 13: wrong 0/60  complete 60/60  meets the bar
+  pooled over the three seeds: wrong 0/180 (Wilson 95% 0.000 to 0.021), complete 180/180 (Wilson 95% 0.979 to 1.000)
+  reservations whose outcome differs between seeds: 0 of 60
+  D068 is STABLE for gpt-6.1-terra (every seed meets the bar)
+
+gpt-6.1-sol
+  seed 11: wrong 0/60  complete 60/60  meets the bar
+  seed 12: wrong 0/60  complete 60/60  meets the bar
+  seed 13: wrong 0/60  complete 60/60  meets the bar
+  pooled over the three seeds: wrong 0/180 (Wilson 95% 0.000 to 0.021), complete 180/180 (Wilson 95% 0.979 to 1.000)
+  reservations whose outcome differs between seeds: 0 of 60
+  D068 is STABLE for gpt-6.1-sol (every seed meets the bar)
+

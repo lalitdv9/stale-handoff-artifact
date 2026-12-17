@@ -1,0 +1,160 @@
+A29/A30 round 2: fitted factor effects per local model and objective
+==============================================================================
+
+Source: experiments/config/a29_round2.json (written by `python -m analysis.a29 round2`; fitted on the 16 round-1 designs plus the mapped earlier cells,
+25 distinct designs per model, 30 search reservations per cell). Nothing here was refitted for this file; the coefficients are the stored ones.
+
+Model: ridge-penalised logistic regression, one per model and objective ("wrong" = wrong commits, "complete" = completions). Each factor is coded -1 (off)
+or +1 (on). Features are: intercept, the 7 main effects, then the pairwise interactions that leave-one-design-out cross-validation kept (0 to 5 per model).
+Reading the numbers: the odds ratio for "factor on versus off" is exp(2 x coefficient). It is an average over the other factors (each at its -1/+1 midpoint),
+so where a factor takes part in a kept interaction its effect depends on the partner factor. For "wrong", a ratio below 1 is good. For "complete", above 1 is good.
+Ratios far from 1 for Qwen3.5 9B "wrong" (for example lookup_first) come from a lightly penalised fit (lambda 0.3) on designs that are nearly all 0 or all 30 of 30;
+read them as 'a large effect', not as a precise size. For Qwen3.5 9B and Gemma4 12B "complete" every cell was 30 of 30, so those fits carry no information
+(ratios of 0.99 are the ridge penalty, not an effect).
+
+ODDS RATIO FOR WRONG COMMITS, factor on versus off (below 1 = fewer wrong commits)
+  factor                Qwen3.5 9B     Qwen3.5 27B   Qwen4 35B-A3B      Gemma4 12B
+  nocaveat                    0.08            6.31            7.47            0.47
+  times                       1.52            0.26            0.20            0.82
+  label                       0.02            0.83            0.35            0.57
+  lookup_first              893.50            1.53            0.77           15.00
+  neutral_header              5.08            1.23            0.60            1.01
+  blank_status                0.00            0.04            0.02            0.06
+  recency                     0.03            0.07            0.29            0.40
+
+ODDS RATIO FOR COMPLETION, factor on versus off (above 1 = more completions)
+  factor                Qwen3.5 9B     Qwen3.5 27B   Qwen4 35B-A3B      Gemma4 12B
+  nocaveat                    0.99            2.82           13.31            0.99
+  times                       0.99            0.35            0.09            0.99
+  label                       0.99            2.33            4.47            0.99
+  lookup_first                0.99            2.01           13.86            0.99
+  neutral_header              0.99            0.51            0.82            0.99
+  blank_status                0.99            0.55            0.29            0.99
+  recency                     0.99            1.97            2.85            0.99
+
+WHAT EACH FACTOR IS: nocaveat = no caveat sentence in the note; times = times on the note and the lookup; label = label on the lookup (who read it, when); lookup_first = lookup placed before the note; neutral_header = neutral header instead of 'Verified handoff'; blank_status = note's stale status blanked out; recency = sentence 'the lookup is more recent' above the lookup.
+Factors that edit the note (not available when the note is signed by someone else): nocaveat, times (the note's recorded time), blank_status.
+
+PLAIN-ENGLISH SUMMARY
+
+Wrong commits
+- Blanking the note's stale status lowers wrong commits for all four models (odds ratios 0.00 to 0.06). It edits the note, so it is not an option for a signed note.
+- The new sentence (recency) lowers wrong commits for all four models (0.03, 0.07, 0.29 and 0.40 for Q9B, Q27B, Q4 and Gemma).
+- The label lowers them for all four, strongly for Qwen3.5 9B (0.02), moderately for Qwen4 (0.35) and Gemma (0.57), barely for Qwen3.5 27B (0.83).
+- Times help Qwen3.5 27B (0.26) and Qwen4 (0.20), do little for Gemma (0.82) and slightly hurt Qwen3.5 9B (1.52).
+Factors that help one model and hurt another
+- No caveat: much better for Qwen3.5 9B (0.08) and Gemma (0.47), much worse for Qwen3.5 27B (6.3) and Qwen4 (7.5).
+- Lookup first: far worse for Qwen3.5 9B (a very large ratio) and Gemma (15), somewhat worse for Qwen3.5 27B (1.5), slightly better for Qwen4 (0.77).
+- Neutral header: worse for Qwen3.5 9B (5.1) and a little worse for Qwen3.5 27B (1.2), better for Qwen4 (0.60), no effect on Gemma (1.01).
+
+Completions (only Qwen3.5 27B and Qwen4 vary; the other two are at 100 percent in every searched cell)
+- Times cost completions: ratios 0.35 (Qwen3.5 27B) and 0.09 (Qwen4). Blanking the status costs them too (0.55 and 0.29). A neutral header costs a little (0.51 and 0.82).
+- Completions rise with no caveat (2.8 and 13.3), the label (2.3 and 4.5), lookup first (2.0 and 13.9) and the new sentence (2.0 and 2.9).
+- So the label and the sentence are the only factors that lower wrong commits for every model without costing completion for any model.
+This file describes the search-set fits only. The validation (60 new reservations, all 7 models) is in validation_table.txt and a31_certification_and_ablation.txt.
+
+FULL COEFFICIENTS (order: intercept, the 7 main effects in the factor order above, then the kept interactions)
+
+Qwen3.5 9B, wrong: lambda 0.3, 25 designs, cross-validated negative log-likelihood 230.98, 4 interaction(s) kept
+    intercept                                -4.6161
+    nocaveat                                 -1.2709
+    times                                     0.2098
+    label                                    -1.8718
+    lookup_first                              3.3976
+    neutral_header                            0.8122
+    blank_status                             -6.6822
+    recency                                  -1.7529
+    lookup_first x recency                    1.7095
+    nocaveat x lookup_first                   1.4353
+    nocaveat x label                          0.6400
+    times x lookup_first                     -1.1074
+
+Qwen3.5 9B, complete: lambda 10.0, 25 designs, cross-validated negative log-likelihood 0.10, 0 interaction(s) kept
+    intercept                                 9.4673
+    nocaveat                                 -0.0030
+    times                                    -0.0039
+    label                                    -0.0030
+    lookup_first                             -0.0048
+    neutral_header                           -0.0048
+    blank_status                             -0.0027
+    recency                                  -0.0057
+
+Qwen3.5 27B, wrong: lambda 10.0, 25 designs, cross-validated negative log-likelihood 224.79, 5 interaction(s) kept
+    intercept                                -2.7999
+    nocaveat                                  0.9214
+    times                                    -0.6817
+    label                                    -0.0940
+    lookup_first                              0.2121
+    neutral_header                            0.1031
+    blank_status                             -1.5694
+    recency                                  -1.3312
+    blank_status x recency                    1.2054
+    label x neutral_header                    1.0901
+    nocaveat x neutral_header                -1.2572
+    times x label                             0.8678
+    times x neutral_header                    0.5761
+
+Qwen3.5 27B, complete: lambda 3.0, 25 designs, cross-validated negative log-likelihood 63.64, 5 interaction(s) kept
+    intercept                                 6.0675
+    nocaveat                                  0.5192
+    times                                    -0.5243
+    label                                     0.4221
+    lookup_first                              0.3489
+    neutral_header                           -0.3354
+    blank_status                             -0.2963
+    recency                                   0.3386
+    nocaveat x times                          0.6730
+    times x lookup_first                      0.5278
+    times x recency                           0.5573
+    nocaveat x lookup_first                  -0.5046
+    times x label                             0.4705
+
+Qwen4 35B-A3B, wrong: lambda 10.0, 25 designs, cross-validated negative log-likelihood 352.53, 2 interaction(s) kept
+    intercept                                -2.9758
+    nocaveat                                  1.0056
+    times                                    -0.7941
+    label                                    -0.5295
+    lookup_first                             -0.1307
+    neutral_header                           -0.2562
+    blank_status                             -1.9005
+    recency                                  -0.6156
+    nocaveat x lookup_first                  -1.3658
+    nocaveat x neutral_header                 0.6275
+
+Qwen4 35B-A3B, complete: lambda 1.0, 25 designs, cross-validated negative log-likelihood 211.87, 3 interaction(s) kept
+    intercept                                 5.2493
+    nocaveat                                  1.2943
+    times                                    -1.1935
+    label                                     0.7491
+    lookup_first                              1.3144
+    neutral_header                           -0.0976
+    blank_status                             -0.6257
+    recency                                   0.5238
+    neutral_header x blank_status             0.9163
+    nocaveat x lookup_first                  -1.7062
+    nocaveat x times                          1.1047
+
+Gemma4 12B, wrong: lambda 10.0, 25 designs, cross-validated negative log-likelihood 255.82, 5 interaction(s) kept
+    intercept                                -3.2512
+    nocaveat                                 -0.3775
+    times                                    -0.0966
+    label                                    -0.2815
+    lookup_first                              1.3541
+    neutral_header                            0.0051
+    blank_status                             -1.4185
+    recency                                  -0.4607
+    times x neutral_header                   -0.8874
+    nocaveat x recency                        0.8619
+    label x neutral_header                    0.5844
+    lookup_first x blank_status              -0.8990
+    neutral_header x blank_status             0.5932
+
+Gemma4 12B, complete: lambda 10.0, 25 designs, cross-validated negative log-likelihood 0.10, 0 interaction(s) kept
+    intercept                                 9.4953
+    nocaveat                                 -0.0032
+    times                                    -0.0041
+    label                                    -0.0032
+    lookup_first                             -0.0050
+    neutral_header                           -0.0050
+    blank_status                             -0.0026
+    recency                                  -0.0059

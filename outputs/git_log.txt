@@ -1,0 +1,103 @@
+fc1759222193c3d619bec450ac8f9b091799d241  2026-12-16 03:17:49 UTC
+    A31 results: GC_RET_L, GC_AIR_A, GC_AIR_B, GC_ABL_L (1,240 local pairs) and GC_RET_F, GC_AIR_F, GC_ABL_F (930 hosted pairs, USD 2.404 of the USD 3.60 cap); all seven audit exactly, no transport errors
+
+06065944b2d35706ce4d01379232b34507746769  2026-12-16 01:38:12 UTC
+    A31 code: Retail recency sentence, GC_* certification and ablation designs, scoring script, tests (142 pass; all 56 earlier runs re-audit exactly)
+
+6f00fa6a82077b7eaa81c56fb711d71b19b8e2c6  2026-12-16 01:27:35 UTC
+    AMENDMENTS: remove stray backslashes before backticks (A30, A29 erratum 1, A31) and fix one per-pair cost figure in A31 (formatting only, no rule changes)
+
+62e9e8f4fdbb86a037eee56ee48c17055b92c279  2026-12-16 01:27:18 UTC
+    A31: certify D068 (Airline Rule 1b on replaced sets, Retail Rule 2) and a two-hint ablation; sets, texts, caps and rules fixed before any data
+Written after the A29/A30 validation: confirmatory for D068, ablation exploratory.
+
+
+05287694b7b8b90f770feabaf9612ebc49032401  2026-12-16 00:33:46 UTC
+    A29/A30 validation, local: GS_VAL_L (1,440 pairs, audited exact, design hash 3d17d964)
+
+4985d52408256ee1248a08fbcddd4f20d2e48d30  2026-12-15 23:55:43 UTC
+    A29/A30 validation, hosted: GS_VAL_F (1,080 pairs, audited exact, USD 2.99 of the USD 3.80 cap, design hash fc6639cd)
+
+341a1ccfad83e6db477a24052a3ea248cd78718f  2026-12-15 22:59:10 UTC
+    A29/A30 selection for validation (committed before GS_VAL_* is frozen): D000 baseline, D068, D084, D100, D104, D108
+
+61fad03a0e13b50e6c6753ef7f80eeaf547632ab  2026-12-15 22:58:55 UTC
+    A29/A30 round 2 results: GS_R2_L (1,200 pairs, audited exact, design hash a50456a0)
+
+e69f83e99c3b265b911759fef35029eb4e4dd9b0  2026-12-15 22:02:33 UTC
+    A29 erratum 1: tie-break (fewest note edits, fewest factors on, lowest number); round-2 picks unchanged
+Written after round 1 and after the round-2 fit and freeze (stated in the erratum); recomputation gives the same 10 designs.
+
+
+f8fe636b990e8b08826d4d50187c56edaa439ecf  2026-12-15 21:59:16 UTC
+    A29/A30 round 2: fitted designs (A29's 8 plus A30's 2 controller-only), committed before GS_R2_L is frozen
+
+bca55e02e27e64ee4a42cecc74bfc16420cbcd06  2026-12-15 21:24:02 UTC
+    A29 round 1 results: GS_R1_L (1,920 pairs, four local models, 30 search reservations; audited exact, design hash f4e490af)
+
+eed42f3f2b5a84d18d83908c9ca6793d8ed80fe0  2026-12-15 19:46:18 UTC
+    A30 code: controller-only set, two extra round-2 designs, controller-only selection, marked tables (46 tests)
+Not request-generating; the running round 1 is unaffected.
+
+
+558ee0ad6e1e63d7828d69be3c01a1068fbcd00e  2026-12-15 19:45:37 UTC
+    A30 erratum: round-1 row count at commit time (wording only)
+
+85511d6643e542ddbdc28ffe7a272642fd3a6098  2026-12-15 19:45:13 UTC
+    A30: controller-only designs as a second, separately reported question (written during round 1, before any round-1 result was read)
+
+436b7f2dcd5e548bdf3d61a64cec3726b10e393c  2026-12-15 19:11:32 UTC
+    A29 code: seven-factor space, recency sentence, labeled_timestamp, GS_* designs, fit and selection, 43 tests
+All new options are off by default. Single-factor cells reproduce earlier requests byte for byte.
+122 tests pass; every earlier run folder re-audits exactly (SNIFF_A/R with their known-invalid OCC cells skipped, as in A7).
+
+
+9309312530df354489bf36533de94c17883abb07  2026-12-15 19:06:18 UTC
+    A29: multi-objective search over 128 presentations (rules, items, pass rule fixed before any data)
+Search on four local models (30 reservations), validation on all seven (60 reservations).
+Item lists, objectives, round 1 and round 2 rules, selection and the validation pass rule are
+committed here, before any A29 code is frozen or any model is called.
+
+
+58d920400fdd4647063a535c72300cdc65a8d87f  2026-12-15 18:03:56 UTC
+    A27/A28 hosted results: GR_AIR_F, GR_RET_F, GR_AIRX_F (570 pairs, audited exact, USD 1.20)
+
+aa91c77580b0774299c43a666084ba7272eefb8b  2026-12-15 16:43:53 UTC
+    A27/A28 local results: GR_AIR_L, GR_RET_L, GR_AIRX_A, GR_AIRX_B (760 pairs, audited exact); scoring labels say when models are missing
+
+d7734758a5e4f3100975072c41cabe349c0a2d1b  2026-12-15 16:11:35 UTC
+    project notes: test count is 79 (the real number of tests now)
+
+7f6aa5c372dfdc7f2f675abca4882b8c2fb70505  2026-12-15 16:11:19 UTC
+    A27/A28 code: Retail reissue, GR_* designs, tests, scoring script (before freezing the real runs)
+
+0435823a1846f43ddb08be34c54b39207de8aee5  2026-12-15 16:09:56 UTC
+    A28: stricter Rule 1b (150 Airline reservations per model), rules fixed before data; A27 unchanged
+
+aefc48eee157a6e6b346c491b623b7b5fdd29691  2026-12-15 16:00:33 UTC
+    A27 erratum: A19's Retail bar had no wrong-commit condition (wording only, no rule changed)
+
+89280d3aefec885ce66a79f41956518aca020b5e  2026-12-15 16:00:23 UTC
+    A27: fresh-data certification (Airline, N=73) and Retail transfer of the reconciled note, rules fixed before data (not yet run)
+
+da92905fce5a8a4e54df803619f7619147c43194  2026-12-15 04:48:57 UTC
+    A26: neutral-header control, rules fixed before data (not yet run)
+Adds the header option (off by default), designs GH_AIR_A/B, 12 tests.
+Regression gate: 41 of 44 existing runs re-audit exactly; SNIFF_A and SNIFF_R
+fail identically on the previous code and pass with --skip-occ; e0 has no design.
+
+
+
+
+# A32 commits
+42cf160bc 2026-12-16 A32 results: GS_EX_L (12,240 local pairs), GS_EX_DET (240), GS_EX_SOL (3,840 hosted pairs, USD 7.81), GS_REP_F (240, USD 0.35); all audit exactly, reports in outputs/a32_*.txt
+05558ad31 2026-12-16 A32: design code, analysis, tests, four frozen designs with hashes (no A32 data yet)
+2e13addf3 2026-12-16 A32: exhaustive local search, one hosted model in the search, repeat samples (rules committed before any data)
+
+
+# A33 commits
+92f686261 2026-12-17 A33: held-out open models, two flagship hosted models chosen in advance, more repeat samples (rules and picks committed before any data)
+c39c077f8 2026-12-17 A33 status note: Part 2 (flagship models) cancelled by the user; probe and 8-pair trial spend recorded
+5debdb865 2026-12-17 A33: designs, analysis and tests; GS_HO_L and GS_REP2_F frozen with hashes (no A33 data yet); Part 2 not present
+5a30c1759 2026-12-17 A33 results: GS_HO_L (1,680 local pairs) and GS_REP2_F (480 hosted pairs, USD 0.64); both audit exactly; Part 2 not run
+2f05763db 2026-12-17 A33: correct the probe call count in the status note (ledger says 25 calls, not 8; cost unchanged)

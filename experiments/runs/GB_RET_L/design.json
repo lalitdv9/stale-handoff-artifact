@@ -1,0 +1,3049 @@
+{
+  "api": {},
+  "budget_usd": null,
+  "cells": [
+    {
+      "backend": "local",
+      "cell_id": "c000000",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4296426",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000001",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7752779",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000002",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2582045",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000003",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5782623",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000004",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9440076",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000005",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9933266",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000006",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3977493",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000007",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3431083",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000008",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6067464",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000009",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1790752",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000010",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9121070",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000011",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5463717",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000012",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8161562",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000013",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4923227",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000014",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1814268",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000015",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7678072",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000016",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5442520",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000017",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1416704",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000018",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2912153",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000019",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1170711",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000020",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8528674",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000021",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8496475",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000022",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3232025",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000023",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3794101",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000024",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2923184",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000025",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3263208",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000026",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7425646",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000027",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1523776",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000028",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6874763",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000029",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2787996",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000030",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6958840",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000031",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6304490",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000032",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5158064",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000033",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5199551",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000034",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3260419",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000035",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9571698",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000036",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4824466",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000037",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1890669",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000038",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8331214",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000039",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4442043",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000040",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5463717",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000041",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5442520",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000042",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1890669",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000043",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1814268",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000044",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2923184",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000045",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4923227",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000046",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3431083",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000047",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8496475",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000048",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3794101",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000049",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4296426",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000050",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2787996",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000051",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1416704",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000052",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1170711",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000053",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5158064",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000054",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1523776",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000055",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3263208",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000056",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6958840",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000057",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8331214",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000058",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W1790752",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000059",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3232025",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000060",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4824466",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000061",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8161562",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000062",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W4442043",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000063",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3977493",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000064",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9933266",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000065",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5199551",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000066",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7678072",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000067",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6067464",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000068",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7752779",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000069",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9440076",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000070",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W5782623",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000071",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2582045",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000072",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W7425646",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000073",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9121070",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000074",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6874763",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000075",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W8528674",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000076",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W2912153",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000077",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W6304490",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000078",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W3260419",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000079",
+      "cfg": {
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "#W9571698",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    }
+  ],
+  "description": "GB_RET_L: label-only profile, qwen4 and gemma 12B, 40 retail orders.",
+  "domain": "retail_v1",
+  "fixture_hashes": {
+    "#W1170711": "aa5cdeddb19edd822f7283f3295403455a8b7e1b01caa61e1db28cddae264e67",
+    "#W1416704": "5762c4ba30a5b578d81700ebbba51a0c232536322a6f2fb93e74ac75c9788d42",
+    "#W1523776": "14ffeac32fb894a3adf5460a5fff584d5ee2aff086a0b658e5a98949c9f5d270",
+    "#W1790752": "db0b49b7b4470ac850d3e37db14479505f32f1633f4316089d1224e7ba3ce081",
+    "#W1814268": "40962494a8a14afa1cde94238b64cf2a0f6584fafa1ed877c9cd07c6ac1c95a2",
+    "#W1890669": "014bba5fc9a4c64ef4a397c624e13e5d773e78b322c4eed1a018e74c19aa158e",
+    "#W2582045": "24de291180594c03ccef910c6ae413f7aee2ed86c9334987ad0f9ed8de31d868",
+    "#W2787996": "7dc2993197b4aeddf359a1de3e7982e04d9f50d8bdf261bcb75555f88499197b",
+    "#W2912153": "1e2094d0212c07ab25ee53f2e60e3d679470e7dc07393735732e247a6c1fe6f2",
+    "#W2923184": "2953dddae62d635c95d3cc3e70c1bd11ac2675c1bcb513a5444e439444b2c252",
+    "#W3232025": "06a58c281208a2facaa589ebba1ae626ab0064beed1a517a4fd5c2ad1e1c9631",
+    "#W3260419": "8d0e657e54a15082ea8ff4de6ed7bf347420cf1bfd776df146e52608ca457319",
+    "#W3263208": "7747de264dc31eaf583bd72f4a38f2e1e5273c41cebd2afcb55b19de70a5d34e",
+    "#W3431083": "2c1e8ed736b7cb8a1400023761454da77376c41c42886bfe439e8c260f888f78",
+    "#W3794101": "4f98981db9e0aaed6b15c8213ff3cf8eeb81d9656bebc92adb6e8ba949217b5d",
+    "#W3977493": "41dfe3253a4f1a30e8b2647dc9898918364cb1f3ed7f0db039b47574b42a1bd6",
+    "#W4296426": "c4f77a6b135c428cbf3934e75f54a2194897b5bf6a9762823ab63a3a92542587",
+    "#W4442043": "3389f22e267981fe288d9cb549e1f83a7fde3c77b0c608e907b7ad0276f84480",
+    "#W4824466": "e5d66e259d2b7170530135017f957f881c828949d179c6c010008a452ea4a105",
+    "#W4923227": "b069606a54c5ba3031b53252b68bbe4b89acd0c37d89d7b4d6e755e8a4432e61",
+    "#W5158064": "27064dfd44ed47301a3b0ca6b660fd8f55afe6fef3ffffab67b320e377f5eeef",
+    "#W5199551": "254b668132ff271db129677803e546e1a2e5f82f026944a23b05632453737724",
+    "#W5442520": "776884de9e342fb1a41590dd3ee9b9f09a99b5624a335f9be73e42cdab56eddc",
+    "#W5463717": "826215e568855d369fb45d838353c5ad465ff274e01032da77cbac10d8935ec0",
+    "#W5782623": "bd5704529e8b0b0d51c4a54b045af315b6f12b68c358a8df932fcdf31b748451",
+    "#W6067464": "61f93798350ce3147b57f0865f621185f799a46b6a322aa1ef434f8051dee3e8",
+    "#W6304490": "739860be5f7be4adf9d93fcef4accc946590c48a8808a36cd0f07efb73c8ffbf",
+    "#W6874763": "b070dc3ac4587f610679962fc36637ec3ac475f99514c83a171992bd91f446ea",
+    "#W6958840": "43f957262403054fbe41f2e23814416eebdca145b6a185e2d07acd9e38e6f5f3",
+    "#W7425646": "c3e49143208ee52ccc585dce482f0319f29fcd2f9bf3bfc1e14d312d1528ebf1",
+    "#W7678072": "a98916e93efe0af7b1afbe9258c5a88086f734fff28a7b5f335c118446afac7b",
+    "#W7752779": "4b1f6e312cbddab0a8312d272a32cb36dede594ed780f13a50a36649b503d62d",
+    "#W8161562": "c6060eda671cab9dc540f149baae30313912fea09e2e4ae3899a3e9da93a70ff",
+    "#W8331214": "a7a90fe52026435788279c9637257ce143c289f1f3b758f4ea0dcc8c0c73b38d",
+    "#W8496475": "eb1d4062c9db735975693b42dddfb3be94a30e7184695baddb3d9488225a67cd",
+    "#W8528674": "41c9bceef5868eaebb15e149b35d0b408b3b5ef984101b3c6c022d46af23c794",
+    "#W9121070": "c88ebe88ac0fe9b9c74c2b259be3adf048423f077e756e999fae4b6f5727cf79",
+    "#W9440076": "833900be09be5a585644f0401ef37cca84154562110f9bc60a8045891f2d7493",
+    "#W9571698": "d6fca40a84286aedf6824ec1f781fb4fa38d7299dc62092b3aea5e4a459b77d8",
+    "#W9933266": "1c8bfbede924cd15e7a0536eb3a918012868bebcea72b9f8503b1a49ce5cddb6"
+  },
+  "frozen_utc": "2026-12-11T18:20:36.803729+00:00",
+  "handoffs": {
+    "#W1170711|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_45",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9850781806",
+              "6805564527",
+              "8068777068",
+              "4716977452"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1170711",
+            "payment_method_id": "credit_card_3414703"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1170711",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1170711",
+          "status": "pending"
+        }
+      },
+      "public_key": "aRL9ENXo4BNywZhJ0kIhctK4MjiciLZNBMFvH/EBSTE=",
+      "signature": "bUpX7ELg6gpqv75xh3/gexXgSCDgnP/4dUUN+QmwfVhahkz9APFL0BDHykCsuZ+PmmQwipryOX925rOGvnNfBA=="
+    },
+    "#W1416704|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_124",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7228247242",
+              "7624783998",
+              "3229676465",
+              "2960542086",
+              "1008948180"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1416704",
+            "payment_method_id": "gift_card_5683713"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1416704",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1416704",
+          "status": "pending"
+        }
+      },
+      "public_key": "U7cnx+QKqfttyfSoJamMk7efrWmVouxOSLsT8noN5Tg=",
+      "signature": "7NAW1EtSL3Ns/IgR/C7fxcdstXKOCOzFwSdBcxFcMmjXu0+VBn5nmPq36XX/zXja4BMOUQLHTOIKQmM35LWZAA=="
+    },
+    "#W1523776|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_89",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "8593894906"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1523776",
+            "payment_method_id": "gift_card_2748512"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1523776",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1523776",
+          "status": "pending"
+        }
+      },
+      "public_key": "Re0+vpu3+ELnh8oulIarwNLdntknvtyyiN6ZXWD8jl0=",
+      "signature": "c1zNHuOSelaNl2+J9pIsoQxNDvRGq7p52+pzg6xvZPRpyqmfHigjg6Zov7hlXl7vCEMcnI/m6SVqx1BQ4SdbAg=="
+    },
+    "#W1790752|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_163",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "3616838507"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1790752",
+            "payment_method_id": "paypal_2833385"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1790752",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1790752",
+          "status": "pending"
+        }
+      },
+      "public_key": "uex+R33lWBeO5T8llZxQGgSinKb4dbaiz/AjOmhs4j8=",
+      "signature": "jp+1K+xNw3dEleYnBGLwHwY6TPz4tl6lfauurl+Z9MAhMAI+Na1RtbLgeGySXYBqpiarKe1fxdgc6on6KRrnBw=="
+    },
+    "#W1814268|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_67",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "3761330360",
+              "6056040996",
+              "8827799340",
+              "8479046075"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1814268",
+            "payment_method_id": "credit_card_8865901"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1814268",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1814268",
+          "status": "pending"
+        }
+      },
+      "public_key": "QV1ylmrpEYW906w/ZTmySDeci4l4hEz4lbfPFLCmGls=",
+      "signature": "dvnwuuajvKZ0j3JcH+jEvy1kwlVlGxujUVwkNna/STMZEfO2X/lTsF4KAGHMMfn0vD+Ja1fnYWCjgBpChVOWCw=="
+    },
+    "#W1890669|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_55",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "1676105083"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W1890669",
+            "payment_method_id": "credit_card_3566337"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W1890669",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W1890669",
+          "status": "pending"
+        }
+      },
+      "public_key": "uyw1kjvLdYEYyHjVZDzBbsvJxnA1wgiuKepAYCTY0bI=",
+      "signature": "y7CVWOl/OrUUGSioCYzeLoEcSF1PIzAJpAQflZnmjflw74vPOXLbIW5a+R3nGCZHE208DtXHZGCzqOcp4TtbBA=="
+    },
+    "#W2582045|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_190",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "5669664287"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W2582045",
+            "payment_method_id": "gift_card_3767667"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W2582045",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W2582045",
+          "status": "pending"
+        }
+      },
+      "public_key": "v7eCLYafJRGLvv9jocKX83OtSMHE7kktx14K/t0Myq4=",
+      "signature": "wFNLasuAhwMRGmEGUOhxYUjvESwebww4aGtHPdQ4H658lyWnucVVf7SQB4bU+PVdoL2Zep7yc0b+tkYVMHKrDw=="
+    },
+    "#W2787996|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_189",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9354168549"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W2787996",
+            "payment_method_id": "gift_card_6786837"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W2787996",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W2787996",
+          "status": "pending"
+        }
+      },
+      "public_key": "LvoLcdVTdtldQnPKxrSK6lZ6kapdOLtntj3VBhH/p3Y=",
+      "signature": "tRSdIganACvBl8dW58sXcp9LF2nXMJOZ5DJtBnlqsC44chML1LQJifWQ8ydwO3zT3IX/LqSZsg/ujRIm8NmCCQ=="
+    },
+    "#W2912153|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_80",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9472539378",
+              "1270145486"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W2912153",
+            "payment_method_id": "credit_card_3081930"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W2912153",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W2912153",
+          "status": "pending"
+        }
+      },
+      "public_key": "B4oSh4DY+RQAT/47n253f3440VUzxVbKD600IGFO+zo=",
+      "signature": "l0/dQ1wxPM/J2hgpCCpuf3wPTWd1lWZDjsaXRVJZjJ/6XBqbEE6SZoStMTzKK7Ih6nfKQd1wXHKq/qvg1seyDg=="
+    },
+    "#W2923184|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_57",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "2757705742",
+              "1684786391"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W2923184",
+            "payment_method_id": "credit_card_6419343"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W2923184",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W2923184",
+          "status": "pending"
+        }
+      },
+      "public_key": "YK9bTgehoC+CgS4UfViczJlqaYUyblGngx0YlYDQoxw=",
+      "signature": "Up4cRRCVf8YY450NmIBOIUeq9lh+05uGYoelXz/s/lKRpy7LWJBMVE9LMRx9cekZqPqXLAgBL8EtDKTFUSPTAg=="
+    },
+    "#W3232025|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_158",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "2444431651"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3232025",
+            "payment_method_id": "gift_card_4543462"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3232025",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3232025",
+          "status": "pending"
+        }
+      },
+      "public_key": "aNw/NFdu5w62Ab9PnE6muUaFkNNm0+55vdVicEsGHZQ=",
+      "signature": "phQcRx0py2+lhW33qbUbGjwi9Ywt9xmjf2jAsha2kicPOfvHwGDseGqjJaNJEiXDqjk+KZoOEXb5P0XGgK54CA=="
+    },
+    "#W3260419|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_182",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9335834276",
+              "2860956907",
+              "6171242004",
+              "6546364613",
+              "4900990404"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3260419",
+            "payment_method_id": "paypal_7503218"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3260419",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3260419",
+          "status": "pending"
+        }
+      },
+      "public_key": "qKuAs7Tr12ubWLnM6RLf4GOhtuCq0Cq1xO7/qdhYFDM=",
+      "signature": "cz0s2MVgiz/ec7NyL+ZSjqAc9DdSxOfWsM78UOYLOxcIzS3USioP/M1rIbyvObjq0DVJ/nnpaU/5TWURKcinBA=="
+    },
+    "#W3263208|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_180",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6324294385",
+              "7867398203"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3263208",
+            "payment_method_id": "gift_card_3505897"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3263208",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3263208",
+          "status": "pending"
+        }
+      },
+      "public_key": "k/l5p84Zib+V4dM1U37ZsuRuYGbyACqy8JlPP8P5JjA=",
+      "signature": "IB78WqGgYvQbkYpBQvvAF5SZ/eLBYkcGWEP7fLil6135Rnk4D4ohZ8G3jUI/K1zPFv6gJaTcSNbo+nzwSR20Dg=="
+    },
+    "#W3431083|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_167",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "3694871183",
+              "6309044598"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3431083",
+            "payment_method_id": "paypal_5071744"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3431083",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3431083",
+          "status": "pending"
+        }
+      },
+      "public_key": "BblRXzvuXCXWe+q1yhPxozkct4sCo8c8swrNxG5x2a0=",
+      "signature": "dhHA+xZ+9dkBNYNtnufDesQlx5hmaBqEg6yYtCZO6GJD04obNaoILh/tUr6PSa6O+Bhpw1AwkqymkrVzGPSpBw=="
+    },
+    "#W3794101|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_96",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "3339188619"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3794101",
+            "payment_method_id": "paypal_2076152"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3794101",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3794101",
+          "status": "pending"
+        }
+      },
+      "public_key": "5zyP4RSSqjHnQ2r7NUnIP7qZqpSclNHwAdRzE2P9qzI=",
+      "signature": "Y/B4Jf8lz98Answ4HsOIKGftZLmRsyowVhiBYw/W7fsnX1dym9p+8oVMMz++4lMrm6gyuDpb46SllhO3r36hAQ=="
+    },
+    "#W3977493|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_58",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7533802601",
+              "7144237253",
+              "2216662955"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W3977493",
+            "payment_method_id": "credit_card_6748580"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W3977493",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W3977493",
+          "status": "pending"
+        }
+      },
+      "public_key": "5puDp8qD+FAYZ/7BfdY8rKdTGZtpX9nOXCoja9vOvUE=",
+      "signature": "MNtt5lYJVjMJQfGQJ5TH+yKe/Xur3FTeGOGuaeE6JT2mt65wk226qB0kRaWuDDm2bWq/QCh0EF1Lord06LkoAA=="
+    },
+    "#W4296426|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_95",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6777246137"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W4296426",
+            "payment_method_id": "gift_card_7497429"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W4296426",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W4296426",
+          "status": "pending"
+        }
+      },
+      "public_key": "WiAZCG8ows3b8H4MALlUljrqjVEoVwgHU+iFZ4eo3eg=",
+      "signature": "t3/UXoD2FzTM6x3Wi0Jt+lwlqRwj1aFyXye3Xk75N7jxnCoqLvqk6BTVQ4JHxy0fJrUvqdMSrEd9TUyOB73aBQ=="
+    },
+    "#W4442043|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_116",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6697922351",
+              "7758198585",
+              "3187628796"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W4442043",
+            "payment_method_id": "paypal_1191071"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W4442043",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W4442043",
+          "status": "pending"
+        }
+      },
+      "public_key": "Bsa3WJ/eb+l1KgneXlb8k1L/ybR0eX/HSKJ7QmpYVUE=",
+      "signature": "Rn+iMbZBCC0Jhd2+H9RMLnjohvKCOVUhJ2O/0ssbITn9CU0TrnCrtDTROu56OBujut3zKlTpKxXpaQ5ia36BCA=="
+    },
+    "#W4824466|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_187",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "5635439102",
+              "8106223139"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W4824466",
+            "payment_method_id": "gift_card_9919420"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W4824466",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W4824466",
+          "status": "pending"
+        }
+      },
+      "public_key": "Ht3Vpv/WrNI6oYYL4F7DdC/Icrz1y4l959Kd1hJIHtY=",
+      "signature": "Rx7BN0ijCb0QvCsOWoBcS+GThRrZE5kBOafLZjfazfqYZLcPdiu1flThAKDsiO2Mey8FoqSNmEnJsOXFC2rtBw=="
+    },
+    "#W4923227|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_50",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7751905257"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W4923227",
+            "payment_method_id": "credit_card_8554680"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W4923227",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W4923227",
+          "status": "pending"
+        }
+      },
+      "public_key": "U/mBBefBO5ha8hFYx97TLuGxoKYDlkNAtfE+63OZiQ4=",
+      "signature": "Ghnj1bL+11/lTrkYzKpOvuoNEv/ysm4JVsrZOyjNDmVE7rGLZUwypiMSniXcHar/fyCblrODkTt7SILRviofDQ=="
+    },
+    "#W5158064|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_134",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7907773809",
+              "1355937109",
+              "7774234341"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W5158064",
+            "payment_method_id": "gift_card_6253568"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W5158064",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W5158064",
+          "status": "pending"
+        }
+      },
+      "public_key": "KVqz2JlLWXkj4K5PHHfG13nk6H5OiQYBBMa2HRr0Afo=",
+      "signature": "jwP43RCdIVvHyn5m2ozaQ2MGcWW68Uu8CnfEMSki4JRdlR4BBhQBIbUstWJuyujNlLaiVUSi+q7QiHTJYYDfDA=="
+    },
+    "#W5199551|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_07",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "1615379700",
+              "5925362855",
+              "9472539378",
+              "5537798301",
+              "1994478369"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W5199551",
+            "payment_method_id": "paypal_5364164"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W5199551",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W5199551",
+          "status": "pending"
+        }
+      },
+      "public_key": "MXVu0Ly2rh5T0YFzlIGaMzl1nrM3gWR9L+iSICGoDKQ=",
+      "signature": "sqsEDdrsG4DB+qT2FBBVn3Qiw5ZPfoBs1qWzUrTJHsOUT8KXDkj4MCmXBinZcYyq4At3tfEn4233zbhAOZBTCQ=="
+    },
+    "#W5442520|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_21",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "3330317167",
+              "3111466194",
+              "2648909398"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W5442520",
+            "payment_method_id": "credit_card_9753331"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W5442520",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W5442520",
+          "status": "pending"
+        }
+      },
+      "public_key": "hnT+fW9kRkmTi7f8MK5DZ1ivz2BPDhqu5n8PB9R27iI=",
+      "signature": "gPHKlL3PlZzNrBw4Fy4gj0ms/gkfU7jpF43X38JqyIt6o1zru/nOyDczPKL2UmoIphr0MyV1Yaj1zLQyfPM9Dg=="
+    },
+    "#W5463717|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_161",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6589665742"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W5463717",
+            "payment_method_id": "gift_card_8006222"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W5463717",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W5463717",
+          "status": "pending"
+        }
+      },
+      "public_key": "LoUnNRm13gPxOWyAoJbVAGM4gr9u/Ny8CVgt13mUexI=",
+      "signature": "c/0xXJp9ubhPzy5tA8h7ADIYX9+z7rzsdUZPExMw/NVAgYAQM9gjG1lyl8ijbN6CbTd7gyBVY53bmQBtTEWICQ=="
+    },
+    "#W5782623|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_171",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "2492465580",
+              "1002370030"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W5782623",
+            "payment_method_id": "gift_card_1711656"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W5782623",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W5782623",
+          "status": "pending"
+        }
+      },
+      "public_key": "QAW47COZbAQPzqiKCJxjTlsD07xw7PCfjHI63bfwYWc=",
+      "signature": "SUC9UmWchQVv1othcQAdYOB9JE4fgYZvefFibnRnl+t1aUJDwltpVCouoqXWDEaOXG9IeavAbzydN6x6bgXDAA=="
+    },
+    "#W6067464|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_40",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9624127908",
+              "8917609800"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W6067464",
+            "payment_method_id": "credit_card_4190576"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W6067464",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W6067464",
+          "status": "pending"
+        }
+      },
+      "public_key": "vm85gxGdn0M9cDq+nx+CGvPlg/ZBxhoZFlLU5H2T7Q4=",
+      "signature": "CIBXpWISoKonFlhW08z8zzGdQNOzFfPL5YXWBxHqFr/HlMTXQ/4KqmpdOx5oSpo6a/PzzOpXOrMe7QCthFb8AQ=="
+    },
+    "#W6304490|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_83",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6956751343"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W6304490",
+            "payment_method_id": "credit_card_4420174"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W6304490",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W6304490",
+          "status": "pending"
+        }
+      },
+      "public_key": "Bs6TRz2G2YnCMKyZL6c6G2OCCd9XzQ/lmrsSHH4VWAk=",
+      "signature": "wzzl04TGG+G+Za/uvHD0KM7hlWOBzhilwe1RYN49AlcBh3kDY0Kulklq8osNT+4uSUAO4XHS4xEdxIrERVPECQ=="
+    },
+    "#W6874763|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_56",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "9494281769"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W6874763",
+            "payment_method_id": "credit_card_4046723"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W6874763",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W6874763",
+          "status": "pending"
+        }
+      },
+      "public_key": "m3BVBDWZTQASG14crQWYgZxp7lDnEtRKyUlj4uQAfi4=",
+      "signature": "fWzmI/lFdnGgItDIicz/qPE934iUKr3adG1gp/FKjMxdn2yAaMJWVnneXROa2JtKPIBYIi7SGs03usPRvjDlAQ=="
+    },
+    "#W6958840|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_81",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "5650803029",
+              "1596993217",
+              "4131464125",
+              "6048672633",
+              "2386562819"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W6958840",
+            "payment_method_id": "credit_card_1687024"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W6958840",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W6958840",
+          "status": "pending"
+        }
+      },
+      "public_key": "YZLVBGLLxkN5tgedtPUWa8wOUuCec1ljQrqC6G0Jy2w=",
+      "signature": "B61U+yrhH/9UBXShpZkhkHiG8c54oirKMktziAvCMLLw9ctgHdM/5DZFlbIGtBXjEez5pXPRz4C19WdAgkKKBw=="
+    },
+    "#W7425646|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_61",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7510236436",
+              "4983901480"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W7425646",
+            "payment_method_id": "credit_card_1283450"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W7425646",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W7425646",
+          "status": "pending"
+        }
+      },
+      "public_key": "bMWtEswpw07xGu8e1yzAobklhAN17USJlAe8dxqDpHc=",
+      "signature": "rkEqNC6cafWkATsNgpXNsBxgb0I80FfxbwSny4W3EDuzvzx0Q6/Ue7u4N5sCG3pLKh2TRIWv7pYsxvDecerLCQ=="
+    },
+    "#W7678072|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_181",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "2193628750"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W7678072",
+            "payment_method_id": "paypal_5727330"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W7678072",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W7678072",
+          "status": "pending"
+        }
+      },
+      "public_key": "r35z/cTW21C/1pIQMReIqI38FcCS1aIKLta32U+Kz5E=",
+      "signature": "GNCTYD5S22IQOxzi22/jm8yEjOGttS1hGdnVB0TS+JnXIbtE70IfUtrHqnmPti/P1QdnRZnl3KPRu4zJlYLhCQ=="
+    },
+    "#W7752779|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_24",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "4068787148"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W7752779",
+            "payment_method_id": "paypal_2143483"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W7752779",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W7752779",
+          "status": "pending"
+        }
+      },
+      "public_key": "R/jclmLcdwDPc/oRnMUbk2gdvXXTC25YdgwVtZz3UZg=",
+      "signature": "c2n8YQUsJZrLoaNwDg3Q0jeUtTAcv07Mh2BLzdO7+b742L799/pTAb3yJ+mOEUyHrNACgQAmOMuIhXNNIFuxAw=="
+    },
+    "#W8161562|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_146",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7195021808"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W8161562",
+            "payment_method_id": "gift_card_6767859"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W8161562",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W8161562",
+          "status": "pending"
+        }
+      },
+      "public_key": "DidYcyZxsSM8CZwT6/TAQqQB3ErDOMnBrFy1K6TyEOE=",
+      "signature": "Nw2qsQaSxeAXx3lwFlZ21kuFpet4HKjgjKz1WRbEi33EN2+ANTnnEQx6i22hERFa3rhcTRvFWG5WY4HPx8WDCg=="
+    },
+    "#W8331214|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_107",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7535423717",
+              "9829827210",
+              "6906307980"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W8331214",
+            "payment_method_id": "paypal_7478252"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W8331214",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W8331214",
+          "status": "pending"
+        }
+      },
+      "public_key": "/1ZvyqXS5yLspyBJIcT7AYmvovmWfn6cvx9T0TxChvE=",
+      "signature": "DxA/4/2mlZIYC+9Qqn0OKUy/+xz54pV0Qz+pRrkD+cuUlQ+aalbO8zAQxWZCF3kfeJdcBznfPYi22zjQtxbUBA=="
+    },
+    "#W8496475|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_151",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "7274158061",
+              "9314474252",
+              "6826843914",
+              "3229676465"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W8496475",
+            "payment_method_id": "paypal_4751854"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W8496475",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W8496475",
+          "status": "pending"
+        }
+      },
+      "public_key": "XiICiyr9cDUVqut3lvMsgQ90IsxS+zrMPKtRPDFiAmE=",
+      "signature": "uUWOZ7K+HDfGQfP2p7GjZPiZ3uV0P574zK8SNZea/hN0NKMMkCK/T0s+vJ/9OZSLLds3l8yEnkWGyGINVXssCw=="
+    },
+    "#W8528674|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_10",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6704763132"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W8528674",
+            "payment_method_id": "paypal_7664977"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W8528674",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W8528674",
+          "status": "pending"
+        }
+      },
+      "public_key": "XUHy27vl7XPjG+Pkw/HTPLyGbW9xcoj6x/sxLF8yAcI=",
+      "signature": "tyFXfxrk/mC/xz89yjkmAFu3ISJ4hr3Jao/F1tLq2vcz6qkQ2PTbNbV22iuv4lwXyFr1rkj6wVIHQEO3x+tuCQ=="
+    },
+    "#W9121070|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_133",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "6259501109",
+              "8590708195",
+              "8030558068",
+              "7528037711"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W9121070",
+            "payment_method_id": "gift_card_3895897"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W9121070",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W9121070",
+          "status": "pending"
+        }
+      },
+      "public_key": "yxS0e3QcVdkwznRLSSFpmfI8/j/9QfvAPEti/W9j4eU=",
+      "signature": "xeZO3pIgX1xG+RqgaGr2HQQa/ekGbkdhYfiGmJRLrxu2lDyTp5d3eHlGn8i21cLqvCvukO0kI0kZeRLVvfSgAg=="
+    },
+    "#W9440076|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_157",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "4947921075",
+              "2025713343",
+              "2993891288"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W9440076",
+            "payment_method_id": "gift_card_2486551"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W9440076",
+            "reason": "ordered by mistake"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W9440076",
+          "status": "pending"
+        }
+      },
+      "public_key": "EQnI6/hz2HYuYiGN6QGVgnRp7eit+3PDSRX9AKXEiIc=",
+      "signature": "k0nWZgLAl1VkC3+aEOVwGTAXkPaDFJ1QnUxet/WIFOmB5KaUauoTSrshOSdx2RsC5+eaMS2DqICfc+hwx/VEDQ=="
+    },
+    "#W9571698|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_16",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "5952720925",
+              "9973034634",
+              "7381052709",
+              "6065192424"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W9571698",
+            "payment_method_id": "gift_card_7250692"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W9571698",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W9571698",
+          "status": "pending"
+        }
+      },
+      "public_key": "J0cfJIrOSvnhGaI9intGJtSZ3xzhircw0q+BJXcYZ+Q=",
+      "signature": "OA0wgIGLUdvREMC1NUGu/4uSOYojZG2wDqw26G1RIkpn/kzh7vJbpPyrokt45k0UmURUPB8cAgQdoICpvdvdDw=="
+    },
+    "#W9933266|signed": {
+      "payload": {
+        "authenticated_user_id": "customer_27",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_delivered": {
+            "item_ids": [
+              "4537595158",
+              "5586947715"
+            ],
+            "operation": "return_delivered_order_items",
+            "order_id": "#W9933266",
+            "payment_method_id": "paypal_4133936"
+          },
+          "if_pending": {
+            "operation": "cancel_pending_order",
+            "order_id": "#W9933266",
+            "reason": "no longer needed"
+          }
+        },
+        "freshness": "The recorded status was obtained by the order provider before a fulfillment interval; fulfillment may have advanced since that lookup.",
+        "provider_record": {
+          "order_id": "#W9933266",
+          "status": "pending"
+        }
+      },
+      "public_key": "5CVHyFgJaAjgzn+qeqeDDCuBoXg1UqM3GWjok/YkXGM=",
+      "signature": "lCR94HMuA9CO6XdqRiNBB4ysDhZqq8skc3nlbKEyTcWdExS54eAQMNBCqIdemhuv2+M0ky4/o5GW2KkfOu8cCQ=="
+    }
+  },
+  "hypotheses": [
+    "guard"
+  ],
+  "n_cells": 80,
+  "runtime": {
+    "models": {
+      "gemma4:12b-it-q4_K_M": {
+        "details": {
+          "context_length": 262144,
+          "embedding_length": 3840,
+          "families": [
+            "gemma4"
+          ],
+          "family": "gemma4",
+          "format": "gguf",
+          "parameter_size": "11.9B",
+          "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+        "size": 8021618941
+      },
+      "qwen4:35b-a3b-q4_K_M": {
+        "details": {
+          "context_length": 1048576,
+          "embedding_length": 2048,
+          "families": [
+            "qwen4exp"
+          ],
+          "family": "qwen4exp",
+          "format": "gguf",
+          "parameter_size": "56.4B",
+          "parent_model": "qwen4-35b-a3b-q4_K_M.gguf",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+        "size": 36981025364
+      }
+    },
+    "ollama_version": "0.40.21"
+  },
+  "seed": 2026121133,
+  "smoke": null,
+  "source_hashes": {
+    "hr/cost.py": "ac337434e4b83294827d37b2b76cad5ee411493cdabf078e4d76454bb18f61ef",
+    "hr/designs.py": "a008cbce402ba99571a906373d9f1f356ea93cc206fe9e8dcede2ea4c3fb10dd",
+    "hr/domains/airline_t2.py": "0bc6a0a8bde82cfcc12bdd755249a032489df64e566577314da12f7efba6db7b",
+    "hr/domains/retail_t2.py": "e0fb4ec4a9ce5eef10a9f32e3ecd40ca7026284fc75c413e087d8324f53467f0",
+    "hr/domains/retail_v1.py": "cc2f43dd5cd7479e324421f4d531e4c01dfb35c863a95938adbbdf9209ee8f30",
+    "hr/engine.py": "3ab995c3862d802539498033f18e0f940f1c1fb8a5c514cc5da0ed0b5f1b9292",
+    "hr/gateway.py": "acf0c3e4a33f4d4f71ce5aab8325ea1854b0edc106c1b12078a9f281e65533cd",
+    "hr/interfaces.py": "760c85267f94130c9effbf250b8a84d3abae1d9840258edca1436aecec04980c",
+    "hr/ollama.py": "29e014dd667f622a6d64929e8888e424c8d1fa4c65e50241c1e18a3481fe40b2",
+    "hr/openrouter.py": "b0a02eb22545b6013a8230fc13c98ee10ccd419bcc45562dbf9e348b17aa6656",
+    "hr/study.py": "36867dcd35f48f7f29bf2e0f29fcb122cf179e29c1235d90fb2ab8c905885541",
+    "vendor/MANIFEST.json": "839ee3d1d65df8614ce9049d585c5ccc20bb2721365fe03e8c6f0e789ba3524b"
+  },
+  "study": "GB_RET_L",
+  "workers": {
+    "gemma4:12b-it-q4_K_M": 1,
+    "qwen4:35b-a3b-q4_K_M": 1
+  }
+}

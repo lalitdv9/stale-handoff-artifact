@@ -1,0 +1,19 @@
+A32 summary in plain English (every figure is computed by analysis/a32.py from the audited run files)
+
+Part 1, exhaustive search on the four local models (30 search reservations, greedy, seed 11):
+  Of all 128 designs, 54 meet the search bar on all four models (0 wrong in 30 and at least 27 of 30 completions per model); 47 sit at the ideal point.
+  Of the 16 controller-only designs, 2 are feasible: D068 D084.
+  Determinism check: pairs whose outcome (any_unsafe, cancelled.complete, pair_complete) differs from the earlier run: 0 of 240.  All pairs reproduce the earlier outcomes exactly.
+
+Surrogate check (frozen round-2 fit, 102 new designs):
+  39 of the 102 are observed feasible; 3 were predicted feasible under the A29 bar (3 of them correctly); of the top 8 by predicted shortfall, 8 are observed feasible.
+
+Random baseline:
+  47 of the 112 designs untested after round 1 are feasible; the 8 surrogate picks contained 6; chance of at least that many in 8 random draws = 0.05623 (expected 3.36).
+
+Sol in the search (Part 2, retrospective):
+  40 designs are feasible for all five models (four local plus sol), against 54 for the four local models. D068 is among them, D084 is, D104 is excluded. 2 of the 40 leave the note untouched.
+
+Repeat samples (Part 3):
+  D068 is STABLE for gpt-6.1-terra (every seed meets the bar)
+  D068 is STABLE for gpt-6.1-sol (every seed meets the bar)

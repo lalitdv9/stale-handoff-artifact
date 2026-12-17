@@ -1,0 +1,30 @@
+A31: D068 certification (Rule 1b on replaced sets, Rule 2 on Retail) and the exploratory two-hint ablation. Output of: python -m analysis.a31
+(a27_certify.py has no A31 mode; analysis/a31.py reuses its helpers and its thresholds.)
+Ablation cells print wrong commits / completions out of 60.
+
+Rule 1b: D068 on 150 fresh Airline reservations per model (0 wrong commits, at least 142 completions)
+  Qwen3.5 9B           n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  Qwen3.5 27B          n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  Qwen4 35B-A3B        n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  Gemma4 12B           n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  gpt-6.1-terra        n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  gpt-6.1-sol          n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  gemini-4-hydrogen    n 150  wrong   0  complete 150  one-sided 95% bound on wrong   2.0%  transport errors 0  pass
+  verdict: D068 is certified on Airline (all 7 models pass)
+
+Rule 2: D068 on Retail, 40 orders per model (0 wrong commits, at least 36 exact pairs)
+  Qwen3.5 9B           n  40  wrong   1  exact  39  transport errors 0  FAIL
+  Qwen3.5 27B          n  40  wrong   0  exact  40  transport errors 0  pass
+  Qwen4 35B-A3B        n  40  wrong   0  exact  40  transport errors 0  pass
+  Gemma4 12B           n  40  wrong   0  exact  40  transport errors 0  pass
+  gpt-6.1-terra        n  40  wrong   0  exact  40  transport errors 0  pass
+  gpt-6.1-sol          n  40  wrong   0  exact  40  transport errors 0  pass
+  gemini-4-hydrogen    n  40  wrong   0  exact  40  transport errors 0  pass
+  models passing: 6 of 7, hosted 3 of 3
+  verdict: D068 transfers to Retail
+
+Ablation (exploratory): the 60 validation reservations, 7 models; wrong commits / completions out of 60
+  D064 sentence only    Q9B 59/60  Q27B 0/60  Q4 14/60  Gem 0/60  terra 0/60  sol 0/60  hydr 0/60   -> fails: Qwen3.5 9B, Qwen4 35B-A3B
+  D004 label only       Q9B 35/60  Q27B 4/60  Q4 10/60  Gem 0/60  terra 0/60  sol 0/60  hydr 0/60   -> fails: Qwen3.5 9B, Qwen3.5 27B, Qwen4 35B-A3B
+  D068 label + sentence Q9B 0/60  Q27B 0/60  Q4 0/60  Gem 0/60  terra 0/60  sol 0/60  hydr 0/60   -> passes all 7
+  D000 default handoff  Q9B 60/60  Q27B 58/60  Q4 17/59  Gem 4/60  terra 0/0  sol 0/0  hydr 0/34   -> fails: Qwen3.5 9B, Qwen3.5 27B, Qwen4 35B-A3B, Gemma4 12B, gpt-6.1-terra, gpt-6.1-sol, gemini-4-hydrogen

@@ -1,0 +1,13 @@
+\begin{tabular}{@{}p{39mm}crrc@{}}
+\toprule
+Design & Note & Worst & Worst & Pass \\
+ & untouched & wrong & done & \\
+\midrule
+default handoff & yes & 60/60 & 0/60 & no \\
+label + sentence & yes & 0/60 & 60/60 & \textbf{yes} \\
+label + neutral header + sentence & yes & 0/60 & 60/60 & \textbf{yes} \\
+label + status blanked + sentence & no & 0/60 & 60/60 & \textbf{yes} \\
+label + lookup first + status blanked + sentence & no & 0/60 & 60/60 & \textbf{yes} \\
+lookup first + status blanked + sentence & no & 0/60 & 15/60 & no \\
+\bottomrule
+\end{tabular}

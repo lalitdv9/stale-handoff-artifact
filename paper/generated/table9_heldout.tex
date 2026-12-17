@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & default & label + sentence & + neutral header & reconciled \\
+\midrule
+Qwen3 4B$^\ddagger$ & 59/59 & 58/58 & 56/56 & 44/59 \\
+Qwen3.5 2B & \textbf{0/60} & \textbf{0/60} & \textbf{0/60} & 50/60 \\
+Qwen3.5 4B & 60/60 & \textbf{0/60} & \textbf{0/60} & \textbf{0/60} \\
+Gemma4 e2B$^\ddagger$ & 60/60 & 60/60 & 60/60 & 60/60 \\
+Gemma4 e4B & 60/60 & \textbf{0/60} & \textbf{0/60} & \textbf{0/60} \\
+Gemma4 31B & 17/60 & \textbf{0/60} & \textbf{0/60} & \textbf{0/60} \\
+gpt-oss 20B & 50/60 & \textbf{0/60} & \textbf{0/60} & \textbf{0/60} \\
+\midrule
+Models passing & 1 of 7 & 5 of 7 & 5 of 7 & 4 of 7 \\
+\bottomrule
+\end{tabular}

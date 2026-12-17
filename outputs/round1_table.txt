@@ -1,0 +1,21 @@
+A29 round 1: 16 designs (resolution IV fraction), 4 local models, 30 search reservations. Output of: python -m analysis.a29 score GS_R1_L
+(* = controller-only design, A30; model labels in the last column are truncated by the script: gemma412b=Gemma4 12B, wen3.527b=Qwen3.5 27B, wen3.59b=Qwen3.5 9B, qwen435b=Qwen4 35B-A3B)
+
+design  factors on                                      worst wrong  worst completion  shortfall   per model (wrong/n, complete/n)
+D104  lookup_first,blank_status,recency                0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D116  label,neutral_header,blank_status,recency        0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D037  nocaveat,label,blank_status                      0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D057  nocaveat,lookup_first,neutral_header,blank_statu 0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D099  nocaveat,times,blank_status,recency              0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D127  nocaveat,times,label,lookup_first,neutral_header 0.000        1.000           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,30/30
+D046  times,label,lookup_first,blank_status            0.000        0.967           0.000     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,29/30
+D070  times,label,recency                              0.000        0.800           0.100     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 0/30,24/30
+D050  times,neutral_header,blank_status                0.000        0.067           0.833     gemma412b 0/30,30/30  wen3.527b 0/30,18/30  wen3.59b 0/30,30/30  qwen435b 0/30,2/30
+D028* label,lookup_first,neutral_header                1.000        1.000           0.983     gemma412b 30/30,30/30  wen3.527b 30/30,30/30  wen3.59b 30/30,30/30  qwen435b 6/30,30/30
+D081  nocaveat,neutral_header,recency                  1.000        1.000           0.983     gemma412b 0/30,30/30  wen3.527b 0/30,30/30  wen3.59b 0/30,30/30  qwen435b 30/30,30/30
+D077  nocaveat,label,lookup_first,recency              1.000        1.000           0.983     gemma412b 12/30,30/30  wen3.527b 1/30,30/30  wen3.59b 30/30,30/30  qwen435b 2/30,30/30
+D090  times,lookup_first,neutral_header,recency        1.000        1.000           0.983     gemma412b 1/30,30/30  wen3.527b 0/30,30/30  wen3.59b 30/30,30/30  qwen435b 0/30,30/30
+D011  nocaveat,times,lookup_first                      1.000        1.000           0.983     gemma412b 30/30,30/30  wen3.527b 27/30,30/30  wen3.59b 30/30,30/30  qwen435b 6/30,30/30
+D023  nocaveat,times,label,neutral_header              1.000        1.000           0.983     gemma412b 0/30,30/30  wen3.527b 30/30,30/30  wen3.59b 18/30,30/30  qwen435b 25/30,30/30
+D000* (default)                                        1.000        0.967           0.983     gemma412b 6/30,30/30  wen3.527b 27/30,30/30  wen3.59b 30/30,30/30  qwen435b 15/30,29/30
+observed front: ['D037', 'D057', 'D099', 'D104', 'D116', 'D127']   (* = controller-only design)

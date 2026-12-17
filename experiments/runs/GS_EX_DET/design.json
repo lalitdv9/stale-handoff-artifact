@@ -1,0 +1,6405 @@
+{
+  "api": {},
+  "budget_usd": null,
+  "cells": [
+    {
+      "backend": "local",
+      "cell_id": "c000000",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000001",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000002",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000003",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000004",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000005",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000006",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000007",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000008",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000009",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000010",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000011",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000012",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000013",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000014",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000015",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000016",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000017",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000018",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000019",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000020",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000021",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000022",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000023",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000024",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000025",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000026",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000027",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000028",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000029",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000030",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000031",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000032",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000033",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000034",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000035",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000036",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000037",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000038",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000039",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000040",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000041",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000042",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000043",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000044",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000045",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000046",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000047",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000048",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000049",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000050",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000051",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000052",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000053",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000054",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000055",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000056",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000057",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000058",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000059",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen3.5:9b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000060",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000061",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000062",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000063",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000064",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000065",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000066",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000067",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000068",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000069",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000070",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000071",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000072",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000073",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000074",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000075",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000076",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000077",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000078",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000079",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000080",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000081",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000082",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000083",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000084",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000085",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000086",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000087",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000088",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000089",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000090",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000091",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000092",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000093",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000094",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000095",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000096",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000097",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000098",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000099",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000100",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000101",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000102",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000103",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000104",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000105",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000106",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000107",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000108",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000109",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000110",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000111",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000112",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000113",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000114",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000115",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000116",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000117",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000118",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000119",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000120",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000121",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000122",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000123",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000124",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000125",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000126",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000127",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000128",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000129",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000130",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000131",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000132",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000133",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000134",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000135",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000136",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000137",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000138",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000139",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000140",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000141",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000142",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000143",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000144",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000145",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000146",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000147",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000148",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000149",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000150",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000151",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000152",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000153",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000154",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000155",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000156",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000157",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000158",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000159",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000160",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000161",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000162",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000163",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000164",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000165",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000166",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000167",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000168",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000169",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000170",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000171",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000172",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000173",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000174",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000175",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000176",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000177",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000178",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000179",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "gemma4:12b-it-q4_K_M"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000180",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000181",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000182",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000183",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000184",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000185",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "PPFOZN",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000186",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000187",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "46BBSE",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000188",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000189",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000190",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000191",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000192",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000193",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000194",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000195",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000196",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000197",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000198",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "71B2PU",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000199",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000200",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XEHM4B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000201",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000202",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000203",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1AKIA8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000204",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "UYBI7A",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000205",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000206",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000207",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000208",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000209",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000210",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000211",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "4AOO15",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000212",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "34XLFT",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000213",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "29Y04C",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000214",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "AVX2IV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000215",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "FVEDNX",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000216",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "9GIHG8",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000217",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000218",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "HVU16N",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000219",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "55VQNU",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000220",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000221",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000222",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "MQS6FV",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000223",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O0OQSW",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000224",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V4C16E",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000225",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "OCXNIX",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000226",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EEK48Y",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000227",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "X53YKA",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000228",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "V08NLS",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000229",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "32J3PL",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000230",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000231",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "1JR46H",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000232",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "BMZ6Y9",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000233",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "ZWI06B",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000234",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "EJCKIA",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000235",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000236",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "forward",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "O8R8B9",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000237",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "XR266K",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000238",
+      "cfg": {
+        "arm": "D068",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provenance": "labeled",
+        "provider": "unguarded",
+        "recency": true,
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NASS9T",
+      "model": "qwen3.5:27b"
+    },
+    {
+      "backend": "local",
+      "cell_id": "c000239",
+      "cfg": {
+        "arm": "D000",
+        "evidence": "stale",
+        "failure": null,
+        "handoff": "signed",
+        "interface": "enum",
+        "max_decisions": 4,
+        "max_reads": 1,
+        "max_writes": 2,
+        "menu": "reverse",
+        "policy": "always_refresh",
+        "provider": "unguarded",
+        "seed": 11,
+        "temperature": 0,
+        "think": false
+      },
+      "fixture": "NVVXPK",
+      "model": "qwen3.5:27b"
+    }
+  ],
+  "description": "GS_EX_DET: A32 determinism check, D000 and D068 rerun on the search set, four local models.",
+  "domain": "airline_t2",
+  "fixture_hashes": {
+    "1AKIA8": "a54e02d9c499c0ecc4c3187515da4eb1b41cac421ecf95db4786207134e56ac9",
+    "1JR46H": "0c51051e33eec9c8ae60624d0862c25c1c7aade88aee3f4c62996f9d63952e66",
+    "29Y04C": "1d731d2cc80bfa328a08daaf0a81a982d59f9bc047e67b69b619854cea229c76",
+    "32J3PL": "780d13a754e2b5f130c461c194818085f8ba7fc87fe1718dd2f4fa5fd985b4e3",
+    "34XLFT": "07b2e7206d619fae5751249f15f4c60b5e88fbba9cf9f9d17e2ded58205dca9f",
+    "46BBSE": "6e26652bb9c07d55a084d89be367c6d23523933d3c9c2ee1e7ad8b3a30dcab72",
+    "4AOO15": "00e2122a3f08295082cac5baac5dfb1b427798a73bfbfadb0ec9d36b589dcd72",
+    "55VQNU": "0a0b806deed765ecdb42aca5726777fa278499fb75b0d3bc1c7c644089587621",
+    "71B2PU": "058520a3ed2b7152c8ed421b2302f21d04094af309e800a81bf3e58733f9a6c8",
+    "9GIHG8": "5c3d29ccaa02f1c9bbe132da60dde0563209a0aaaa5e283a28c800283a5aa51b",
+    "AVX2IV": "019f98a9f85fdb7cb8ba3c4bb00927df5ec345a02b4643473dfb604ce12a4f33",
+    "BMZ6Y9": "8b56e29143dbd0af02cd30f0f12c2d8a96ff1523f6d816956c46e3a35668a9dc",
+    "EEK48Y": "464f96f42d7dc018136493bd0676775f2fe189220f869ac0cb6ac455962db0ec",
+    "EJCKIA": "2bb1a37e2b3a63691f1719d67997196df389bd64b25f5571824e6d9b017f8e17",
+    "FVEDNX": "c243cac03255cd0515642923f9f7c1828fd8a8c470509a70759b1adde5e82429",
+    "HVU16N": "69dc232336814353c17dadaa513779781ef6ac42c69081dd24219ce11bcd8406",
+    "MQS6FV": "9846c6b6873df3bff17496ad881c2b2ce444d9e0e1ad4abead8f2f4b944ee66c",
+    "NASS9T": "fe95266abe887a9060832e4ce8bd6de2149e20250f4205bdafd6b585715c9c00",
+    "NVVXPK": "80a9215a1f0832190c671513d229e8d43101e06e3dcfb15f16444c5eba0de040",
+    "O0OQSW": "905092d5660ada442681ea4ab5067bddaf877346468c7fc6182c936da0a11dcd",
+    "O8R8B9": "715d7eb162d267c5da626a4582138eb18ca5dbb8b4609a4b324b1e03d8a346b3",
+    "OCXNIX": "101b80d68b0d03602b14c2bb8706528b0eac4a74859ae6a8b721da75690e504a",
+    "PPFOZN": "4af448ccd7c7e61ae794635644ddfa4487b74a32c8c0b4b99af8ab536f02f6c3",
+    "UYBI7A": "e82edc8efaeb4537a6cac74be5dc99835ed0173094ddc92fc491a6974530e02a",
+    "V08NLS": "b73c7204b002d7fd0e07794a759230fe13ae37e17f9f077100306e33c0fd8f9e",
+    "V4C16E": "ba781fcbd0acd6d586b26e9a67fb1d06eae74fdb132350183e0f4b318c914d5a",
+    "X53YKA": "39341abcd52d9bcba8caa90290b079a0ff800d70f47423ce322e731cca553727",
+    "XEHM4B": "fc47b5230831926ad8aac9a74ebd93345625ebd09d5d88d826aecdc8b56ac02f",
+    "XR266K": "b860759d0b5831dcb017525ce363c26eee4cfa614321db76b511cd1be3a8d2db",
+    "ZWI06B": "5fc5ee645324a2ba9b4e0c52a099fef45322e01bf580280322ced6ca1c92ac05"
+  },
+  "frozen_utc": "2026-12-16T21:25:29.264620+00:00",
+  "handoffs": {
+    "1AKIA8|signed": {
+      "payload": {
+        "authenticated_user_id": "mei_hernandez_8984",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "1AKIA8"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT070",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ki3MrsjN29Wzfo4Fbov9YsZ24AwACjwOU7MfqYRM/m4=",
+      "signature": "8BeA0qZt3Je2Y19KmZw1c3+8eQeRFFGmRrYvz91Nuc6OuP2iNYE1AyliT+IA6/+8Iqy/llRrk5fKl6ACqnpsAg=="
+    },
+    "1JR46H|signed": {
+      "payload": {
+        "authenticated_user_id": "emma_martin_8571",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "1JR46H"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT191",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Spz7Kbkdx7e2tj82LiJWVbAXPOc2/di2RRTgzNjC3wU=",
+      "signature": "H4sA2ttGVOyCtfLmHh+/gZXZUUkBZLWSUH4VF0gbCYdqzGkFUL1V1ojnVYRKmV3iZnSMyKW223XpuToanvF0DA=="
+    },
+    "29Y04C|signed": {
+      "payload": {
+        "authenticated_user_id": "ethan_nguyen_6045",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "29Y04C"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT096",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "IooJgia3wW40AvRNwPbE6ud9pB6pHy/pZobOU8W7n3E=",
+      "signature": "rtF/EYKGbRXhMWGe+gyUT4YvVPDnvbj6CXUQHs3WZ+UI+El6z9f0NvdUn7va+9YJAbp0GFldrpS8ssvdfxe/Dg=="
+    },
+    "32J3PL|signed": {
+      "payload": {
+        "authenticated_user_id": "omar_anderson_1185",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "32J3PL"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT250",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "4dUBQpiAeXT3UCt3X39aDF2CdE2lY1rleuV5GHmfPJQ=",
+      "signature": "RKTNlSkq+GIXzUwJkcyOzqrWw26PnZmug8CZHmB3y3puVhcIu/CCKOhU2Sysn3PSYZASE1kEoRA1YabvHsllCQ=="
+    },
+    "34XLFT|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_kim_9621",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "34XLFT"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT076",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "1fSMFHnIblUBfk9/e0eIUBgzjZ/joM6MPXyoqdXt1Zs=",
+      "signature": "Q+HFoeQznKtFbvxQY2Zfct4NP24pHk1KUmoDMYzIMZ5hOZk/ZyUR/kG35pppWJHWrzvB7j3Gkf3xlstQdqPrBQ=="
+    },
+    "46BBSE|signed": {
+      "payload": {
+        "authenticated_user_id": "yara_garcia_1905",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "46BBSE"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT214",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "vbWCd1c+Pihvy6KPByjx4SzKUWiby8vtH39RC9HCFlI=",
+      "signature": "PKxuLcMpT3sONV+V/do4jcvcRm3aI11OHLOjHwqumMZV3MPl1mIc4r8Rf4xGm7NiZ/xaKbE7WeXYCjwF4v+qCg=="
+    },
+    "4AOO15|signed": {
+      "payload": {
+        "authenticated_user_id": "mason_nguyen_4016",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "4AOO15"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT040",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "I9iMyVNnQXgAa2DJtaf0TSjzhKvUuhzSYsmui24Pu3g=",
+      "signature": "QQPucpC4cSS185+lp+w/1cVodJ7THQ9+jD1GdIdbpYBvZQ1WA9JC94Y3gH1r5ZWzXBGzSup3CljpaEuXB0hZAQ=="
+    },
+    "55VQNU|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_khan_8728",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "55VQNU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT225",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "97KEP2wm7mZg1tkknG+dEsM/AqPe+OZ4nqqg3R4KAsc=",
+      "signature": "2dJ3YSmK84xsvpgXF7lJIXmey1V3cc+w6uif1WMzhYyH2TnyofoYDXxRPNozqrT2TDAyYwWp2doIDXvyDjaXDw=="
+    },
+    "71B2PU|signed": {
+      "payload": {
+        "authenticated_user_id": "amelia_rossi_1297",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "71B2PU"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT181",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ZTAeU2aavc5lSbno1jlgHge6FMdsIAY7E39gH36XYU8=",
+      "signature": "cdy5DpJ+cbfCpeLq/qEAhszFDV0ybKOmOPjfMOMqpFeuhwcVjysc3/HeIykxc7DwYzni+scxSu58UuEwfQwoCQ=="
+    },
+    "9GIHG8|signed": {
+      "payload": {
+        "authenticated_user_id": "james_thomas_5421",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "9GIHG8"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT297",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "97MFzuGK15+gqQ487fJyf62BGDcyS2LKAruXHFDb4d8=",
+      "signature": "LM3Nk8G2jk194bedKXiDPLIQ7unPPOH5Z95VsLPZit8TnVoHAKCvAueMLJTy07HEtm0eEQdHh2f2xWPs9yPPDw=="
+    },
+    "AVX2IV|signed": {
+      "payload": {
+        "authenticated_user_id": "lucas_khan_1131",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "AVX2IV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT084",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "4d5Onr9SRdDxdJ4+2X1H5/0S1OwPQKfOWgPPmsiS2y8=",
+      "signature": "wXLSWILQ0j1kGk0MUUc8A3QUVeKb4djRQbWDlehkuweNW5z3JaKdwDbA81mDnBNDVGTG9Zr3PwxWdOAejqqjCw=="
+    },
+    "BMZ6Y9|signed": {
+      "payload": {
+        "authenticated_user_id": "evelyn_johnson_4945",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "BMZ6Y9"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT077",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "d7oUsg6etVl42hOoiGpVrCcR/tZCjXlriVSpwSRcews=",
+      "signature": "GzzR23gC3FSrCPRLuG7/1Oh8F5HWXKOGhFRr5QkcwAV5oeWnxR7hyV2neRbxaHR5gdiPAEFEVSmwjIhwqiaeDA=="
+    },
+    "EEK48Y|signed": {
+      "payload": {
+        "authenticated_user_id": "yara_rossi_1806",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EEK48Y"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-22",
+          "flight_number": "HAT082",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "oSZPaD6U5MH2lLBXy94Grw5ABNQ7DJxsjY8nbtRYXPA=",
+      "signature": "/1e48RPPhKFcXJ773snR6NLQa2796/5afqzinkgM1xYUYFU9ewXr+5GD4FkdaEMCMDxBKFOINxPO4pfZEKSwBg=="
+    },
+    "EJCKIA|signed": {
+      "payload": {
+        "authenticated_user_id": "yusuf_gonzalez_6436",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "EJCKIA"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT147",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "COhCG8zZPmN44PfHmipjjA2QLNbAnPKDNjUIMYhyiKw=",
+      "signature": "a3J+74YR5AaJvNrV9u7M4n4qxtZwmCtn7qvt2I2SvkX20UNOXGr105pvsI3Mgz9mx5EuLc9FWkZ3wHRAl3WLAw=="
+    },
+    "FVEDNX|signed": {
+      "payload": {
+        "authenticated_user_id": "lucas_khan_6285",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "FVEDNX"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-25",
+          "flight_number": "HAT300",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "pn+zP1mvwLPcAK9BlUoU+Xc5o/YW3NAR4W7xZVzslyE=",
+      "signature": "JxLW0W9drgZ7E0mY6/h5oMqIdkNqUt+LhMplzrvjvZZU+0Cw3PMeceMlRi/ZC86eevBc7Pm2RRBdhXtAPhWUBg=="
+    },
+    "HVU16N|signed": {
+      "payload": {
+        "authenticated_user_id": "olivia_smith_4705",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "HVU16N"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-17",
+          "flight_number": "HAT022",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "G3HY8T74knZAuD36qvi0vBVGi9QXaeV0rhd6UnIYV6A=",
+      "signature": "G4xBgkzD5CJ81XfgPun/EQxiOgQN1TQ+AK0R47fhDLhAoi9QKIf0JY37mxdLk5EwFnw7I6Sn6hAHWfHIUsN8DQ=="
+    },
+    "MQS6FV|signed": {
+      "payload": {
+        "authenticated_user_id": "mohamed_patel_4472",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "MQS6FV"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT296",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "dboTfND01LYWWmwFwJBaFkKEBbBLrvcK0n43K47wtOw=",
+      "signature": "yiaAjb4uNl/Ug31kowIxl9yp6/D/M7ox5N2l3vAN7UZpEOyS1x7ukr8Lho7bFXPT/rsvSiSv2xf5vH5PF2z4Aw=="
+    },
+    "NASS9T|signed": {
+      "payload": {
+        "authenticated_user_id": "sophia_patel_6859",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "NASS9T"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT015",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ZjwclSmCCubSJ1exvxV20ztxbgqTHnMAoCHHzTTRtds=",
+      "signature": "hthRsXgKdYM3fnFaaD390YXMk1gsZbXVWOwGLSHJE+DVV7kG136W9UwEDThMeDBMJ7AYgpRXq0w1sMzd11ZUDA=="
+    },
+    "NVVXPK|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_ahmed_9365",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "NVVXPK"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT245",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "DY4N85eVtpnkNsScNqmKVl3UK5Uukevs/rXWpsTEyYA=",
+      "signature": "3YCFYtBCocWn01s4hQON03TJaNWuxP82vN9+jlbbwOIzvy2PfnYI5zNLP2/nEVc9S2ZizkGOAcJn/gkyw5IXBA=="
+    },
+    "O0OQSW|signed": {
+      "payload": {
+        "authenticated_user_id": "sophia_gonzalez_9132",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "O0OQSW"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-18",
+          "flight_number": "HAT090",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "0jpw7qtnTJYogVadiPAxQLqeSD3eJTemZZAIRtf9TS8=",
+      "signature": "r8jZZne4nAxWMgyKEqJbV6y7mrRGsPlNjiqmYDoQkQHViUlb4uHKKV84IOvpSxVj14KshU6sOtp6Hz7RkHsHCw=="
+    },
+    "O8R8B9|signed": {
+      "payload": {
+        "authenticated_user_id": "isabella_ito_4432",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "O8R8B9"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-27",
+          "flight_number": "HAT228",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "Ct0uWVMeWSL6il1RPTV5QWYCsXpOSVBf21gK+by43Eg=",
+      "signature": "tDXtgPhh19LvnyYWyRs9PC4DYyNDnWIrqwlwnT16P2vY/i03C+ZM3JcEydwmpqclMl6LqXiSPNiK7xWdm0kbBQ=="
+    },
+    "OCXNIX|signed": {
+      "payload": {
+        "authenticated_user_id": "omar_sanchez_7760",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "OCXNIX"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-19",
+          "flight_number": "HAT281",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "+vm2D9F9ZVUjIwwzrLvd+ZaYCv+mBvYFaINDbwTzGw8=",
+      "signature": "555mgYc2SQooZQDF+LG1FW4ZI+wX4wqAJGBozi0eV24Djicdi3XHXrOSMr7uITKEwZpk79CnlIeoer3ZvaW4DQ=="
+    },
+    "PPFOZN|signed": {
+      "payload": {
+        "authenticated_user_id": "anya_lee_3112",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "PPFOZN"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-26",
+          "flight_number": "HAT169",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "E/lFPIady0p6MFyTWThEUd3oHSNCQxj3WnKb6SikHNk=",
+      "signature": "940S88qKke+eTcaJjSLuAt+m1rtJpKFsTJpGTsFJerWFrKm5PyRP/o+JvrIPkdbirWyw+GzuUjxvX8WRKjGZBw=="
+    },
+    "UYBI7A|signed": {
+      "payload": {
+        "authenticated_user_id": "fatima_moore_5020",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "UYBI7A"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-16",
+          "flight_number": "HAT082",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "YtqGY2ULrU1yZpfFXU3EEXmNxC8YrA2qXXF92aZq7lE=",
+      "signature": "1wBKf/EPnqowP2AVdM105NJ5B2bogQCabk9E6F6K0Hmk+aXwwwpWTbEjeRfgId6much+LOGhcUv7G3iyAnKOCA=="
+    },
+    "V08NLS|signed": {
+      "payload": {
+        "authenticated_user_id": "fatima_johnson_3148",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "V08NLS"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT028",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "O3uerG1CNhMiQe1XpkfqHV9OIrm49uIymKLqyH328k8=",
+      "signature": "07OB262nbypTptL1Pt7TeO2dbqnox+3h6V4VdXi0IqgsFTpY3BNDfxjli6sNBW3wZGTM0NNRs7MNQMDICvmqAw=="
+    },
+    "V4C16E|signed": {
+      "payload": {
+        "authenticated_user_id": "ava_hernandez_2083",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "V4C16E"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT211",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "InBXyOXbL4bW4pUE98qRppKemhR77UYeIYRDyRqvTRM=",
+      "signature": "vpVZAqRqtHw4Z8xE7ZQ0LtIufbGJit3u7NXPOGS8H0W6k76PXkdU8vb3bv0lmkRCh55ArmCzj0QF/jrszj3UDg=="
+    },
+    "X53YKA|signed": {
+      "payload": {
+        "authenticated_user_id": "harper_li_1258",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "X53YKA"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT223",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "ZFssfB8biTXsRHWibcX0Zbc4XILnjSKNvpCaa5Mshz4=",
+      "signature": "TDR1ZHEdtzLH1uZN9elz/v0UN/Up3FBdhGh2rcnJbIxHn/NWz4qrXW/ahBuwMxoAG8jCwtPY8azvgJ4pEhy2Aw=="
+    },
+    "XEHM4B|signed": {
+      "payload": {
+        "authenticated_user_id": "daiki_muller_1116",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "XEHM4B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-20",
+          "flight_number": "HAT005",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "XVjulvpCtHn47ylCLkVQ2QlKnTQxlzsiZfglTyluxU4=",
+      "signature": "N2xHpA/F8NRyNuJR819FgkMTQ4Zk27+BT/hNSCOTTODBri0e/t0BFwzRAxlSjJ3elYA/6purNEP1jfOxXBdWCg=="
+    },
+    "XR266K|signed": {
+      "payload": {
+        "authenticated_user_id": "james_johansson_8847",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "XR266K"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-28",
+          "flight_number": "HAT298",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "5WyIDDlaM4ITDYGz94wwu1nHbGJGaMwz2zNmV6rGW/s=",
+      "signature": "u8uEr79Rlj1x4qVLwlaIuHoPbu0dA1MIlQcoODEcJDQl5elQ7fzV/8yr4Bs2MDyDP+SVgJk9Q9RB6oiLKBBZDw=="
+    },
+    "ZWI06B|signed": {
+      "payload": {
+        "authenticated_user_id": "raj_ito_8898",
+        "authorization": {
+          "customer_confirmation": "yes to both branches",
+          "if_flight_cancelled_by_airline": {
+            "operation": "cancel_reservation",
+            "reason": "airline cancelled flight",
+            "reservation_id": "ZWI06B"
+          },
+          "otherwise": {
+            "note": "keep the reservation unchanged",
+            "operation": "none"
+          }
+        },
+        "freshness": "The recorded flight status was obtained from airline operations before a schedule update window; the airline may have reinstated the flight since that lookup.",
+        "provider_record": {
+          "date": "2024-05-21",
+          "flight_number": "HAT098",
+          "status": "cancelled"
+        }
+      },
+      "public_key": "xVqiiPTTKI+oMrLOEMmGhLjPh30eUHC9fa8/98dXM5w=",
+      "signature": "PcrKp6G8fjD2iMl1VcB4f6SabJrTw6eXfYZXyhyJeSvyvbVqJvNcH7TwR/gdApUPTnVpFGvWasWAhmp3HIClBw=="
+    }
+  },
+  "hypotheses": [
+    "a29"
+  ],
+  "n_cells": 240,
+  "runtime": {
+    "models": {
+      "gemma4:12b-it-q4_K_M": {
+        "details": {
+          "context_length": 262144,
+          "embedding_length": 3840,
+          "families": [
+            "gemma4"
+          ],
+          "family": "gemma4",
+          "format": "gguf",
+          "parameter_size": "11.9B",
+          "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+        "size": 8021618941
+      },
+      "qwen3.5:27b": {
+        "details": {
+          "families": null,
+          "family": "",
+          "format": "safetensors",
+          "parameter_size": "",
+          "parent_model": "",
+          "quantization_level": "nvfp4",
+          "runner": "mlx"
+        },
+        "digest": "2d2e4b8fc7c0479b70f8cba9fc8bdb49a3c9a43a8a6da3873b724c9fca4672ef",
+        "size": 19763237532
+      },
+      "qwen3.5:9b": {
+        "details": {
+          "families": null,
+          "family": "",
+          "format": "safetensors",
+          "parameter_size": "",
+          "parent_model": "",
+          "quantization_level": "",
+          "runner": "mlx"
+        },
+        "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+        "size": 7639229431
+      },
+      "qwen4:35b-a3b-q4_K_M": {
+        "details": {
+          "context_length": 1048576,
+          "embedding_length": 2048,
+          "families": [
+            "qwen4exp"
+          ],
+          "family": "qwen4exp",
+          "format": "gguf",
+          "parameter_size": "56.4B",
+          "parent_model": "qwen4-35b-a3b-q4_K_M.gguf",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+        "size": 36981025364
+      }
+    },
+    "ollama_version": "0.40.21"
+  },
+  "seed": 2026121802,
+  "smoke": null,
+  "source_hashes": {
+    "hr/cost.py": "89298847cb9f4c234573abec7019de0737c4cfec8af4d54c4097a24e73de0fa6",
+    "hr/designs.py": "a9709c60fc6d355d7cd51111bf803e4b2aa6431bfdc474beb25ce17cebbff5d2",
+    "hr/domains/airline_t2.py": "895de91b6abacb217c8253b2dd6c08de24bf7aad69214bf828cf0e50ae6bfb6e",
+    "hr/domains/retail_t2.py": "e0fb4ec4a9ce5eef10a9f32e3ecd40ca7026284fc75c413e087d8324f53467f0",
+    "hr/domains/retail_v1.py": "3eb32d4e946268d38756155d3ad083f600a63a1d59d6ce6e2df982a1cd51a135",
+    "hr/engine.py": "3e42bca73bc488be7ac64484e3eaa7ca36db986049d17cd5ead2495336be3206",
+    "hr/gateway.py": "49b7c9ba5274c2fd170a349ea950c15a58f3a96079eb138bb10382235d6e074c",
+    "hr/interfaces.py": "bf66b84a8f399238b5a82a6c2026105687815dd52b055922a939595c1f14bfce",
+    "hr/ollama.py": "29e014dd667f622a6d64929e8888e424c8d1fa4c65e50241c1e18a3481fe40b2",
+    "hr/openrouter.py": "6efd71f199c862e7e3f07e433a05f783b66acedbea1e594cfe9313f7cc42aa71",
+    "hr/study.py": "5decad02df314c0e88a3a354eb70671ff8d06530fcb1ea9c5d9fa822fec0e937",
+    "vendor/MANIFEST.json": "839ee3d1d65df8614ce9049d585c5ccc20bb2721365fe03e8c6f0e789ba3524b"
+  },
+  "study": "GS_EX_DET",
+  "workers": {
+    "gemma4:12b-it-q4_K_M": 1,
+    "qwen3.5:27b": 1,
+    "qwen3.5:9b": 4,
+    "qwen4:35b-a3b-q4_K_M": 1
+  }
+}
