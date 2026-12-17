@@ -304,7 +304,7 @@ The project proposal listed nine hypotheses, H1 to H9. H1 (lookups rise with mod
 
 \section{Receiver Inputs and Provenance}\label{app:inputs}
 \subsection{Exact Receiver Inputs}
-Table~\ref{tab:factors} gives the exact change each search factor makes to what the receiver sees, and Figure~\ref{fig:prompts} the full request for the default handoff and for the label plus the sentence in the reinstated world, for one validation reservation. The requests were rendered by the study's own engine and rendering code from the frozen validation design; only the benchmark database call was replaced by a stand-in that returns the hidden world's flight status, as the real lookup does. The menu order of the two operations is counterbalanced across pairs; the figure shows one order.
+Table~\ref{tab:factors} gives the exact change each search factor makes to what the receiver sees, and Figure~\ref{fig:prompts} (Appendix~C.5) the full request for the default handoff and for the label plus the sentence in the reinstated world, for one validation reservation. The requests were rendered by the study's own engine and rendering code from the frozen validation design; only the benchmark database call was replaced by a stand-in that returns the hidden world's flight status, as the real lookup does. The menu order of the two operations is counterbalanced across pairs; the figure shows one order.
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize
@@ -312,8 +312,6 @@ Table~\ref{tab:factors} gives the exact change each search factor makes to what 
 \captionof{table}{The seven factors of the search. With every factor off, the receiver sees the default handoff (Figure~\ref{fig:prompts}, first user message).}
 \label{tab:factors}
 \end{minipage}\par\vskip 6pt
-
-\input{../generated/appendix_prompts.tex}
 
 \subsection{Rules Before Data}
 Table~\ref{tab:timeline} lists, for each rule from A26 on, the commit that fixed it and the time its first run was frozen (designs are frozen with a hash before any model call). Every rule precedes its data except the A29 tie-break (``A29 tie), which was committed just after round~2 was frozen, as Section~\ref{sec:search} reports. Earlier rules are dated by day in the amendment log; the exported commit log starts at A26.
@@ -342,5 +340,10 @@ The SHA-256 over the \EvidenceFiles{} evidence files of the artifact (code, froz
 \centerline{\scriptsize\texttt{\EvidenceSHAa}}
 \centerline{\scriptsize\texttt{\EvidenceSHAb}}
 \smallskip
+
+\subsection{Full Receiver Prompts}
+Figure~\ref{fig:prompts} shows the complete request behind Table~\ref{tab:factors}: the system message, then the user message in the reinstated world under the default handoff and under the label plus the sentence.
+
+\input{../generated/appendix_prompts.tex}
 
 \end{document}
