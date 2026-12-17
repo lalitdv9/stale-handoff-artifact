@@ -87,27 +87,32 @@ assert sys_text == prompts["D068"]["messages"][0]["content"]
 
 
 def display(user):
-    """JSON lines indented for reading; every other line as sent. Long lines wrapped at 66 characters."""
+    """JSON lines indented for reading; every other line as sent. Long lines wrapped at 56 characters."""
     out = []
     for line in user.split("\n"):
         if line[:1] in "[{":
             body = json.dumps(json.loads(line), indent=1, sort_keys=True, ensure_ascii=False)
             for b in body.split("\n"):
                 ind = len(b) - len(b.lstrip())
-                out += textwrap.wrap(b, 66, subsequent_indent=" " * (ind + 2), break_long_words=True,
+                out += textwrap.wrap(b, 56, subsequent_indent=" " * (ind + 2), break_long_words=True,
                                      drop_whitespace=False) or [b]
         else:
-            out += textwrap.wrap(line, 66) or [line]
+            out += textwrap.wrap(line, 56) or [line]
     return "\n".join(out)
 
 
-P = [r"\begin{minipage}[t]{\linewidth}\tiny", r"\textbf{System message (identical for every design)}\par\smallskip",
-     r"\begin{verbatim}", textwrap.fill(sys_text, 128), r"\end{verbatim}", r"\end{minipage}", "", r"\medskip", ""]
-for arm, title in (("D000", "User message, default handoff (D000)"), ("D068", "User message, label + sentence (D068)")):
-    P += [r"\begin{minipage}[t]{0.49\linewidth}\tiny", r"\textbf{" + title + r"}\par\smallskip", r"\begin{verbatim}",
-          display(prompts[arm]["messages"][1]["content"]), r"\end{verbatim}", r"\end{minipage}"]
-    if arm == "D000":
-        P.append(r"\hfill")
+def block(title, text, last=False):
+    return [r"\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}\scriptsize", r"\textbf{" + title + r"}\par\smallskip",
+            r"\begin{verbatim}", text, r"\end{verbatim}"] + (
+        [r"\captionof{figure}{The full request in the reinstated world for one validation reservation: the system message, "
+         r"which is the same for every design, then the user message under the default handoff (D000) and under label + sentence "
+         r"(D068). JSON is indented and long lines are wrapped for display; the model receives each JSON value on one line with the "
+         r"same keys and text.}", r"\label{fig:prompts}"] if last else []) + [r"\end{minipage}\par\vskip 6pt"]
+
+
+P = block("System message (identical for every design)", textwrap.fill(sys_text, 56))
+P += block("User message, default handoff (D000)", display(prompts["D000"]["messages"][1]["content"]))
+P += block("User message, label + sentence (D068)", display(prompts["D068"]["messages"][1]["content"]), last=True)
 (OUT / "appendix_prompts.tex").write_text("\n".join(P) + "\n")
 json.dump({k: v for k, v in prompts.items()}, open(OUT / "appendix_prompts.json", "w"), indent=1)
 

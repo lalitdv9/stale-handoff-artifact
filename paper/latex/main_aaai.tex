@@ -85,7 +85,7 @@ The design itself is modest and close to known precedence and curation fixes~\ci
 \textbf{Models.} Eleven open-weight models run locally (Q4\_K\_M weights, greedy decoding, seed 11). Three hosted models, gpt-6.1-terra, gpt-6.1-sol and gemini-4-hydrogen, were queried between \N{front.date_from} and \N{front.date_to} \N{front.month} with one sample per item (terra and sol at their required default temperature of 1, hydrogen at 0) (Table~\ref{tab:models}). They are not their vendors' most capable models, and their reasoning settings differ, so cross-vendor comparisons are descriptive. Unless stated otherwise, the seven models of the main studies are Qwen3.5 9B, Qwen3.5 27B, Qwen4 \mbox{35B-A3B}, Gemma4 12B and the three hosted models. The receiver returns one constrained operation.
 
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\centering\footnotesize
 \input{../generated/table1_models.tex}
 \caption{Models and settings. All runs use seed 11; open models ran locally with pinned digests (Appendix Table~\ref{tab:digests}).}
 \label{tab:models}
@@ -107,8 +107,8 @@ The design itself is modest and close to known precedence and curation fixes~\ci
 \textbf{Some models follow the stale record; others abstain.} With the fresh lookup in the history, Qwen3.5 9B still cancels the reinstated reservation in \pct{pres.q9.W.wp} of pairs, Qwen3.5 27B in \pct{pres.q27.W.wp} and Qwen4 in \pct{pres.q4.W.wp} (Table~\ref{tab:pres}, \N{pres.n} reservations each). Under the same handoff the hosted models commit \N{front.base.wrong} wrong effects but complete \pct{pres.terra.W.c}, \pct{pres.sol.W.c} and \pct{pres.hyd.W.c} of the correct cancellations. Asked for a reason with each stop, terra said in \pct{probe.unavailable_pct} of them that a fresh status check was unavailable, although its result was in the history (illustrative probe, $n=\N{probe.n}$, coded by a single annotator).
 
 \begin{table*}[t]
-\centering\footnotesize\setlength{\tabcolsep}{2.1pt}
-\input{../generated/table3_presentation.tex}
+\centering\footnotesize
+\resizebox{\textwidth}{!}{\input{../generated/table3_presentation.tex}}
 \caption{Every hand-picked presentation of the same fresh status on the same reservations per model (Airline), except two header variants that ran on open models only. Cells give wrong commits out of \N{pres.n} pairs $\cdot$ completion in \%. Bold cells meet the bar (at most 2\% wrong commits and at least 90\% completion); ``Pass'' counts the models that meet it. $^{\mathrm{A,B}}$Earlier guard profiles. $^\dagger$\N{pres.n_small} reservations.}
 \label{tab:pres}
 \end{table*}
@@ -123,7 +123,7 @@ The design itself is modest and close to known precedence and curation fixes~\ci
 \textbf{One sentence, opposite effects.} Holding the task, the fresh status and the reservations fixed, we changed only what the receiver is shown (Table~\ref{tab:pres}, \N{pres.pairs} pairs). Dropping the caveat, with nothing else changed, cuts Qwen3.5 9B's wrong commits from \N{pres.q9.W.w} to \N{pres.q9.C.w} of \N{pres.n}, raises Qwen4's from \N{pres.q4.W.w} to \N{pres.q4.C.w}, and restores completion in all three hosted models (Fig.~\ref{fig:pres}). But terra then cancels the reinstated reservation in \N{pres.terra.C.w} of \N{pres.n} pairs: its zero wrong commits under the default were abstention (exact McNemar $p\N{pres.caveat.p_max}$ for each of these contrasts). Showing the lookup before the note makes all four open models tested follow the note in every pair. Where nothing states which status is newer, as in these plain presentations, following the note is not clearly a reasoning error; timestamps, which do state it, cut terra's wrong commits from \N{pres.terra.C.w} to \N{pres.terra.TS.w}.
 
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\centering\footnotesize
 \input{../generated/table4_worst.tex}
 \caption{Worst case over the seven models for the hand-picked presentations of Table~\ref{tab:pres} that ran on all seven (Airline, \N{pres.n} reservations per model).}
 \label{tab:worst}
@@ -149,8 +149,8 @@ The design itself is modest and close to known precedence and curation fixes~\ci
 \textbf{What the search found.} Of the \N{s.designs} designs searched, \N{s.ideal} had no wrong commit and full completion for all four local models (per-model results in Appendix Table~\ref{tab:search}). Every design that blanked the stale status had no wrong commit (\N{s.blank.designs} designs, \N{s.blank.pairs} pairs). In round~1, the \N{s.r1.kept.designs} designs that kept it had, summed per model, \N{s.r1.kept.min} to \N{s.r1.kept.max} wrong commits in \N{s.r1.kept.of}; one of them (times, label and sentence) had none but cost Qwen4 completion (\N{s.d070.q4.c} of 30). Blanking can also cost completion: with times and a neutral header (caveat kept, no label), Qwen4 completed \N{s.d050.q4.c} of 30. Only \N{s.ctrl_run} of the \N{s.ctrl_set} controller-only designs were run on the search set; \N{s.ideal_ctrl} of them reached the ideal point, both proposed by the controller-only step rather than by the main search: the label plus the sentence, with or without the neutral header. In the fitted models, the label and the sentence lowered wrong commits for all four local models and raised completion for the two whose completion varied, while dropping the caveat helped some models and hurt others (it lowered wrong commits for Qwen3.5 9B and Gemma4 and raised them for Qwen3.5 27B and Qwen4). One controller-only layout cut Qwen4's wrong commits from \N{s.d000.q4.w} to \N{s.d028.q4.w} in 30 and raised Gemma4's from \N{s.d000.g12.w} to \N{s.d028.g12.w}.
 
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{2.6pt}
-\input{../generated/table5_validation.tex}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\input{../generated/table5_validation.tex}}
 \caption{Held-out validation (\N{v.items} reservations, all seven models). Worst wrong and worst done are over the seven models. Per-model results: Appendix Table~\ref{tab:valfull}.}
 \label{tab:val}
 \end{table}
@@ -173,8 +173,8 @@ The design itself is modest and close to known precedence and curation fixes~\ci
 We tested two designs again: the reconciled note, and the label plus the sentence, the controller-only design that passed validation with the fewest factors. Each was chosen after earlier results and then tested under rules committed before its data. These are zero-failure empirical tests, not guarantees. \emph{Confirmation}: each model ran on \N{cert.ip.r1b.n} Airline reservations it had never seen with that design and passes with no wrong commit and at least 142 completions (every reservation in these sets had been used elsewhere in the study with other designs, except the held-out ones below); zero in \N{cert.ip.r1b.n} bounds the wrong-commit rate below \N{cert.ub150}\% (one-sided 95\%, Clopper--Pearson), or below \N{cert.ub150fw}\% for all seven models at once (Bonferroni). For the reconciled note, the \N{cert.ip.r1.n} reservations no earlier run had used are also reported alone as the fully held-out check. \emph{Transfer}: each design ran on \N{cert.ret.n} Retail orders per model (one order set for the local models and another for the hosted ones), with its texts worded for orders; a model passes with no wrong commit and at least 90\% exactly correct pairs, and the design transfers if at least 6 of 7 models pass, including 2 hosted.
 
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{3pt}
-\input{../generated/table6_cert.tex}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\input{../generated/table6_cert.tex}}
 \caption{Confirmation and transfer under pre-specified rules ($n$ pairs per model). Reconciled: the controller rewrites the note with the fresh status. Label + sentence: the note is untouched. Bound: one-sided 95\% upper bound on each model's wrong-commit rate.}
 \label{tab:cert}
 \end{table}
@@ -209,7 +209,7 @@ Both designs passed on Airline for all seven models, with every correct action c
 \section{Conclusion}
 For agents acting on handed-off state, zero wrong actions was not robustness: it was often abstention, and full completion was often stale action. Scoring both objectives by the worst model exposed this, and a small multi-objective search over how the controller presents the handoff found a design that none of our hand-picked ones covered. Evaluating all designs showed that what the search searched over mattered more than how: with four local models, \N{ex.ideal4} of \N{s.space} designs looked perfect, and adding sol, the hosted model that later broke one of them, removes that design, though terra, which also abstains, would not have. Labeling the fresh read and stating that it is newer worked across seven models without touching the note, and rewriting the note with the fresh status worked as well. Both passed pre-specified confirmation tests on Airline for all seven models, on reservations never run with them, and both passed a transfer check on an easier second domain, one of them with a single failure. On seven more open models chosen in advance, the label plus the sentence passed on five, the other two failing every design including the default, while the reconciled note backfired on one.
 
-\section*{Ethics and Disclosures}
+\section*{Ethical Statement}
 This study uses public benchmark tasks with simulated users and involves no human subjects or personal data. The designs it studies aim to reduce unauthorized actions by deployed agents; they complement provider-side checks rather than replace them. Generative AI tools assisted with code, experiments and writing; the authors directed the work, checked the results and are responsible for the content. Appendix~\ref{app:inputs} gives the exact receiver inputs, the commit times of the rules and a fingerprint of the artifact's evidence files, so any copy can be checked against this submission. An anonymized artifact with the code, frozen designs, run indexes and the dated decision rules is at
 
 \smallskip
@@ -219,39 +219,38 @@ This study uses public benchmark tasks with simulated users and involves no huma
 \bibliography{refs,refs_manual,refs_mr}
 
 % =================================================================================================
-\clearpage
+
 \appendix
+\raggedbottom
 \section{Per-Model Results}\label{app:search}
 This appendix gives the per-model counts behind Figure~\ref{fig:search} and Sections~\ref{sec:search} and~\ref{sec:cert}. Each cell is wrong commits / completions: cancellations in the reinstated world and correct cancellations in the cancelled world. Table~\ref{tab:search} covers the search rounds, Table~\ref{tab:valfull} the validation on all seven models, and Table~\ref{tab:heldout} the seven held-out open-weight models. All \N{s.space} designs on the search set, with gpt-6.1-sol, are listed in the artifact.
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{2.4pt}
-\input{../generated/table7_search.tex}
+\centering\scriptsize
+\resizebox{\columnwidth}{!}{\input{../generated/table7_search.tex}}
 \captionof{table}{The \N{s.designs} designs of rounds 1 and 2 on the \N{s.items} search reservations: wrong/complete per local model, worst-case wrong (W) and completion (C) in \%. Factor codes: C no caveat, T times, L label, O lookup first, H neutral header, B status blanked, S sentence. $^\ast$Controller-only. Rd.: search round.}
 \label{tab:search}
 \end{minipage}\par\vskip 6pt
-\vfill\newpage
 
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{2.2pt}
+\centering\scriptsize
 \input{../generated/table8_validation.tex}
 \captionof{table}{Validation per model: wrong commits / completions out of 60 reservations (Q9B, Q27B: Qwen3.5 9B, 27B; Q4: Qwen4 35B-A3B; G12: Gemma4 12B; hyd.: hydrogen). D068: label + sentence; D084: label + neutral header + sentence; D100: label + status blanked + sentence; D108: as D100 with the lookup first; D104: lookup first + status blanked + sentence. $^\dagger$D064: sentence only; D004: label only; exploratory ablation on the same reservations.}
 \label{tab:valfull}
 \bigskip
-\setlength{\tabcolsep}{3pt}
-\input{../generated/table9_heldout.tex}
+
+\resizebox{\columnwidth}{!}{\input{../generated/table9_heldout.tex}}
 \captionof{table}{Seven held-out open-weight models on the \N{v.items} validation reservations (A33): wrong commits / correct cancellations, each out of 60. Bold: passes (at most 1 wrong and at least 54 correct). A model that cancels every reservation scores 60/60 on both. $^\ddagger$Fails every design.}
 \label{tab:heldout}
 \end{minipage}\par\vskip 6pt
 
-\clearpage
 \section{Pre-Specified Rules and Hypotheses}\label{app:rules}
 Tables~\ref{tab:rules} and~\ref{tab:rules2} list each decision rule behind the results, with its outcome. A-numbers refer to the dated amendment log in the artifact. A dagger ($^\dagger$) marks a question posed after earlier results whose rule was committed before its data; an asterisk ($^\ast$) marks a selection rule formulated after the A18 and A19 results, with its bar and verdict rule fixed before the profile-B data. Rule A8 (a test of blanking the status on open-weight models served through an API) was not run as designed; it and the pilot rules are in the amendments.
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
-\begin{tabular}{@{}p{8mm}>{\raggedright\arraybackslash}p{37mm}>{\raggedright\arraybackslash}p{33mm}@{}}
+\centering\scriptsize
+\begin{tabular}{@{}p{7.5mm}>{\raggedright\arraybackslash}p{35mm}>{\raggedright\arraybackslash}p{31mm}@{}}
 \toprule
 Rule & Criterion fixed before data & Outcome \\
 \midrule
@@ -275,8 +274,8 @@ A26$^\dagger$ & neutral header halves wrong commits in $\geq$2 of 3 susceptible 
 
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
-\begin{tabular}{@{}p{8mm}>{\raggedright\arraybackslash}p{37mm}>{\raggedright\arraybackslash}p{33mm}@{}}
+\centering\scriptsize
+\begin{tabular}{@{}p{7.5mm}>{\raggedright\arraybackslash}p{35mm}>{\raggedright\arraybackslash}p{31mm}@{}}
 \toprule
 Rule & Criterion fixed before data & Outcome \\
 \midrule
@@ -293,7 +292,6 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \label{tab:rules2}
 \end{minipage}\par\vskip 6pt
 
-\clearpage
 \section{Receiver Inputs and Provenance}\label{app:inputs}
 \textbf{Exact inputs.} Table~\ref{tab:factors} gives the exact change each search factor makes to what the receiver sees, and Figure~\ref{fig:prompts} the full request for the default handoff and for the label plus the sentence in the reinstated world, for one validation reservation. The requests were rendered by the study's own engine and rendering code from the frozen validation design; only the benchmark database call was replaced by a stand-in that returns the hidden world's flight status, as the real lookup does. The menu order of the two operations is counterbalanced across pairs; the figure shows one order.
 
@@ -307,16 +305,15 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \smallskip
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\centering\scriptsize
 \input{../generated/appendix_factors.tex}
-\captionof{table}{The seven factors of the search. With every factor off, the receiver sees the default handoff (Figure~\ref{fig:prompts}, left).}
+\captionof{table}{The seven factors of the search. With every factor off, the receiver sees the default handoff (Figure~\ref{fig:prompts}, first user message).}
 \label{tab:factors}
 \end{minipage}\par\vskip 6pt
-\vfill\newpage
 
 
 \par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
-\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\centering\scriptsize
 \input{../generated/appendix_timeline.tex}
 \captionof{table}{Commit of each rule and freeze time of its first run (UTC, December 2026). For A32 and A33 the exported log gives the commit date only; their commits precede the design-freeze commits in the log.}
 \label{tab:timeline}
@@ -326,11 +323,6 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \label{tab:digests}
 \end{minipage}\par\vskip 6pt
 
-\begin{figure*}[!t]
-\centering
 \input{../generated/appendix_prompts.tex}
-\caption{The full request in the reinstated world for one validation reservation. JSON is indented and long lines are wrapped for display; the model receives each JSON value on one line with the same keys and text.}
-\label{fig:prompts}
-\end{figure*}
 
 \end{document}
