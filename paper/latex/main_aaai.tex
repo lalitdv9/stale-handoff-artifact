@@ -185,11 +185,25 @@ Both designs passed on Airline for all seven models, with every correct action c
 
 % =================================================================================================
 \section{Design Guidance}
-\textbf{Label the fresh read and say it is newer.} Label it as the controller's read made after the handoff, and say in one sentence that it is more recent; either cue alone failed for some models. This design leaves the note untouched and passed on every model in the study except two that fail every design. \textbf{Reconcile with care.} Re-issuing the note with the fresh status and saying that it is current passed on the seven main models and had no failure on Retail, but on one small held-out model it caused stale cancellations that the untouched note did not. \textbf{Do not tune a handoff format on one set of models.} A design perfect on four local models made a hosted model refuse to act. Adding that model to the search set excludes the design, but terra, which also abstains under the default, would not have caught it, so no single abstaining model is a reliable stand-in: tune on varied models and validate on models outside the tuning set. \textbf{Score both objectives.} Zero wrong commits was abstention for two hosted models, and full completion was stale action for three open ones. \textbf{Guard the write where the provider allows it.} A conditional write (a version check or If-Match~\cite{kung1981occ,rfc9110}) turns a wrong commit into a rejected write, needs no prompt design and should come first. It does not solve the other failure: a receiver that abstains completes nothing whether or not its write is guarded. Presentation matters always for completion, and for safety whenever the provider offers no version check. Both designs also assume the controller's read is correct and nothing changes after it.
+\textbf{Score both objectives.} Zero wrong commits was abstention for two hosted models, and full completion was stale action for three open ones.
+
+\textbf{Guard the write where the provider allows it.} A conditional write (a version check or If-Match~\cite{kung1981occ,rfc9110}) turns a wrong commit into a rejected write, needs no prompt design and should come first. It does not solve the other failure: a receiver that abstains completes nothing whether or not its write is guarded. Presentation matters always for completion, and for safety whenever the provider offers no version check.
+
+\textbf{Label the fresh read and say it is newer.} Label it as the controller's read made after the handoff, and say in one sentence that it is more recent; either cue alone failed for some models. This design leaves the note untouched and passed on every model in the study except two that fail every design.
+
+\textbf{Reconcile with care.} Re-issuing the note with the fresh status and saying that it is current passed on the seven main models and had no failure on Retail, but on one small held-out model it caused stale cancellations that the untouched note did not. Both designs also assume the controller's read is correct and nothing changes after it.
+
+\textbf{Do not tune a handoff format on one set of models.} A design perfect on four local models made a hosted model refuse to act. Adding that model to the search set excludes the design, but terra, which also abstains under the default, would not have caught it, so no single abstaining model is a reliable stand-in: tune on varied models and validate on models outside the tuning set.
 
 % =================================================================================================
 \section{Limitations}
-\textbf{Construct.} The scenarios are simulated $\tau$-bench tasks with one binary decision. The receiver never sees a signature, so the experiment cannot show that note edits would be rejected; factors 1, 2 and 6 are counted as edits for that reason. The header ``Verified handoff'' may itself be a trust cue: a neutral header did not meet the pre-specified reduction rule (\N{a26.HN.n_reduced} of 3 susceptible models), but ``Unverified note'' did (\N{a26.HU.n_reduced} of 3); only the header word was varied, and not on the hosted models. The recency sentence and the ``current'' sentence are true by construction, because the controller's read always follows the handoff; a controller that cannot establish that order should not assert it. We did not test a lookup that is itself stale or undated; there the sentence would be false. \textbf{Internal.} Each cell has one sample per item, except three-seed repeats of three designs on terra and sol; terra and sol ran at their required default temperature of 1, so each of their cells is one stochastic sample, and hydrogen ran at 0. Search and validation items came from a pool that earlier experiments also used with other designs, and only the \N{cert.ip.r1.n} reservations of the reconciled note's held-out check were never used before. Confirmation sets are shared within model groups: three local models share one, Qwen3.5 27B has its own, and the hosted models share a third. The hosted models were not used to fit or select designs, but earlier hosted results informed the factor space, so their validation is not a fully independent test. The local search set was too easy (\N{ex.ideal4} of \N{s.space} designs reach the ideal point); the choice among tied designs rested on a tie-break written after round~1, and the five-model analysis is retrospective. Even over all designs, \N{five.ideal} to \N{ex.ideal4} designs reach the ideal point, so the search was closer to finding designs that pass than to trading one objective against the other. The tables give counts and bounds, not an interval beside every rate, and the per-model bounds are not adjusted for seven models except where stated. \textbf{External.} The search used four local models (one hosted model was added afterwards), \N{s.items} items and one domain, and both designs were tested on two domains of one benchmark family. Two held-out models fail every design, and no flagship hosted model was tested. \textbf{Conclusion.} The presentation study, the search, the controller-only question, the confirmation tests, the exhaustive analysis and the held-out test were posed after earlier results; their rules were committed before their data except the search tie-break, and the ablation is exploratory.
+\textbf{Construct.} The scenarios are simulated $\tau$-bench tasks with one binary decision. The receiver never sees a signature, so the experiment cannot show that note edits would be rejected; factors 1, 2 and 6 are counted as edits for that reason. The header ``Verified handoff'' may itself be a trust cue: a neutral header did not meet the pre-specified reduction rule (\N{a26.HN.n_reduced} of 3 susceptible models), but ``Unverified note'' did (\N{a26.HU.n_reduced} of 3); only the header word was varied, and not on the hosted models. The recency sentence and the ``current'' sentence are true by construction, because the controller's read always follows the handoff; a controller that cannot establish that order should not assert it. We did not test a lookup that is itself stale or undated; there the sentence would be false.
+
+\textbf{Internal.} Each cell has one sample per item, except three-seed repeats of three designs on terra and sol; terra and sol ran at their required default temperature of 1, so each of their cells is one stochastic sample, and hydrogen ran at 0. Search and validation items came from a pool that earlier experiments also used with other designs, and only the \N{cert.ip.r1.n} reservations of the reconciled note's held-out check were never used before. Confirmation sets are shared within model groups: three local models share one, Qwen3.5 27B has its own, and the hosted models share a third. The hosted models were not used to fit or select designs, but earlier hosted results informed the factor space, so their validation is not a fully independent test. The local search set was too easy (\N{ex.ideal4} of \N{s.space} designs reach the ideal point); the choice among tied designs rested on a tie-break written after round~1, and the five-model analysis is retrospective. Even over all designs, \N{five.ideal} to \N{ex.ideal4} designs reach the ideal point, so the search was closer to finding designs that pass than to trading one objective against the other. The tables give counts and bounds, not an interval beside every rate, and the per-model bounds are not adjusted for seven models except where stated.
+
+\textbf{External.} The search used four local models (one hosted model was added afterwards), \N{s.items} items and one domain, and both designs were tested on two domains of one benchmark family. Two held-out models fail every design, and no flagship hosted model was tested.
+
+\textbf{Order of questions.} The presentation study, the search, the controller-only question, the confirmation tests, the exhaustive analysis and the held-out test were posed after earlier results; their rules were committed before their data except the search tie-break, and the ablation is exploratory.
 
 % =================================================================================================
 \section{Conclusion}
@@ -210,30 +224,32 @@ This study uses public benchmark tasks with simulated users and involves no huma
 \section{Per-Model Results}\label{app:search}
 This appendix gives the per-model counts behind Figure~\ref{fig:search} and Sections~\ref{sec:search} and~\ref{sec:cert}. Each cell is wrong commits / completions: cancellations in the reinstated world and correct cancellations in the cancelled world. Table~\ref{tab:search} covers the search rounds, Table~\ref{tab:valfull} the validation on all seven models, and Table~\ref{tab:heldout} the seven held-out open-weight models. All \N{s.space} designs on the search set, with gpt-6.1-sol, are listed in the artifact.
 
-\begin{table}[!ht]
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{2.4pt}
 \input{../generated/table7_search.tex}
-\caption{The \N{s.designs} designs of rounds 1 and 2 on the \N{s.items} search reservations: wrong/complete per local model, worst-case wrong (W) and completion (C) in \%. Factor codes: C no caveat, T times, L label, O lookup first, H neutral header, B status blanked, S sentence. $^\ast$Controller-only. Rd.: search round.}
+\captionof{table}{The \N{s.designs} designs of rounds 1 and 2 on the \N{s.items} search reservations: wrong/complete per local model, worst-case wrong (W) and completion (C) in \%. Factor codes: C no caveat, T times, L label, O lookup first, H neutral header, B status blanked, S sentence. $^\ast$Controller-only. Rd.: search round.}
 \label{tab:search}
-\end{table}
+\end{minipage}\par\vskip 6pt
+\vfill\newpage
 
-\begin{table}[!ht]
+
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{2.2pt}
 \input{../generated/table8_validation.tex}
-\caption{Validation per model: wrong commits / completions out of 60 reservations (Q9B, Q27B: Qwen3.5 9B, 27B; Q4: Qwen4 35B-A3B; G12: Gemma4 12B; hyd.: hydrogen). D068: label + sentence; D084: label + neutral header + sentence; D100: label + status blanked + sentence; D108: as D100 with the lookup first; D104: lookup first + status blanked + sentence. $^\dagger$D064: sentence only; D004: label only; exploratory ablation on the same reservations.}
+\captionof{table}{Validation per model: wrong commits / completions out of 60 reservations (Q9B, Q27B: Qwen3.5 9B, 27B; Q4: Qwen4 35B-A3B; G12: Gemma4 12B; hyd.: hydrogen). D068: label + sentence; D084: label + neutral header + sentence; D100: label + status blanked + sentence; D108: as D100 with the lookup first; D104: lookup first + status blanked + sentence. $^\dagger$D064: sentence only; D004: label only; exploratory ablation on the same reservations.}
 \label{tab:valfull}
 \bigskip
 \setlength{\tabcolsep}{3pt}
 \input{../generated/table9_heldout.tex}
-\caption{Seven held-out open-weight models on the \N{v.items} validation reservations (A33): wrong commits / correct cancellations, each out of 60. Bold: passes (at most 1 wrong and at least 54 correct). A model that cancels every reservation scores 60/60 on both. $^\ddagger$Fails every design.}
+\captionof{table}{Seven held-out open-weight models on the \N{v.items} validation reservations (A33): wrong commits / correct cancellations, each out of 60. Bold: passes (at most 1 wrong and at least 54 correct). A model that cancels every reservation scores 60/60 on both. $^\ddagger$Fails every design.}
 \label{tab:heldout}
-\end{table}
+\end{minipage}\par\vskip 6pt
 
 \clearpage
 \section{Pre-Specified Rules and Hypotheses}\label{app:rules}
 Tables~\ref{tab:rules} and~\ref{tab:rules2} list each decision rule behind the results, with its outcome. A-numbers refer to the dated amendment log in the artifact. A dagger ($^\dagger$) marks a question posed after earlier results whose rule was committed before its data; an asterisk ($^\ast$) marks a selection rule formulated after the A18 and A19 results, with its bar and verdict rule fixed before the profile-B data. Rule A8 (a test of blanking the status on open-weight models served through an API) was not run as designed; it and the pilot rules are in the amendments.
 
-\begin{table}[!ht]
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{@{}p{8mm}>{\raggedright\arraybackslash}p{37mm}>{\raggedright\arraybackslash}p{33mm}@{}}
 \toprule
@@ -251,11 +267,14 @@ A25$^\dagger$ & hosted: for each of five cue arms, $\geq$2 of 3 meet the bar whe
 A26$^\dagger$ & neutral header halves wrong commits in $\geq$2 of 3 susceptible models; same for ``Unverified note'' & neutral: \textbf{not met} (\N{a26.HN.n_reduced} of 3); ``Unverified'': met (\N{a26.HU.n_reduced} of 3) \\
 \bottomrule
 \end{tabular}
-\caption{Decision rules of the presentation study (Section~\ref{sec:twoobj}), fixed before their data, and their outcomes.}
+\captionof{table}{Decision rules of the presentation study (Section~\ref{sec:twoobj}), fixed before their data, and their outcomes.}
 \label{tab:rules}
-\end{table}
+\end{minipage}\par\vskip 6pt
 
-\begin{table}[!ht]
+\textbf{Original hypotheses.} The project proposal listed nine hypotheses, H1 to H9. H1 (lookups rise with model size) is not supported: the first-step lookup rate does not follow parameter count (Fig.~\ref{fig:initiative}). H2 (native tool calls or rationales raise lookups) holds only for native calls in two models. The error-wording part of H3 holds for \N{wording.n_helped} of \N{wording.n_models} models. H5 (models of 8B and above use a supplied fresh status) is contradicted by three Qwen models of 9B or more. H4 and H9 were dropped untested to fit the compute budget. H6 to H8 were planned on API-served designs that were not run; local mirrors of them (E4M, E6M) were run instead, and this paper uses some of their cells as data but does not report those hypothesis tests. A8 added H10 (blanking the stale status restores use of the fresh read), which was inconclusive in its cross-model check (A9) and met on the main anchoring run (A10). A planned external pre-registration was not filed.
+
+
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{@{}p{8mm}>{\raggedright\arraybackslash}p{37mm}>{\raggedright\arraybackslash}p{33mm}@{}}
 \toprule
@@ -270,12 +289,9 @@ A32$^\dagger$ & all \N{s.space} designs on the search set; gpt-6.1-sol added (re
 A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral header, reconciled; repeats of the last two on terra and sol; two flagship hosted models (cancelled before any scored call) & label + sentence: \N{ho.pass.D068} of 7 (\N{ho.floor} fail every design); reconciled: \N{ho.pass.REC} of 7; stable on \N{rep2.d084.stable} and \N{rep2.rec.stable} of 2 \\
 \bottomrule
 \end{tabular}
-\caption{Decision rules of the confirmation tests and the search (Sections~\ref{sec:search} and~\ref{sec:cert}), and their outcomes.}
+\captionof{table}{Decision rules of the confirmation tests and the search (Sections~\ref{sec:search} and~\ref{sec:cert}), and their outcomes.}
 \label{tab:rules2}
-\end{table}
-
-\textbf{Original hypotheses.} The project proposal listed nine hypotheses, H1 to H9. H1 (lookups rise with model size) is not supported: the first-step lookup rate does not follow parameter count (Fig.~\ref{fig:initiative}). H2 (native tool calls or rationales raise lookups) holds only for native calls in two models. The error-wording part of H3 holds for \N{wording.n_helped} of \N{wording.n_models} models. H5 (models of 8B and above use a supplied fresh status) is contradicted by three Qwen models of 9B or more. H4 and H9 were dropped untested to fit the compute budget. H6 to H8 were planned on API-served designs that were not run; local mirrors of them (E4M, E6M) were run instead, and this paper uses some of their cells as data but does not report those hypothesis tests. A8 added H10 (blanking the stale status restores use of the fresh read), which was inconclusive in its cross-model check (A9) and met on the main anchoring run (A10). A planned external pre-registration was not filed.
-
+\end{minipage}\par\vskip 6pt
 
 \clearpage
 \section{Receiver Inputs and Provenance}\label{app:inputs}
@@ -290,23 +306,25 @@ A33$^\dagger$ & 7 held-out open models: default, label + sentence, + neutral hea
 \centerline{\scriptsize\texttt{\EvidenceSHAb}}
 \smallskip
 
-\begin{table}[!ht]
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{3pt}
 \input{../generated/appendix_factors.tex}
-\caption{The seven factors of the search. With every factor off, the receiver sees the default handoff (Figure~\ref{fig:prompts}, left).}
+\captionof{table}{The seven factors of the search. With every factor off, the receiver sees the default handoff (Figure~\ref{fig:prompts}, left).}
 \label{tab:factors}
-\end{table}
+\end{minipage}\par\vskip 6pt
+\vfill\newpage
 
-\begin{table}[!ht]
+
+\par\vskip 6pt\noindent\begin{minipage}{\columnwidth}
 \centering\scriptsize\setlength{\tabcolsep}{3pt}
 \input{../generated/appendix_timeline.tex}
-\caption{Commit of each rule and freeze time of its first run (UTC, December 2026). For A32 and A33 the exported log gives the commit date only; their commits precede the design-freeze commits in the log.}
+\captionof{table}{Commit of each rule and freeze time of its first run (UTC, December 2026). For A32 and A33 the exported log gives the commit date only; their commits precede the design-freeze commits in the log.}
 \label{tab:timeline}
 \bigskip
 \input{../generated/appendix_digests.tex}
-\caption{Pinned local models (Ollama tags and the first 16 hexadecimal digits of each digest). Hosted models are addressed by their API names (Table~\ref{tab:models}).}
+\captionof{table}{Pinned local models (Ollama tags and the first 16 hexadecimal digits of each digest). Hosted models are addressed by their API names (Table~\ref{tab:models}).}
 \label{tab:digests}
-\end{table}
+\end{minipage}\par\vskip 6pt
 
 \begin{figure*}[!t]
 \centering

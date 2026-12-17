@@ -1072,7 +1072,7 @@ plt.close(fig)
 
 # ------------------------------------------------------------------------------------------------ MultiRobust tables and figures
 # Table 4: worst case over the seven models, for the presentations run on all seven
-T4 = ["\\begin{tabular}{@{}p{40mm}rrr@{}}", "\\toprule",
+T4 = ["\\begin{tabular}{@{}>{\\raggedright\\arraybackslash}p{45mm}rrr@{}}", "\\toprule",
       " & \\multicolumn{2}{c}{Worst case} & \\\\", "\\cmidrule(lr){2-3}",
       "Presentation & Wrong & Compl. & Pass \\\\", "\\midrule"]
 LABEL = dict((a, l) for a, l in T3_ROWS if a != "head")
@@ -1094,7 +1094,7 @@ def design_words(d_):
 
 YES = "\\textbf{yes}"
 VORDER = [D000] + sorted((d_ for d_ in VD if d_ != D000), key=lambda d_: (not FAC.is_controller_only(d_), not VD[d_]["ok"], d_))
-T5 = ["\\begin{tabular}{@{}p{39mm}crrc@{}}", "\\toprule",
+T5 = ["\\begin{tabular}{@{}>{\\raggedright\\arraybackslash}p{38mm}crrc@{}}", "\\toprule",
       "Design & Note & Worst & Worst & Pass \\\\", " & untouched & wrong & done & \\\\", "\\midrule"]
 for d_ in VORDER:
     pm = VD[d_]["pm"]
