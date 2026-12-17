@@ -1,4 +1,4 @@
-A33 Part 3: D084 and the reconciled note REC on terra and sol, seeds 12 and 13 (GS_REP2_F, 480 of 480 pairs); transport errors 0; truncated replies 0
+A33 Part 2: D084 and the reconciled note REC on terra and sol, seeds 12 and 13 (GS_REP2_F, 480 of 480 pairs); transport errors 0; truncated replies 0
 Stable = every seed in the verdict meets the bar (at most 1 wrong and at least 54 of 60 completions).
 
 D084 on terra

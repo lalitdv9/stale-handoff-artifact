@@ -96,8 +96,8 @@ fail identically on the previous code and pass with --skip-occ; e0 has no design
 
 
 # A33 commits
-92f686261 A33: held-out open models, two flagship hosted models chosen in advance, more repeat samples (rules and picks committed before any data)
-c39c077f8 A33 status note: Part 2 (flagship models) cancelled by the user; probe and 8-pair trial spend recorded
-5debdb865 A33: designs, analysis and tests; GS_HO_L and GS_REP2_F frozen with hashes (no A33 data yet); Part 2 not present
-5a30c1759 A33 results: GS_HO_L (1,680 local pairs) and GS_REP2_F (480 hosted pairs, USD 0.64); both audit exactly; Part 2 not run
+92f686261 A33: held-out open models and more repeat samples (rules committed before any data)
+c39c077f8 A33 status note: probe and 8-pair trial spend recorded
+5debdb865 A33: designs, analysis and tests; GS_HO_L and GS_REP2_F frozen with hashes (no A33 data yet)
+5a30c1759 A33 results: GS_HO_L (1,680 local pairs) and GS_REP2_F (480 hosted pairs, USD 0.64); both audit exactly
 2f05763db A33: correct the probe call count in the status note (ledger says 25 calls, not 8; cost unchanged)

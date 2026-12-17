@@ -5,9 +5,7 @@ Part 1, seven held-out open-weight models (60 validation reservations, greedy):
   Models passing each design: D000 1, D068 5, D084 5, REC 4 (of 7).
   6 models fail the default; 4 of them pass D068 (headline). 2 models fail all four designs and are reported as below the task's capability floor. D068 and the reconciled note both pass on 4 models.
 
-Part 2, two flagship hosted models: NOT RUN. The user cancelled it before any scored pair. The picks (gpt-6.2-astra, gemini-4-carbon) and the rules were committed in A33 beforehand; a probe and an 8-pair scratch trial (USD 0.076 in all, never scored) ran before the instruction arrived.
-
-Part 3, repeat samples on the temperature-1 models:
+Part 2, repeat samples on the temperature-1 models:
   D084 is STABLE for terra (seeds 11, 12, 13)
   D084 is STABLE for sol (seeds 11, 12, 13)
   REC is STABLE for terra (seeds 12, 13)

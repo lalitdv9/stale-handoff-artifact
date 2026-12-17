@@ -31,11 +31,6 @@
    "in": 4.0,
    "out": 20.0,
    "source": "https://aistudio.google.com/docs/pricing"
-  },
-  "gpt-6.2-astra": {
-   "in": 8.0,
-   "out": 40.0,
-   "source": "https://developers.openai.com/api/docs/pricing"
   }
  }
 }

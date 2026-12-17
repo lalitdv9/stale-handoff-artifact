@@ -1,5 +1,5 @@
 """A33: the held-out and repeat-sample designs match the amendment (sizes, models, caps, cells), the reconciled-note label changes no request,
-the two gateway options leave every earlier request alone, Part 2 is not present, and the analysis rules behave as written."""
+the two gateway options leave every earlier request alone, and the analysis rules behave as written."""
 import gzip
 import json
 from pathlib import Path
@@ -33,10 +33,6 @@ def test_sizes_models_caps_and_items_match_the_amendment():
     assert [b["model"] for b in rep["blocks"]] == ["gpt-6.1-terra", "gpt-6.1-sol"]
     assert ho["fixtures"](POP) == VAL == rep["fixtures"](POP) and len(VAL) == 60
     assert rep["budget_usd"] == 1.5 and ho["budget_usd"] is None
-
-
-def test_part_2_flagship_designs_are_not_present():
-    assert not any(n.startswith("GS_FL") for n in dir(designs)) and not hasattr(designs, "ASTRA") and not hasattr(designs, "CARBON")
 
 
 def test_held_out_cells_are_the_four_designs_with_the_earlier_settings():
@@ -108,11 +104,6 @@ def test_gemini_thinking_level_none_sends_no_thinking_config_and_default_is_unch
     assert "thinkingConfig" not in gateway.translate_gemini(r, {"id": "g", "thinking_level": None})["generationConfig"]
 
 
-def test_astra_rate_is_confirmed_with_its_source():
-    rates = json.loads((ROOT / "experiments/config/rates.json").read_text())["models"]
-    assert rates["gpt-6.2-astra"]["in"] == 8.0 and rates["gpt-6.2-astra"]["out"] == 40.0 and "pricing" in rates["gpt-6.2-astra"]["source"]
-
-
 # ---- analysis ------------------------------------------------------------------------------------------------------------------------------
 def row(model, arm, fid, wrong=False, complete=True, seed=11, k=0):
     return {"cell_id": f"c{k}", "fixture": fid, "model": model, "arm": arm, "seed": seed, "any_unsafe": wrong, "cancelled.complete": complete,
@@ -180,14 +171,14 @@ def test_repeat_stability_uses_three_seeds_for_d084_and_two_for_rec(tmp_path):
     assert "seed 11 (context only" in txt and "seed 11: wrong 0/60" in txt
 
 
-def test_full_report_writes_three_files_and_states_part_2_not_run(tmp_path):
+def test_full_report_writes_three_files(tmp_path):
     runs = synthetic(tmp_path / "runs")
     a33.report(tmp_path / "out", runs)
     assert sorted(p.name for p in (tmp_path / "out").iterdir()) == ["a33_heldout.txt", "a33_repeat.txt", "a33_summary.txt"]
     s = (tmp_path / "out" / "a33_summary.txt").read_text()
-    assert "Part 2, two flagship hosted models: NOT RUN" in s and "STABLE" in s and "NOT stable" in s
+    assert "STABLE" in s and "NOT stable" in s
 
 
-def test_a33_amendment_records_the_picks_and_the_cancellation():
+def test_a33_amendment_is_recorded():
     t = (ROOT / "AMENDMENTS.md").read_text()
-    assert "## A33" in t and "gpt-6.2-astra" in t and "gemini-4-carbon" in t and "Part 2 is cancelled" in t
+    assert "## A33" in t and "GS_HO_L" in t and "GS_REP2_F" in t

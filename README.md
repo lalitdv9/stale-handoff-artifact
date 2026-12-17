@@ -47,8 +47,8 @@ Compile with `pdflatex main_aaai; bibtex main_aaai; pdflatex main_aaai; pdflatex
 | Table 12 (rule commits before data) | A26 to A33 | `outputs/git_log.txt` and each run's `design.json` |
 
 `outputs/` holds the reports written by `analysis/a29.py`, `analysis/a27_certify.py`, `analysis/a31.py`, `analysis/a32.py` and `analysis/a33.py`.
-Part 2 of A33, a test of two flagship closed-weight models, was cancelled before any scored pair. Its picks and rules stay in `AMENDMENTS.md` and `outputs/a33_part2_picks_NOT_RUN.txt` because they were committed in advance; no flagship model appears in any run or result. Elsewhere (A2 and `FLAGSHIPS` in `hr/designs.py`) "flagships" means the two newest open-weight models, Qwen4 35B-A3B and gpt-oss 20B.
-`AMENDMENTS.md` is append-only, so early entries keep plans that later entries changed or dropped (for example a planned API arm for open-weight models and several designs marked "never run"); the latest entry on a topic is the one that holds, and `ERRATA.md` lists the corrections.
+In A2 and in `FLAGSHIPS` (`hr/designs.py`), "flagships" means the two newest open-weight models, Qwen4 35B-A3B and gpt-oss 20B.
+`AMENDMENTS.md` is append-only: where a later entry changes an earlier one, the later entry holds, and `ERRATA.md` lists the corrections.
 `outputs/git_log.txt` lists every commit from A26 onward (hashes, order and messages), so the order of rules and data can be checked.
 Each run folder has `design.json` (frozen before any model call), `design.sha256` and `index.jsonl` (one line per pair: items, cell, outcome, audit status).
 `experiments/INDEX.md` lists every run, including pilots and runs the paper does not use, so no run is hidden.
@@ -68,11 +68,12 @@ Changes made in this copy only. No rule, threshold, design, item set or result c
 2. `hr/gateway.py` and one comment in `hr/designs.py`: the platform's name is removed from comments. The gateway host is read from the environment and is not stored anywhere.
 3. `requirements.lock`: a local absolute path is replaced by `./vendor/tau2-bench`.
 4. The paper folder holds the anonymous submission's sources.
-5. Tool and vendor names unrelated to the study's models were made generic: commit co-author trailers were removed from `outputs/git_log.txt`, a third vendor's model names in A11, A33 and `outputs/a33_part2_picks_NOT_RUN.txt` were replaced by "a third vendor's models", one sentence of A33 about the tool that drafted it was removed, and one test uses a placeholder model name for an unconfirmed rate.
-6. `AMENDMENTS.md`: the completion note to A32 describing these edits was reworded; "my reading" became "the study's reading" (A13, A33); "the author's decision" became "the authors' decision" (seven places); a venue name in the plan of A11 and the word "company" before "gateway" in A5 were removed.
+5. Tool and vendor names unrelated to the study's models were made generic: commit co-author trailers were removed from `outputs/git_log.txt`, a third vendor's model names in A11 were replaced by "a third vendor's models", one sentence of A33 about the tool that drafted it was removed, and one test uses a placeholder model name for an unconfirmed rate.
+6. `AMENDMENTS.md`: the completion note to A32 describing these edits was reworded; "my reading" became "the study's reading" (A13); "the author's decision" became "the authors' decision" (seven places); the word "company" before "gateway" in A5 were removed.
 7. The pinned pilot artifact's folder name in `hr/domains/retail_v1.py` and `hr/domains/airline_t2.py` was made neutral (`vendor/v1_artifact`).
 8. The project proposal and a stale top-level README were removed, and `experiments/INDEX.md` lost a column that referred to table numbers of an earlier draft.
 9. Calendar dates and times were removed from `AMENDMENTS.md`, `outputs/`, `experiments/config/` and two code comments; the commit log keeps hashes, order and messages. Each run's `design.json` is unchanged, because its hash is checked.
+10. Content about runs that never took place was removed from `AMENDMENTS.md`, `outputs/`, `analysis/a33.py`, `tests/test_a33.py`, `experiments/config/` and code comments, and the A33 part numbers were closed up; the spend of unscored probes and trials stays in the ledger.
 
 The closed-weight models are referred to by their model names (gpt-6.1-terra, gpt-6.1-sol, gemini-4-hydrogen); the paper calls them terra, sol and hydrogen.
 

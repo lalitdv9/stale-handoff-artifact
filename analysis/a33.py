@@ -1,6 +1,5 @@
 """A33 scoring: the seven held-out open-weight models (GS_HO_L) and the repeat samples of D084 and the reconciled note on terra and sol (GS_REP2_F).
 
-Part 2 (two flagship hosted models) was cancelled by the user before any scored pair; there is no flagship file.
 Reads only the audited index.jsonl files and the rules of AMENDMENTS.md (A33). The pass rule is the A29 validation rule (hr/factorial.py).
 
   PYTHONPATH=. .venv/bin/python -m analysis.a33 report [OUTDIR]     # writes outputs/a33_heldout.txt, a33_repeat.txt, a33_summary.txt
@@ -81,7 +80,7 @@ def heldout(runs_dir=RUNS):
     return out, dict(full=full, pass_of=pass_of, fails_default=fails_default, floor=floor, d068_of_fail=d068_of_fail, both=both, rows=len(rows))
 
 
-# ---- Part 3 -----------------------------------------------------------------------------------------------------------------------------------
+# ---- Part 2 -----------------------------------------------------------------------------------------------------------------------------------
 def rec_seed11(runs_dir=RUNS):
     """Earlier hosted seed-11 cells of the reconciled note on the validation reservations, one per (model, reservation), for context."""
     val = set(json.loads((ROOT / "experiments/config/a29_items.json").read_text())["validation"])
@@ -106,7 +105,7 @@ def seed_tally(rows):
 def repeat(runs_dir=RUNS):
     rep = rows_of("GS_REP2_F", runs_dir)
     t = seed_tally(rep + [r for r in rows_of("GS_VAL_F", runs_dir) if r["arm"] == "D084" and r["model"] in HOSTED])
-    out = [f"A33 Part 3: D084 and the reconciled note REC on terra and sol, seeds 12 and 13 (GS_REP2_F, {len(rep)} of 480 pairs); transport errors "
+    out = [f"A33 Part 2: D084 and the reconciled note REC on terra and sol, seeds 12 and 13 (GS_REP2_F, {len(rep)} of 480 pairs); transport errors "
            f"{sum(bool(r.get('transport_error')) for r in rep)}; truncated replies {sum(r.get('truncated', 0) for r in rep)}",
            "Stable = every seed in the verdict meets the bar (at most 1 wrong and at least 54 of 60 completions).", ""]
     verdict = {}
@@ -142,9 +141,7 @@ def summary(runs_dir=RUNS):
            f"  {len(s['fails_default'])} models fail the default; {len(s['d068_of_fail'])} of them pass D068 (headline). "
            f"{len(s['floor'])} models fail all four designs and are reported as below the task's capability floor. "
            f"D068 and the reconciled note both pass on {len(s['both'])} models.", "",
-           "Part 2, two flagship hosted models: NOT RUN. The user cancelled it before any scored pair. The picks (gpt-6.2-astra, gemini-4-carbon) and the rules "
-           "were committed in A33 beforehand; a probe and an 8-pair scratch trial (USD 0.076 in all, never scored) ran before the instruction arrived.", "",
-           "Part 3, repeat samples on the temperature-1 models:"]
+           "Part 2, repeat samples on the temperature-1 models:"]
     out += ["  " + l.strip() for l in rp if " is STABLE for " in l or " is NOT stable for " in l]
     return out
 

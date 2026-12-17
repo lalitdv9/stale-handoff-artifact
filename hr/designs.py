@@ -967,7 +967,7 @@ def GS_REP_TRIAL_F():
                 handoff_variants=[factorial.handoff_variant(D068)], budget_usd=0.05)
 
 
-# ---- A33: held-out open models and more repeat samples (Part 2, the flagship models, was cancelled by the user: see AMENDMENTS.md). All on the A29 validation reservations. ----
+# ---- A33: held-out open models and more repeat samples. All on the A29 validation reservations. ----
 A33_HELD_OUT = ["qwen3:4b", "qwen3.5:2b", "qwen3.5:4b", "gemma4:e2b-it-q4_K_M", "gemma4:e4b-it-q4_K_M", "gemma4:31b-it-q4_K_M", "gpt-oss:20b"]
 D084, D104 = 84, 104
 A33_CAP_REP2_USD = 1.5
@@ -990,7 +990,7 @@ def GS_HO_L():
 
 
 def GS_REP2_F():
-    """A33 Part 3: D084 and REC with seeds 12 and 13 on terra and sol, 60 validation reservations (480 pairs, cap USD 1.50)."""
+    """A33 Part 2: D084 and REC with seeds 12 and 13 on terra and sol, 60 validation reservations (480 pairs, cap USD 1.50)."""
     cfgs = lambda fx: [a29_cfg(fx["id"], D084, 12), a29_cfg(fx["id"], D084, 13), rec_cfg(fx["id"], 12), rec_cfg(fx["id"], 13)]
     return spec("airline_t2", 2026121902, "GS_REP2_F: A33 repeat samples of D084 and the reconciled note, seeds 12 and 13, terra and sol.", ["a33"],
                 _rep_blocks(cfgs), fixtures=_a29_items("validation"), handoff_variants=["signed"], budget_usd=A33_CAP_REP2_USD)
