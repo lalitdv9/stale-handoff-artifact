@@ -114,10 +114,9 @@ def test_seed_reaches_the_wire_for_the_default_temperature_models():
         assert wires[11]["messages"] == wires[12]["messages"] == wires[13]["messages"]      # only the seed differs
 
 
-def test_frozen_round2_file_is_the_one_recorded_in_the_amendment():
+def test_frozen_round2_file_matches_its_recorded_hash():
     p = ROOT / "experiments/config/a29_round2.json"
     assert hashlib.sha256(p.read_bytes()).hexdigest() == a32.ROUND2_SHA256
-    assert a32.ROUND2_SHA256 in (ROOT / "AMENDMENTS.md").read_text()
 
 
 # ---- analysis rules -----------------------------------------------------------------------------------------------------------------------

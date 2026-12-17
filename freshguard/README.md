@@ -11,12 +11,12 @@ history = guard.history(events)              # fresh reads labeled with who read
 guard.write(read_status, do_write, expected) # optional expected-status precondition (blocks a stale belief only)
 ```
 
-**Profiles (tested in this repository, see AMENDMENTS.md A19-A20).** A = controller refresh + strip the stale recorded
+**Profiles (tested in this repository).** A = controller refresh + strip the stale recorded
 status + label fresh reads: for models that follow a stale record (Qwen3.5 9B/27B). B = refresh + label only: for models that
 fail safe by not acting (gpt-6.1-terra/sol, gemini-4-hydrogen) or that are not susceptible (gemma4:12b). Choose with
 `choose_profile(rate)`, where `rate` is the model's wrong-commit rate on your own API with a refreshed but unlabeled handoff.
 
-**Reconcile (tested later, see AMENDMENTS.md A22-A25).** After the controller has read the live status, re-issue the handoff
+**Reconcile (tested later).** After the controller has read the live status, re-issue the handoff
 with that status and a sentence saying it is current, and show the receiver no separate lookup:
 
 ```python

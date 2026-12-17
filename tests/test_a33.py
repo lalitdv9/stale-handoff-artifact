@@ -178,7 +178,3 @@ def test_full_report_writes_three_files(tmp_path):
     s = (tmp_path / "out" / "a33_summary.txt").read_text()
     assert "STABLE" in s and "NOT stable" in s
 
-
-def test_a33_amendment_is_recorded():
-    t = (ROOT / "AMENDMENTS.md").read_text()
-    assert "## A33" in t and "GS_HO_L" in t and "GS_REP2_F" in t

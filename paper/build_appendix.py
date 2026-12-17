@@ -6,7 +6,7 @@ Writes into <out_dir>:
   appendix_factors.tex   - the exact change each of the 7 factors makes to the receiver's input (read from hr/ constants)
   appendix_prompts.tex   - the full receiver request (system + user message) for the default handoff (D000) and for
                            label + sentence (D068), reinstated world, rendered by hr/engine.py + hr/interfaces.py
-  appendix_timeline.tex  - rule commit vs first frozen run for A26 to A33 (outputs/git_log.txt, design.json frozen_utc)
+  appendix_timeline.tex  - rule commit vs first frozen run for A26 to A33 (recorded from the project's commit log)
   appendix_digests.tex   - pinned local model digests (design.json runtime)
   fingerprint.tex        - \\newcommand{\\EvidenceSHA}{...}: SHA-256 over every artifact file outside paper/ (see FINGERPRINT)
 
@@ -117,33 +117,21 @@ P += block("User message, label + sentence (D068)", display(prompts["D068"]["mes
 json.dump({k: v for k, v in prompts.items()}, open(OUT / "appendix_prompts.json", "w"), indent=1)
 
 # ---------------------------------------------------------------- 3. timeline (A26 to A33)
-# The anonymous copy's commit log keeps hashes, order and messages but no dates or times. The gap between each rule's commit
-# and the freeze of its first run was computed from the full commit log (UTC times) and the run's design.json before the
-# dates were removed, and is recorded here; A32 and A33 come from a log that gave dates only, so their order is the log order.
-log = (A / "outputs/git_log.txt").read_text()
-full = re.findall(r"^([0-9a-f]{40})\n\s+(.+)$", log, re.M)
-short = re.findall(r"^([0-9a-f]{9}) (.+)$", log, re.M)
-
-
-def commit(prefix):
-    for h, s in full + short:
-        if s.startswith(prefix):
-            return h[:9]
-    raise SystemExit(f"no commit for {prefix!r}")
-
-
-TL = [("A26", "A26: neutral-header control", "GH_AIR_A", "under 1 min before"),
-      ("A27", "A27: fresh-data certification", "GR_AIR_L", "11 min before"),
-      ("A28", "A28: stricter Rule 1b", "GR_AIRX_A", "2 min before"),
-      ("A29", "A29: multi-objective search", "GS_R1_L", "23 min before"),
-      ("A30", "A30: controller-only designs", "GS_R2_L", "2 h 14 min before"),
-      ("A29 tie", "A29 erratum 1: tie-break", "GS_R2_L", "3 min after"),
-      ("A31", "A31: certify D068", "GC_AIR_A", "49 min before"),
-      ("A32", "A32: exhaustive local search", "GS_EX_L", "before (log order)"),
-      ("A33", "A33: held-out open models", "GS_HO_L", "before (log order)")]
+# The project's commit log is not part of this artifact. Each rule's commit and the gap between that commit and the
+# freeze of its first run were read from the full commit log and the run's design.json, and are recorded here;
+# A32 and A33 come from a log that gave only the order of commits.
+TL = [("A26", "da92905fc", "GH_AIR_A", "under 1 min before"),
+      ("A27", "89280d3ae", "GR_AIR_L", "11 min before"),
+      ("A28", "0435823a1", "GR_AIRX_A", "2 min before"),
+      ("A29", "930931253", "GS_R1_L", "23 min before"),
+      ("A30", "85511d664", "GS_R2_L", "2 h 14 min before"),
+      ("A29 tie", "e69f83e99", "GS_R2_L", "3 min after"),
+      ("A31", "62e9e8f4f", "GC_AIR_A", "49 min before"),
+      ("A32", "2e13addf3", "GS_EX_L", "before (log order)"),
+      ("A33", "92f686261", "GS_HO_L", "before (log order)")]
 R = [r"\begin{tabular}{@{}llll@{}}", r"\toprule", r"Rule & Commit & First run & Rule committed \\", r"\midrule"]
-for rule, prefix, run, gap in TL:
-    R.append(f"{rule} & \\texttt{{{commit(prefix)}}} & {tex(run)} & {gap} \\\\")
+for rule, h, run, gap in TL:
+    R.append(f"{rule} & \\texttt{{{h}}} & {tex(run)} & {gap} \\\\")
 R += [r"\bottomrule", r"\end{tabular}"]
 (OUT / "appendix_timeline.tex").write_text("\n".join(R) + "\n")
 

@@ -1,6 +1,6 @@
 """A33 scoring: the seven held-out open-weight models (GS_HO_L) and the repeat samples of D084 and the reconciled note on terra and sol (GS_REP2_F).
 
-Reads only the audited index.jsonl files and the rules of AMENDMENTS.md (A33). The pass rule is the A29 validation rule (hr/factorial.py).
+Reads only the audited index.jsonl files. The pass rule is the A29 validation rule (hr/factorial.py).
 
   PYTHONPATH=. .venv/bin/python -m analysis.a33 report [OUTDIR]     # writes outputs/a33_heldout.txt, a33_repeat.txt, a33_summary.txt
 """

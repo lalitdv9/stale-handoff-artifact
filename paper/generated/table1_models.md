@@ -12,5 +12,5 @@
 | Qwen4 35B-A3B | Qwen | open-weight | `2590105c1e3f` | 0 (greedy), seed 11 | off | 60-100 |
 | gpt-oss 20B | OpenAI open-weight | open-weight | `f38aa0c53da5` | 0 (greedy), seed 11 | off | 60-100 |
 | gpt-6.1-sol | OpenAI | closed-weight | gpt-6.1-sol (dated id in records) | default (1), seed 11 | effort low | 60-80 |
-| gemini-4-hydrogen | Google | closed-weight | gemini-4-hydrogen (modelVersion in records) | 0, seed 11 | thinking low (cannot be disabled) | 60-80 |
 | gpt-6.1-terra | OpenAI | closed-weight | gpt-6.1-terra (dated id in records) | default (1), seed 11 | effort none | 60-80 |
+| gemini-4-hydrogen | Google | closed-weight | gemini-4-hydrogen (modelVersion in records) | 0, seed 11 | thinking low (cannot be disabled) | 60-80 |

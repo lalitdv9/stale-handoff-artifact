@@ -1,7 +1,7 @@
 """A32 scoring: the exhaustive search on the local models, the surrogate check, the random baseline, sol in the search, and the repeat samples.
 
 Reads only the audited index.jsonl files of GS_R1_L, GS_R2_L, GS_EX_L, GS_EX_DET, GS_EX_SOL, GS_REP_F (and the D068 rows of GS_VAL_F) and the frozen
-round-2 file. Every rule is in AMENDMENTS.md (A32); the 29/30 bars and the front come from hr/factorial.py (A29), unchanged.
+round-2 file. The 29/30 bars and the front come from hr/factorial.py (A29), unchanged.
 
   PYTHONPATH=. .venv/bin/python -m analysis.a32 report [OUTDIR]     # writes outputs/a32_*.txt (default OUTDIR = outputs)
   PYTHONPATH=. .venv/bin/python -m analysis.a32 det|a|b|c|d|e       # print one section

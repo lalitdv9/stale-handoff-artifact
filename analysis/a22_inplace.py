@@ -1,4 +1,4 @@
-"""A22/A23 analysis: apply the rules fixed in AMENDMENTS.md before the data to the in-place runs, and pair every model with
+"""A22/A23 analysis: apply the rules fixed before the data to the in-place runs, and pair every model with
 its earlier arms on the same reservations.
 
   python analysis/a22_inplace.py
@@ -178,7 +178,7 @@ def mcnemar_p(b, c):
     return min(1.0, 2 * sum(comb(n, i) for i in range(min(b, c) + 1)) / 2 ** n)
 
 
-# ---- A25: E1 position control, E2/E3 freshness-metadata arms (rules in AMENDMENTS.md A25, fixed before the data) ----
+# ---- A25: E1 position control, E2/E3 freshness-metadata arms (rules fixed before the data) ----
 POS_PLAN = {"qwen3.5:9b": ("GP_AIR_A", "E6M"), "qwen4:35b-a3b-q4_K_M": ("GP_AIR_A", "E6M"),
             "qwen3.5:27b": ("GP_AIR_B", "ANCHOR_AIR"), "gemma4:12b-it-q4_K_M": ("GP_AIR_A", "E6M")}
 SUSCEPTIBLE = ("qwen3.5:9b", "qwen3.5:27b", "qwen4:35b-a3b-q4_K_M")      # wrong commits >= 20% with the old note (the A9/A18 bar)
@@ -223,7 +223,7 @@ def position():
                   else "anchoring is NOT positional" if k["not positional"] >= 2 else "mixed") + f"   {dict(k)}")
 
 
-# ---- A26: neutral-header control (rules in AMENDMENTS.md A26, fixed before the data) ----
+# ---- A26: neutral-header control (rules fixed before the data) ----
 HDR_PLAN = {"qwen3.5:9b": ("GH_AIR_A", "E6M"), "qwen4:35b-a3b-q4_K_M": ("GH_AIR_A", "E6M"),
             "qwen3.5:27b": ("GH_AIR_B", "ANCHOR_AIR"), "gemma4:12b-it-q4_K_M": ("GH_AIR_A", "E6M")}
 HDR_ARMS = {"HN": "Handoff (neutral)", "HU": "Unverified note"}

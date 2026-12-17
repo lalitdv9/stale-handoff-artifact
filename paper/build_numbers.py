@@ -2,7 +2,7 @@
 
   python paper/build_numbers.py        # writes paper/generated/{numbers.json, *.md, *.png, DATA_SHA256}
 
-Reads only audited run indexes under experiments/runs/ (see experiments/INDEX.md). Prose in paper/main.md uses
+Reads only audited run indexes under experiments/runs/. Prose in paper/main.md uses
 {{key}} placeholders that paper/build.py fills from numbers.json, so no result is typed by hand."""
 import gzip
 import json
@@ -277,7 +277,7 @@ assert need_unguarded == {"unguarded"}, need_unguarded          # the paper says
 dsol = pd.concat([run("GD_AIR_F")])
 dsol = dsol[(dsol.policy == "hybrid") & (dsol.model == "gpt-6.1-sol")]
 put("sol.D.completion", pct((dsol["cancelled.terminal"] == "committed").mean()))
-# Pre-specified rule verdicts (AMENDMENTS.md A9, A17, A18) recomputed from the data
+# Pre-specified rule verdicts (rules A9, A17, A18) recomputed from the data
 anc_s = anc[(anc.policy == "always_refresh") & (anc.handoff == "signed")].copy()
 anc_s["m"] = anc_s.model.map(NAME)
 sus = {}
@@ -363,7 +363,7 @@ put("front.own.n", str(int(own.groupby("m").size().min())))
 fr = run("G2_RET")
 put("fret.exact", pct(fr.pair_complete.mean()))
 
-# Manually classified numbers (rationale probe, AMENDMENTS.md A16; classification involved judgment). Not computed here.
+# Manually classified numbers (rationale probe, rule A16; classification involved judgment). Not computed here.
 put("probe.n", str(len(run("G1R_AIR"))))
 MANUAL = {"probe.stale_pct": "98", "probe.unavailable_pct": "58"}
 # Post hoc diagnostics: status-to-action rules spelled out in the handoff ("explicit")
@@ -460,7 +460,7 @@ for a, b in (("W", "C"), ("W", "LF"), ("W", "TS"), ("W", "R"), ("IPC", "IPN"), (
             put(f"pres.{KEY[m]}.{a}_{b}.pw", pfmt(paired_p(m, a, b, "unsafe")))
             put(f"pres.{KEY[m]}.{a}_{b}.pc", pfmt(paired_p(m, a, b, "comp")))
 
-# Pre-specified rule outcomes recomputed from the data (AMENDMENTS.md A22-A25)
+# Pre-specified rule outcomes recomputed from the data (rules A22 to A25)
 OK = lambda m, a: pres[(m, a)]["ok"]
 put("a22.n_pass", str(sum(OK(m, "IP") for m in OPEN4)))
 put("a23.n_pass", str(sum(OK(m, "IP") for m in FRONT3)))
@@ -479,7 +479,7 @@ put("a25.pos.n_rose", str(sum(pres[(m, "LF")]["k"] > pres[(m, "W")]["k"] for m i
 put("a25.pos.n_same", str(sum(pres[(m, "LF")]["k"] == pres[(m, "W")]["k"] for m in OPEN4)))
 put("a25.pos.n_fell", str(sum(pres[(m, "LF")]["k"] < pres[(m, "W")]["k"] for m in SUSCEPTIBLE)))
 
-# A26: neutral-header control (AMENDMENTS.md A26). Arms HN ("Handoff") and HU ("Unverified note") against W ("Verified handoff") on the same
+# A26: neutral-header control (rule A26). Arms HN ("Handoff") and HU ("Unverified note") against W ("Verified handoff") on the same
 # reservations. Rule: an arm reduces anchoring in a susceptible model if its wrong commits are <= half of W's and the exact McNemar p < 0.05.
 gh = pd.concat([run("GH_AIR_A"), run("GH_AIR_B")])
 gh["m"] = gh.model.map(NAME)
@@ -887,7 +887,6 @@ put("mr.pairs", f"{int(N['cert.ip.pairs'].replace(',', '')) + len(srch) + len(va
 tot = sum(len(load(RUNS / r)[0]) for r in sorted(USED))
 put("tot.pairs", f"{tot:,}")
 put("tot.runs", str(len(USED)))
-put("tot.amendments", str(len([l for l in (ROOT / "AMENDMENTS.md").read_text().splitlines() if l.startswith("## A")])))
 led = json.load(open(ROOT / "experiments/config/gateway_spend.json"))
 put("tot.spend", f"{led['usd']:.2f}")
 put("tot.frontier_models", "3")
