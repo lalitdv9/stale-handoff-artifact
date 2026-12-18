@@ -1,6 +1,6 @@
 """Appendix material generated from the artifact's own files (nothing typed by hand).
 
-usage: python -I paper/build_appendix.py <artifact_root> <out_dir>
+usage: python -I scripts/build_appendix.py <artifact_root> <out_dir>
 
 Writes into <out_dir>:
   appendix_factors.tex   - the exact change each of the 7 factors makes to the receiver's input (read from hr/ constants)
@@ -8,10 +8,10 @@ Writes into <out_dir>:
                            label + sentence (D068), reinstated world, rendered by hr/engine.py + hr/interfaces.py
   appendix_timeline.tex  - rule commit vs first frozen run for A26 to A33 (recorded from the project's commit log)
   appendix_digests.tex   - pinned local model digests (design.json runtime)
-  fingerprint.tex        - \\newcommand{\\EvidenceSHA}{...}: SHA-256 over every artifact file outside paper/ (see FINGERPRINT)
+  fingerprint.tex        - \\newcommand{\\EvidenceSHA}{...}: SHA-256 over every artifact file outside build/ and .git (see FINGERPRINT)
 
 FINGERPRINT (reproducible with standard tools, from the artifact root):
-  LC_ALL=C find . \\( -path ./paper -o -path ./.git \\) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\\n' sha256sum | sha256sum
+  LC_ALL=C find . \\( -path ./build -o -path ./.git \\) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\\n' sha256sum | sha256sum
 """
 import hashlib, json, re, subprocess, sys, textwrap, types
 sys.dont_write_bytecode = True            # importing hr/ must not add __pycache__ files to the fingerprinted folder
@@ -148,10 +148,10 @@ G += [r"\bottomrule", r"\end{tabular}"]
 (OUT / "appendix_digests.tex").write_text("\n".join(G) + "\n")
 assert len(dig) == 11, sorted(dig)
 
-# ---------------------------------------------------------------- 5. fingerprint over everything outside paper/
-cmd = "LC_ALL=C find . \\( -path ./paper -o -path ./.git \\) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\\n' sha256sum | sha256sum"
+# ---------------------------------------------------------------- 5. fingerprint over everything outside build/ and .git
+cmd = "LC_ALL=C find . \\( -path ./build -o -path ./.git \\) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\\n' sha256sum | sha256sum"
 fp = subprocess.run(cmd, shell=True, cwd=A, capture_output=True, text=True, check=True).stdout.split()[0]
-nfiles = int(subprocess.run("find . \\( -path ./paper -o -path ./.git \\) -prune -o -type f -print | wc -l", shell=True, cwd=A,
+nfiles = int(subprocess.run("find . \\( -path ./build -o -path ./.git \\) -prune -o -type f -print | wc -l", shell=True, cwd=A,
                             capture_output=True, text=True, check=True).stdout)
 (OUT / "fingerprint.tex").write_text(f"\\newcommand{{\\EvidenceSHA}}{{{fp}}}\n\\newcommand{{\\EvidenceSHAa}}{{{fp[:32]}}}\n"
                                      f"\\newcommand{{\\EvidenceSHAb}}{{{fp[32:]}}}\n\\newcommand{{\\EvidenceFiles}}{{{nfiles:,}}}\n")

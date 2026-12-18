@@ -9,19 +9,18 @@ analysis/      statistics and scoring scripts
 tests/         unit tests (most need the benchmark sources in vendor/, which are not included)
 experiments/   runs/ (one folder per run used in the paper), config/ (item sets, design hashes, rates, spend ledger)
 outputs/       plain-text reports of the search, validation, confirmation, exhaustive search and held-out models
-paper/         paper sources (AAAI format), build_numbers.py, build_appendix.py and the generated numbers, tables and figures
+scripts/       build_numbers.py (every number, table and figure in the paper) and build_appendix.py (appendix tables and the fingerprint)
 ```
 
 ## Rebuild every number in the paper
 
 ```
 pip install -r requirements.lock          # the editable vendor/ lines will fail; they are not needed for this step
-python -I paper/build_numbers.py          # reads only experiments/runs/*/index.jsonl and experiments/config/
+python -I scripts/build_numbers.py        # reads only experiments/runs/*/index.jsonl and experiments/config/
 ```
 
-This writes `paper/generated/` (numbers.tex, numbers.json, all tables and figures). The paper text (`paper/latex/main_aaai.tex`) uses only `\N{key}` macros
-from `numbers.tex`, so no result is typed by hand, and a missing key stops the build. Compile with
-`pdflatex main_aaai; bibtex main_aaai; pdflatex main_aaai; pdflatex main_aaai` inside `paper/latex/`.
+This writes `build/` (numbers.json and numbers.tex with every number in the paper, all tables and figures, and `DATA_SHA256`, the hash of each run index it read).
+The paper takes every result from these files, so no result is typed by hand.
 
 ## Where each result comes from
 
@@ -56,13 +55,13 @@ Names, paths, dates and other identifying details were removed or made neutral i
 
 ## Fingerprint
 
-The paper (Appendix C.4) prints a SHA-256 fingerprint of every file in this repository outside `paper/` and `.git`. Recompute it with standard tools:
+The paper (Appendix C.4) prints a SHA-256 fingerprint of every file in this repository outside `build/` and `.git`. Recompute it with standard tools:
 
 ```
-LC_ALL=C find . \( -path ./paper -o -path ./.git \) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum
+LC_ALL=C find . \( -path ./build -o -path ./.git \) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum
 ```
 
-A mirror that anonymizes by replacing words inside files changes those files' bytes, so check the fingerprint and each run's `design.sha256` on an unmodified copy, such as a clone of the released repository. Rebuilding the numbers (`python -I paper/build_numbers.py`) does not depend on such replacements.
+A mirror that anonymizes by replacing words inside files changes those files' bytes, so check the fingerprint and each run's `design.sha256` on an unmodified copy, such as a clone of the released repository. Rebuilding the numbers (`python -I scripts/build_numbers.py`) does not depend on such replacements.
 
-`python -I paper/build_appendix.py . paper/generated` regenerates the appendix's prompt texts, model digests and the fingerprint.
+`python -I scripts/build_appendix.py . build` regenerates the appendix's prompt texts, model digests and the fingerprint.
 The prompts are rendered by `hr/engine.py` and `hr/interfaces.py` with a stand-in for the tau2 database call only (the controller's lookup returns the hidden world's flight status).
