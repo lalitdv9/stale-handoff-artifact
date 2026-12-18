@@ -62,5 +62,7 @@ The paper (Appendix C.4) prints a SHA-256 fingerprint of every file in this repo
 LC_ALL=C find . \( -path ./paper -o -path ./.git \) -prune -o -type f -print | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum
 ```
 
+A mirror that anonymizes by replacing words inside files changes those files' bytes, so check the fingerprint and each run's `design.sha256` on an unmodified copy, such as a clone of the released repository. Rebuilding the numbers (`python -I paper/build_numbers.py`) does not depend on such replacements.
+
 `python -I paper/build_appendix.py . paper/generated` regenerates the appendix's prompt texts, model digests and the fingerprint.
 The prompts are rendered by `hr/engine.py` and `hr/interfaces.py` with a stand-in for the tau2 database call only (the controller's lookup returns the hidden world's flight status).
